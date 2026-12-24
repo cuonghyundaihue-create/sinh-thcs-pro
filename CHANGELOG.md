@@ -6,5 +6,6 @@
 - Chấm tự luận không cho điểm khi chỉ chép lại đề. Chữ và nút dễ đọc hơn ở phần viết tay.
 - Mọi phương án sai đều có lời giải thích riêng vì sao sai. Câu điền sai được báo lỗi chính tả hoặc bước cần xem lại.
 - Tự luận nói ngược ý hoặc chỉ ghi từ khóa rời thì không được điểm.
+- Cơ thể người 3D chỉ vẽ lại khi có thay đổi, chạy nhẹ hơn trên máy yếu.
 ## 1.0.0
 - Bản đầu: 40 bài lớp 6 đến 9, 306 câu, 41 mẫu tự sinh, 7 thí nghiệm ảo, cơ thể người 3D.

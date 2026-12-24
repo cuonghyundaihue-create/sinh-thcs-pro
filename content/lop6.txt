@@ -40,7 +40,7 @@ Q3 s Một tế bào dài 0,1 mm được nhìn dưới kính có thị kính 10
 = 40
 : Độ phóng đại = 10 × 40 = 400. // Ảnh dài 0,1 × 400 = 40 mm.
 Q3 e Bạn An vừa ăn bánh vừa làm thí nghiệm, làm xong đi ra ngoài luôn mà không rửa tay. Hãy chỉ ra các việc làm sai và giải thích vì sao.
-+ Nêu được lỗi ăn uống trong phòng thực hành :: ăn
++ Nêu được lỗi ăn uống trong phòng thực hành :: ăn uống,ăn trong,không được ăn,không nên ăn,ăn ở ngoài
 + Nêu được lỗi không rửa tay hoặc không thu dọn :: rửa tay,thu dọn,dọn dẹp
 + Giải thích được nguy cơ hóa chất hoặc vi sinh vật vào cơ thể :: hóa chất,vi khuẩn,vi sinh vật,ngộ độc,nhiễm
 : Ăn trong phòng thực hành là sai vì hóa chất hoặc vi sinh vật có thể theo thức ăn vào cơ thể. // Không thu dọn và không rửa tay là sai vì chất bẩn còn bám trên tay và trên bàn. // Nên ăn ở ngoài, thu dọn dụng cụ và rửa tay bằng xà phòng sau khi làm.

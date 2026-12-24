@@ -44,7 +44,7 @@ Q3 s Cho Aa × Aa thu được 400 cây con, A cao trội hoàn toàn so với a
 Q3 e Bố mẹ đều mắt đen sinh con mắt nâu sáng. Giả sử màu mắt do một gene, D mắt đen trội so với d. Hãy viết kiểu gene bố mẹ và giải thích.
 + Nêu con mang tính trạng lặn có kiểu gene dd :: dd
 + Nêu con nhận một d từ bố và một d từ mẹ :: từ bố,từ mẹ,mỗi bên,nhận
-+ Kết luận bố mẹ đều có kiểu gene Dd :: dd,dị hợp
++ Kết luận bố mẹ đều có kiểu gene Dd :: Dd,dị hợp
 : Con mắt nâu sáng là tính trạng lặn, kiểu gene dd. // Con nhận một allele d từ bố và một allele d từ mẹ. // Bố mẹ mắt đen nên có D. Vậy cả hai đều có kiểu gene Dd. Thực tế màu mắt do nhiều gene quy định, đây là bài toán đơn giản hóa.
 Q4 h Viết sơ đồ lai hoàn chỉnh từ P thuần chủng hoa tím × hoa trắng đến F2, ghi đủ kiểu gene, giao tử, kiểu hình.
 + P: AA × aa và giao tử đúng
@@ -257,7 +257,7 @@ Q3 m Vì sao ra nắng gắt nên bôi kem chống nắng?
 Q3 e Vì sao nói đột biến gene vừa có hại vừa có ý nghĩa với tiến hóa và chọn giống?
 + Nêu phần lớn đột biến gây hại hoặc bệnh :: hại,bệnh
 + Nêu tạo allele mới, làm đa dạng :: allele,đa dạng,phong phú
-+ Nêu làm nguyên liệu cho chọn lọc, tạo giống :: chọn lọc,chọn giống,tiến hóa,giống
++ Nêu làm nguyên liệu cho chọn lọc, tạo giống :: nguyên liệu,có lợi,giống mới,thích nghi,chọn lọc tự nhiên
 : Phần lớn đột biến làm rối loạn tổng hợp protein nên gây hại, gây bệnh như hồng cầu hình liềm. // Đột biến tạo ra allele mới, làm quần thể đa dạng. // Khi môi trường thay đổi, một số allele có thể có lợi; con người cũng chọn các đột biến tốt để tạo giống mới.
 Q4 m Một gene bị mất một cặp nucleotide ở gần đầu vùng mã hóa. Vì sao thường gây hậu quả nặng hơn thay thế một cặp?
 ~ Vì các bộ ba từ vị trí đó về sau đều bị đọc lệch|Vì gene bị mất hoàn toàn|Vì chỉ một amino acid thay đổi|Vì số nhiễm sắc thể thay đổi

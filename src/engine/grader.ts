@@ -49,10 +49,14 @@ export function matchShort(accepted: string[], answer: string): boolean {
 
 const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 export function hasKeyword(text: string, kw: string): boolean {
+  if (/^[A-DXY]*[a-dXY]*$/.test(kw) && /^([A-DXY][A-Da-dXY]|dd|aa|bb)$/.test(kw)) return new RegExp(`(^|[^\\p{L}\\p{N}])${kw}($|[^\\p{L}\\p{N}])`, "u").test(text);
   let t = cleanText(text), k = cleanText(kw);
   if (!hasMarks(t)) { t = strip(t); k = strip(k); }
   return new RegExp(`(^|[^\\p{L}\\p{N}])${escape(k)}($|[^\\p{L}\\p{N}])`, "u").test(t);
 }
+
+/** Từ đã có sẵn trong đề thì không tính, để chép lại đề không được điểm. */
+export function keywordsFor(q: Question, kws: string[] = []): string[] { const own = kws.filter((k) => !hasKeyword(q.prompt, k)); return own.length ? own : kws; }
 
 /** Máy chấm trắc nghiệm, điền đáp án, tự luận theo từng ý; bài viết tay chỉ tính ý học sinh tự đối chiếu. */
 export function gradeQuestion(q: Question, a: AnswerInput): GradeResult {
@@ -66,7 +70,7 @@ export function gradeQuestion(q: Question, a: AnswerInput): GradeResult {
   const text = a.text ?? "";
   const matched = q.type === "handwriting" && !a.ink?.length ? []
     : self ? rubric.filter((c) => self.includes(c.id)).map((c) => c.id)
-    : q.type === "essay" ? rubric.filter((c) => c.keywords?.some((k) => hasKeyword(text, k))).map((c) => c.id) : [];
+    : q.type === "essay" ? rubric.filter((c) => keywordsFor(q, c.keywords).some((k) => hasKeyword(text, k))).map((c) => c.id) : [];
   const score = rubric.filter((c) => matched.includes(c.id)).reduce((s, c) => s + c.points, 0);
   const correct = max > 0 && score / max >= 0.75;
   return { score, max, correct, matched, feedback: `Đạt ${matched.length}/${rubric.length} ý.${score < max ? " Xem ý còn thiếu bên dưới." : ""}` };

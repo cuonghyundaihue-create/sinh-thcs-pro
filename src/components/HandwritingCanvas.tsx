@@ -259,7 +259,7 @@ export const HandwritingCanvas: React.FC<HandwritingCanvasProps> = ({ value, onC
             type="button"
             onClick={() => setTool("pen")}
             className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-semibold transition ${
-              tool === "pen" ? "bg-emerald-600 text-white shadow-sm" : "bg-white text-slate-700 border border-slate-200 hover:bg-slate-100"
+              tool === "pen" ? "bg-emerald-700 text-white shadow-sm" : "bg-white text-slate-700 border border-slate-200 hover:bg-slate-100"
             }`}
           >
             <PenTool className="w-3.5 h-3.5" /> Bút viết
@@ -268,7 +268,7 @@ export const HandwritingCanvas: React.FC<HandwritingCanvasProps> = ({ value, onC
             type="button"
             onClick={() => setTool("eraser")}
             className={`inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg text-xs font-semibold transition ${
-              tool === "eraser" ? "bg-emerald-600 text-white shadow-sm" : "bg-white text-slate-700 border border-slate-200 hover:bg-slate-100"
+              tool === "eraser" ? "bg-emerald-700 text-white shadow-sm" : "bg-white text-slate-700 border border-slate-200 hover:bg-slate-100"
             }`}
           >
             <Eraser className="w-3.5 h-3.5" /> Tẩy
@@ -309,7 +309,7 @@ export const HandwritingCanvas: React.FC<HandwritingCanvasProps> = ({ value, onC
 
           <div className="h-5 w-px bg-slate-300 mx-1" />
 
-          <select
+          <select aria-label="Kiểu giấy"
             value={paperStyle}
             onChange={(e) => setPaperStyle(e.target.value as PaperStyle)}
             className="text-xs font-medium bg-white border border-slate-200 rounded-lg px-2 py-1.5 text-slate-700"
@@ -385,7 +385,7 @@ export const HandwritingCanvas: React.FC<HandwritingCanvasProps> = ({ value, onC
               type="button"
               onClick={() => setActivePage(idx)}
               className={`px-2.5 py-1 rounded-md font-semibold transition ${
-                activePage === idx ? "bg-emerald-600 text-white" : "bg-white border border-slate-200 text-slate-700 hover:bg-slate-100"
+                activePage === idx ? "bg-emerald-700 text-white" : "bg-white border border-slate-200 text-slate-700 hover:bg-slate-100"
               }`}
             >
               Trang {idx + 1}
@@ -394,7 +394,7 @@ export const HandwritingCanvas: React.FC<HandwritingCanvasProps> = ({ value, onC
           <button
             type="button"
             onClick={handleAddPage}
-            className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-white border border-dashed border-emerald-300 text-emerald-600 font-semibold hover:bg-emerald-50"
+            className="inline-flex items-center gap-1 px-2.5 py-1 rounded-md bg-white border border-dashed border-emerald-300 text-emerald-700 font-semibold hover:bg-emerald-50"
           >
             <Plus className="w-3.5 h-3.5" /> Thêm trang
           </button>

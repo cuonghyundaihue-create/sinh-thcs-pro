@@ -5,6 +5,7 @@ import { TEMPLATES, generate, generatorsFor, rebuildGenerated } from "../src/eng
 import { gradeQuestion } from "../src/engine/grader";
 import type { Difficulty } from "../src/types";
 
+const ESSAYS = QUESTIONS.filter((q) => q.type === "essay");
 const perfect = (q: ReturnType<typeof getQuestion>) => q!.type === "mcq" ? { option: q!.correct } : q!.type === "short_answer" ? { text: q!.finalAnswer } : {};
 describe("nội dung", () => {
   it("đủ 40 bài, mỗi lớp 10 bài, mã không trùng", () => {
@@ -33,6 +34,12 @@ describe("nội dung", () => {
     for (const k of Object.keys(JSON.parse(fs.readFileSync("content/audio.json", "utf8")))) expect(fs.statSync(`public/audio/${k}.mp3`).size, k).toBeGreaterThan(3000);
   });
   it("tên tệp không trùng nhau khi bỏ hoa thường (Windows)", () => { for (const d of ["public/images", "public/audio"]) { const f = fs.readdirSync(d).map((x) => x.toLowerCase()); expect(new Set(f).size).toBe(f.length); } });
+  it("chép lại đề không được điểm, kiểu gene phân biệt chữ hoa thường", () => {
+    for (const q of ESSAYS) expect(gradeQuestion(q, { text: q.prompt }).score, q.id).toBe(0);
+    const g = ESSAYS.find((q) => q.id === "s9-01-q07")!;
+    expect(gradeQuestion(g, { text: "con có kiểu gene dd" }).score).toBe(1);
+    expect(gradeQuestion(g, { text: "con dd, bố mẹ đều Dd" }).score).toBe(2);
+  });
   it("không còn dấu gạch dài hay chữ lạ trong nội dung", () => { expect(JSON.stringify([LESSONS, QUESTIONS])).not.toMatch(/—|undefined|TODO|\?\?/); });
 });
 describe("câu tự sinh", () => {

@@ -238,7 +238,7 @@ Q3 s Cây hút vào 200 lít nước, thoát hơi 98% lượng nước đó. Câ
 = 4
 : Lượng nước giữ lại chiếm 100% - 98% = 2%. // 2% của 200 lít là 4 lít.
 Q3 e Bóc một khoanh vỏ quanh cành cây (khoanh vỏ có mạch rây), sau vài tuần phần vỏ phía trên vết cắt phình to. Hãy giải thích.
-+ Nêu mạch rây nằm ở phần vỏ bị cắt đứt :: mạch rây
++ Nêu mạch rây nằm ở phần vỏ bị cắt đứt :: cắt đứt,bị cắt,bị đứt,mất mạch rây,không còn mạch rây
 + Nêu chất hữu cơ từ lá xuống bị ứ lại :: chất hữu cơ,ứ,tích tụ,không xuống
 + Nêu mạch gỗ còn nguyên nên lá vẫn có nước, cành không héo :: mạch gỗ,nước
 : Bóc vỏ là cắt đứt mạch rây. // Chất hữu cơ từ lá đi xuống bị ứ lại ở mép trên, tế bào ở đó được nuôi nhiều nên phình to. // Mạch gỗ ở phần gỗ còn nguyên nên nước vẫn lên lá. Người ta dùng cách này để chiết cành.

@@ -40,6 +40,15 @@ describe("nội dung", () => {
     expect(gradeQuestion(g, { text: "con có kiểu gene dd" }).score).toBe(1);
     expect(gradeQuestion(g, { text: "con dd, bố mẹ đều Dd" }).score).toBe(2);
   });
+  it("có đủ các ý chương trình 2018 hay bị bỏ sót", () => {
+    const need: Record<number, string[]> = {
+      6: ["cảnh báo", "nhân sơ", "nhân thực", "khóa lưỡng phân", "tên khoa học", "virus", "vaccine", "kháng sinh", "nguyên sinh vật", "nấm", "rêu", "dương xỉ", "hạt trần", "hạt kín", "ruột khoang", "giun", "thân mềm", "chân khớp", "lưỡng cư", "bò sát", "đa dạng sinh học"],
+      7: ["phân cực", "iodine", "hô hấp tế bào", "bảo quản", "khí khổng", "mạch gỗ", "mạch rây", "thoát hơi nước", "vòng tuần hoàn", "hướng sáng", "tập tính", "mô phân sinh", "vòng đời", "giâm", "nuôi cấy mô", "trinh sản", "thụ phấn", "thống nhất"],
+      8: ["loãng xương", "đòn bẩy", "sâu răng", "an toàn thực phẩm", "nhóm máu", "kháng thể", "đột quỵ", "hô hấp nhân tạo", "chạy thận", "uric acid", "loạn thị", "đau mắt", "đái tháo đường", "bướu cổ", "cảm lạnh", "ghép da", "tránh thai", "hiv", "giới hạn sinh thái", "mật độ", "loài ưu thế", "tháp sinh thái", "sinh quyển", "biến đổi khí hậu", "động vật hoang dã"],
+      9: ["lai phân tích", "phân li độc lập", "nguyên tắc bổ sung", "tái bản", "phiên mã", "dịch mã", "đột biến gene", "nguyên phân", "giảm phân", "tỉ lệ giới tính", "liên kết gene", "đảo đoạn", "đa bội", "klinefelter", "câm điếc", "khe hở môi", "hôn nhân", "đạo đức", "lamarck", "darwin", "di nhập gene", "tiến hóa nhỏ", "tiến hóa lớn"]
+    };
+    for (const [g, ks] of Object.entries(need)) { const t = LESSONS.filter((l) => l.grade === Number(g)).map((l) => l.title + l.sections.map((x) => x.title + x.body.join(" ")).join(" ") + l.terms.map((x) => x.term + x.def).join(" ")).join(" ").toLowerCase(); expect(ks.filter((k) => !t.includes(k)), "lớp " + g).toEqual([]); }
+  });
   it("không còn dấu gạch dài hay chữ lạ trong nội dung", () => { expect(JSON.stringify([LESSONS, QUESTIONS])).not.toMatch(/—|undefined|TODO|\?\?/); });
 });
 describe("câu tự sinh", () => {

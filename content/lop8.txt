@@ -117,6 +117,7 @@ Hệ nhóm máu ABO có bốn nhóm: A, B, AB, O. Tốt nhất là truyền cùn
 Tim có bốn ngăn: hai tâm nhĩ ở trên và hai tâm thất ở dưới. Các van tim cho máu chảy một chiều. Động mạch đưa máu từ tim đi, tĩnh mạch đưa máu về tim, mao mạch là nơi trao đổi chất với tế bào. Mỗi chu kì tim khi nghỉ kéo dài khoảng 0,8 giây.
 ## Bảo vệ hệ tuần hoàn|electrocardiogram-ecg
 Huyết áp bình thường ở người lớn khoảng 120 trên 80 milimét thủy ngân. Các bệnh hay gặp: huyết áp cao, xơ vữa động mạch, thiếu máu, sốt xuất huyết, sốt rét. Phòng tránh: ăn ít muối và mỡ, tập thể dục, không hút thuốc, kiểm tra sức khỏe định kì.
+Đột quỵ xảy ra khi mạch máu nuôi não bị tắc hoặc vỡ. Dấu hiệu dễ nhớ là méo miệng, yếu một bên tay chân, nói khó. Thấy các dấu hiệu này phải gọi 115 ngay vì mỗi phút chậm trễ làm nhiều tế bào não chết.
 * Hồng cầu = Tế bào máu chứa hemoglobin, vận chuyển oxygen và carbon dioxide
 * Bạch cầu = Tế bào máu bảo vệ cơ thể chống lại tác nhân gây bệnh
 * Tiểu cầu = Thành phần của máu giúp đông máu khi bị thương
@@ -218,6 +219,7 @@ Bài tiết là lọc và thải chất cặn bã, chất độc và chất dư 
 Mỗi quả thận có khoảng một triệu nephron, đơn vị chức năng của thận. Nước tiểu được tạo qua ba giai đoạn: lọc máu ở cầu thận tạo nước tiểu đầu; tái hấp thụ nước, chất dinh dưỡng ở ống thận; bài tiết tiếp chất độc để tạo nước tiểu chính thức.
 ## Môi trường trong|capillary
 Môi trường trong gồm máu, nước mô và bạch huyết, bao quanh tế bào. Cơ thể luôn giữ các chỉ số ổn định: thân nhiệt khoảng 37 độ C, pH máu khoảng 7,35 đến 7,45, glucose máu lúc đói khoảng 3,9 đến 6,4 milimol mỗi lít.
+Kết quả xét nghiệm máu cho biết môi trường trong có ổn định không. Khi đói, glucose trong máu người khỏe mạnh khoảng 3,9 đến 5,5 mmol/L. Uric acid tăng cao kéo dài có thể lắng thành tinh thể ở khớp, gây bệnh gout làm khớp sưng đau.
 ## Bệnh và cách bảo vệ|big-calculi
 Bệnh thường gặp: sỏi thận, viêm cầu thận, suy thận. Người suy thận nặng phải chạy thận nhân tạo hoặc ghép thận. Phòng tránh: uống đủ nước, không ăn quá mặn, không nhịn tiểu, không tự ý dùng thuốc.
 * Nephron = Đơn vị chức năng của thận, nơi tạo nước tiểu
@@ -257,6 +259,9 @@ Q3 e Vì sao ăn quá mặn trong thời gian dài hại thận và tim mạch?
 Q4 m Xét nghiệm nước tiểu của một người thấy có nhiều protein và tế bào máu. Nhiều khả năng bộ phận nào của thận bị tổn thương?
 ~ Cầu thận, nơi lọc máu|Bể thận, nơi chứa nước tiểu|Ống dẫn nước tiểu|Bóng đái
 : Bình thường màng lọc ở cầu thận giữ lại tế bào máu và protein. // Khi cầu thận hỏng, các thành phần này lọt qua và ra nước tiểu. Người có dấu hiệu này cần đi khám.
+Q2 m Chất nào tăng cao kéo dài trong máu có thể gây bệnh gout?
+~ Uric acid|Glucose|Oxygen|Calcium
+: Uric acid tăng cao có thể lắng thành tinh thể ở khớp, làm khớp sưng đau.
 
 # s8-06|Hệ thần kinh và các giác quan|Não, tủy sống, mắt, tai và phòng tránh tật|Cơ thể người|35
 > Tay chạm vào nồi nóng, em rụt lại trước cả khi kịp nghĩ "nóng quá". Ai đã ra lệnh nhanh đến vậy?
@@ -267,6 +272,7 @@ Phản xạ như rụt tay do tủy sống điều khiển nên rất nhanh.
 Các bệnh: Parkinson, động kinh, Alzheimer. Ma túy, rượu bia gây hại não, gây nghiện. Giữ não khỏe bằng ngủ đủ 8 đến 10 tiếng ở tuổi học sinh, học và nghỉ hợp lí, đội mũ bảo hiểm, tránh xa chất kích thích.
 ## Mắt|eye-crosssection
 Ánh sáng đi qua giác mạc, đồng tử, thể thủy tinh, hội tụ trên võng mạc; võng mạc biến thành xung thần kinh truyền về não. Cận thị là ảnh hội tụ trước võng mạc, đeo kính phân kì. Viễn thị là ảnh hội tụ sau võng mạc, đeo kính hội tụ. Phòng cận thị: đọc sách cách mắt khoảng 25 đến 30 cm, đủ sáng, nghỉ mắt sau 20 phút nhìn gần, ra ngoài trời nhiều.
+Loạn thị là tật do giác mạc hoặc thể thủy tinh cong không đều, ánh sáng không hội tụ về một điểm nên nhìn hình bị mờ, nhòe; cách sửa là đeo kính trụ. Đau mắt đỏ do virus hoặc vi khuẩn gây viêm kết mạc, rất dễ lây qua tay và khăn mặt dùng chung. Đau mắt hột do vi khuẩn, để lâu có thể làm lông quặm, đục giác mạc.
 ## Tai|ear-label
 Tai gồm tai ngoài, tai giữa, tai trong. Âm thanh làm rung màng nhĩ, chuỗi xương tai giữa truyền rung động đến ốc tai, rồi thành xung thần kinh về não. Bảo vệ tai: không ngoáy tai bằng vật nhọn, tránh nghe nhạc to, điều trị sớm viêm họng vì có thể gây viêm tai giữa.
 * Neuron = Tế bào thần kinh, có khả năng cảm ứng và dẫn truyền xung thần kinh
@@ -312,6 +318,9 @@ Q4 h Vẽ đường truyền ánh sáng trong mắt thường và mắt cận, c
 Q4 s Một xung thần kinh chạy với tốc độ 50 m/s từ đầu ngón chân tới tủy sống, dài 1 m. Mất bao nhiêu mili giây? (1 s = 1000 ms)
 = 20
 : Thời gian = quãng đường : tốc độ = 1 : 50 = 0,02 s. // Đổi: 0,02 × 1000 = 20 ms.
+Q2 m Người nhìn hình bị nhòe do giác mạc cong không đều mắc tật nào?
+~ Loạn thị|Cận thị|Viễn thị|Mù màu
+: Giác mạc cong không đều làm ánh sáng không hội tụ về một điểm, đó là loạn thị. Cận thị thì ảnh ở trước võng mạc.
 
 # s8-07|Nội tiết, da và điều hòa thân nhiệt|Các tuyến nội tiết, đái tháo đường, da, cảm nóng|Cơ thể người|30
 > Chỉ vài giọt hormone nhỏ xíu cũng đủ làm em cao vọt lên trong một mùa hè, vỡ giọng hay nổi mụn.
@@ -321,6 +330,7 @@ Tuyến nội tiết tiết hormone đổ thẳng vào máu. Tuyến yên tiết
 Đái tháo đường do cơ thể thiếu insulin hoặc insulin hoạt động kém, làm đường trong máu cao kéo dài. Bướu cổ do thiếu iodine. Phòng tránh: hạn chế đồ ngọt, tập thể dục, giữ cân nặng hợp lí, dùng muối iodine.
 ## Da|skin-normal
 Da gồm ba lớp: lớp biểu bì, lớp bì và lớp mỡ dưới da. Da bảo vệ cơ thể, điều hòa thân nhiệt, bài tiết mồ hôi, cảm nhận xúc giác. Chăm sóc da: tắm rửa sạch, tránh nắng gắt từ 10 giờ đến 16 giờ, dùng kem chống nắng, không tự nặn mụn.
+Khi bỏng sâu và rộng, da không tự lành được. Bác sĩ có thể ghép da, thường lấy da lành của chính người bệnh ở vùng khác để che vết thương. Da của người khác hoặc da nuôi cấy cũng được dùng, chủ yếu để che phủ tạm thời.
 ## Điều hòa thân nhiệt|skin
 Khi nóng, mạch máu dưới da dãn, mồ hôi tiết nhiều. Khi lạnh, mạch máu dưới da co, cơ run để sinh nhiệt. Say nắng, cảm nóng cần đưa vào chỗ mát, nới quần áo, chườm mát, cho uống nước. Cảm lạnh cần giữ ấm, uống nước ấm.
 * Hormone insulin = Hormone tuyến tụy làm giảm lượng đường trong máu
@@ -371,6 +381,7 @@ Thụ tinh là trứng kết hợp với tinh trùng ở ống dẫn trứng, t�
 Ở nữ dậy thì, mỗi tháng thường có một trứng rụng. Nếu trứng không được thụ tinh, lớp niêm mạc tử cung bong ra gây chảy máu gọi là kinh nguyệt. Chu kì kinh thường khoảng 28 đến 32 ngày, giữ vệ sinh sạch sẽ trong những ngày này là rất quan trọng.
 ## Bảo vệ sức khỏe sinh sản|counseling01
 Dậy thì là lúc cơ thể có khả năng sinh sản, nhưng mang thai ở tuổi vị thành niên gây hại cho sức khỏe, học tập và tương lai. Các bệnh lây qua đường tình dục như lậu, giang mai, HIV/AIDS rất nguy hiểm. Em cần tìm hiểu từ cha mẹ, thầy cô, cán bộ y tế; biết nói không và báo người lớn tin cậy khi bị xâm hại. Tổng đài quốc gia bảo vệ trẻ em là 111.
+Các biện pháp tránh thai dựa trên ba cách: ngăn trứng rụng như thuốc uống tránh thai, ngăn tinh trùng gặp trứng như bao cao su, ngăn phôi làm tổ như dụng cụ tử cung. Bao cao su còn giúp phòng bệnh lây qua đường tình dục. Tuổi học sinh chưa sẵn sàng làm cha mẹ, vì vậy cần giữ tình bạn trong sáng và hỏi người lớn tin cậy khi có băn khoăn.
 * Tinh trùng = Tế bào sinh dục đực, được tạo ra ở tinh hoàn
 * Trứng = Tế bào sinh dục cái, được tạo ra ở buồng trứng
 * Tử cung = Nơi phôi làm tổ và phát triển thành thai
@@ -408,6 +419,9 @@ Q3 e Khi bạn em bị người lạ nhắn tin rủ gặp riêng hoặc đòi g
 Q4 m Hormone nào vừa do thể vàng tiết ra, vừa giữ lớp niêm mạc tử cung dày để phôi làm tổ, và giảm mạnh thì gây hành kinh?
 ~ Progesterone|Insulin|Testosterone|Adrenaline
 : Sau khi trứng rụng, thể vàng tiết progesterone giữ niêm mạc tử cung dày. // Nếu trứng không được thụ tinh, thể vàng thoái hóa, progesterone giảm, niêm mạc bong ra gây hành kinh.
+Q2 m Biện pháp nào vừa giúp tránh thai vừa phòng bệnh lây qua đường tình dục?
+~ Bao cao su|Thuốc uống tránh thai|Dụng cụ tử cung|Uống vitamin
+: Bao cao su ngăn tinh trùng gặp trứng và ngăn tiếp xúc với mầm bệnh. Thuốc uống và dụng cụ tử cung không phòng được bệnh lây.
 
 # s8-09|Môi trường và quần thể sinh vật|Nhân tố sinh thái, giới hạn sinh thái, đặc trưng quần thể|Sinh thái & Môi trường|30
 > Cá rô phi chết khi nước lạnh dưới khoảng 5 đến 6 độ C, còn cá hồi lại sống khỏe trong nước lạnh. Mỗi loài có một vùng "dễ chịu" riêng.
@@ -466,11 +480,14 @@ Q4 s Một quần thể có 200 con thỏ. Trong một năm có 90 con sinh ra, 
 Quần xã là tập hợp các quần thể khác loài cùng sống trong một không gian, thời gian nhất định và có quan hệ gắn bó với nhau. Đặc trưng: độ đa dạng loài, loài ưu thế và loài đặc trưng. Ví dụ tràm là loài ưu thế ở rừng U Minh.
 ## Hệ sinh thái|anemone_with_zooxanthellae
 Hệ sinh thái gồm quần xã và môi trường sống của nó. Các thành phần: sinh vật sản xuất như cây xanh; sinh vật tiêu thụ như động vật; sinh vật phân giải như vi khuẩn, nấm; và các chất vô cơ, khí hậu.
+Sinh quyển là toàn bộ sinh vật cùng môi trường sống của chúng trên Trái Đất, gồm lớp đất, lớp không khí và lớp nước có sự sống. Sinh quyển chia thành các khu sinh học trên cạn như rừng mưa nhiệt đới, thảo nguyên, đồng rêu hàn đới; khu sinh học nước ngọt và khu sinh học biển.
 ## Chuỗi và lưới thức ăn|catapillar_feeding
 Chuỗi thức ăn là dãy các loài có quan hệ dinh dưỡng, loài trước là thức ăn của loài sau. Ví dụ: lúa, châu chấu, ếch, rắn. Lưới thức ăn gồm nhiều chuỗi thức ăn có mắt xích chung.
 Năng lượng truyền theo chuỗi thức ăn, chỉ khoảng 10 phần trăm được chuyển lên bậc dinh dưỡng kế tiếp, phần còn lại mất qua hô hấp, chất thải. Vì thế chuỗi thức ăn thường ngắn.
+Tháp sinh thái cho thấy độ lớn của từng bậc dinh dưỡng, gồm tháp số lượng, tháp sinh khối và tháp năng lượng. Tháp năng lượng luôn có đáy lớn, đỉnh nhỏ vì ở mỗi bậc phần lớn năng lượng mất đi do hô hấp và chất thải.
 ## Cân bằng tự nhiên và bảo vệ môi trường|crow
 Cân bằng tự nhiên là trạng thái ổn định của quần thể, quần xã, hệ sinh thái. Ô nhiễm môi trường do khí thải, rác, thuốc trừ sâu, nước thải. Bảo vệ môi trường: trồng rừng, tiết kiệm năng lượng, phân loại rác, dùng năng lượng sạch.
+Biến đổi khí hậu là sự thay đổi của khí hậu trong thời gian dài, hiện nay chủ yếu do con người thải quá nhiều khí nhà kính như carbon dioxide và methane. Hậu quả là nóng lên, nước biển dâng, hạn hán và bão mạnh hơn. Ta giảm phát thải bằng cách tiết kiệm điện, trồng rừng, dùng năng lượng sạch, đồng thời thích ứng như đắp đê, chọn giống chịu mặn. Bảo vệ động vật hoang dã là không săn bắt, không mua bán, không ăn thịt thú rừng và báo cho kiểm lâm khi phát hiện vi phạm.
 * Quần xã = Tập hợp các quần thể khác loài cùng sống và có quan hệ gắn bó với nhau
 * Hệ sinh thái = Quần xã cùng môi trường sống của nó
 * Sinh vật sản xuất = Sinh vật tự tạo chất hữu cơ như cây xanh
@@ -514,4 +531,10 @@ Q4 h Vẽ một lưới thức ăn trên đồng ruộng có ít nhất 6 sinh v
 Q4 s Cỏ tích lũy 50 000 kcal. Mỗi bậc sau nhận 10% năng lượng của bậc trước. Trong chuỗi cỏ → châu chấu → ếch → rắn, rắn nhận được bao nhiêu kilocalo?
 = 50
 : Châu chấu: 50 000 × 10% = 5000 kcal. // Ếch: 500 kcal. // Rắn: 50 kcal. Năng lượng giảm nhanh nên chuỗi thức ăn không thể quá dài.
+Q2 m Vì sao tháp năng lượng luôn có đáy lớn, đỉnh nhỏ?
+~ Vì mỗi bậc dinh dưỡng mất phần lớn năng lượng do hô hấp và chất thải|Vì sinh vật ở đỉnh luôn nhỏ bé|Vì sinh vật sản xuất không hô hấp|Vì năng lượng tăng dần qua từng bậc
+: Chỉ một phần nhỏ năng lượng, khoảng 10%, chuyển lên bậc sau nên bậc càng cao càng ít năng lượng.
+Q3 m Việc nào giúp con người thích ứng với biến đổi khí hậu, chứ không phải giảm phát thải?
+~ Chọn giống lúa chịu mặn|Tiết kiệm điện|Trồng thêm rừng|Đi xe đạp thay xe máy
+: Giống lúa chịu mặn giúp sống chung với nước biển dâng nên là thích ứng. Ba việc còn lại làm giảm khí nhà kính.
 

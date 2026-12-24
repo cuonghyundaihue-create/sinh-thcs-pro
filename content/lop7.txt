@@ -50,6 +50,7 @@ Q4 m Khi chạy nhanh, người nóng lên và ra mồ hôi. Chuyển hóa năng
 ## Quang hợp là gì|Rubisco-activity
 Quang hợp là quá trình lá cây sử dụng nước và khí carbon dioxide nhờ năng lượng ánh sáng đã được diệp lục hấp thụ để tổng hợp chất hữu cơ, chủ yếu là glucose, và giải phóng oxygen.
 Phương trình chữ: nước cộng carbon dioxide, nhờ ánh sáng và diệp lục, tạo thành glucose cộng oxygen.
+Thí nghiệm chứng minh: để cây trong tối hai ngày cho lá hết tinh bột, bịt giấy đen một phần lá rồi đưa cây ra nắng vài giờ. Đun lá trong cồn cách thủy để tẩy màu, nhúng vào dung dịch iodine. Phần được chiếu sáng chuyển xanh tím vì có tinh bột, phần bị bịt thì không.
 ## Lá phù hợp với quang hợp|Leaf
 Phiến lá dạng bản mỏng, rộng giúp thu nhiều ánh sáng. Lớp biểu bì có nhiều khí khổng để carbon dioxide đi vào, oxygen và hơi nước đi ra. Lục lạp chứa diệp lục hấp thụ ánh sáng. Gân lá vận chuyển nước đến lục lạp và đưa chất hữu cơ đi nuôi cây.
 ## Yếu tố ảnh hưởng|plant-axes
@@ -203,6 +204,7 @@ Q4 m Bôi kín vaseline (chất không cho khí và hơi nước đi qua) lên m
 > Không có máy bơm, vậy mà cây cổ thụ vẫn đưa được hàng trăm lít nước lên ngọn cao mấy chục mét mỗi ngày.
 ## Vai trò của nước|carrot
 Nước chiếm phần lớn khối lượng cơ thể sinh vật, ở người trưởng thành khoảng 60 đến 70 phần trăm. Nước là dung môi hòa tan và vận chuyển các chất, là nguyên liệu của quang hợp, giúp điều hòa thân nhiệt. Mất nhiều nước cơ thể sẽ mệt mỏi, có thể nguy hiểm tính mạng.
+Mỗi phân tử nước gồm một nguyên tử oxygen nối với hai nguyên tử hydrogen. Phía oxygen mang một phần điện tích âm, phía hydrogen mang một phần điện tích dương nên nước là phân tử phân cực. Nhờ tính phân cực, các phân tử nước hút nhau và hút chất tan, làm nước hòa tan được nhiều chất và kéo nhau thành cột nước liên tục trong mạch gỗ.
 ## Chất dinh dưỡng|bell-pepper
 Chất dinh dưỡng cung cấp nguyên liệu để xây dựng cơ thể và năng lượng. Thực vật cần chất khoáng như nitrogen, phosphorus, potassium. Người và động vật cần carbohydrate, protein, lipid, vitamin và chất khoáng.
 ## Hấp thụ và vận chuyển|Arabidopsis_DeepRoots
@@ -245,6 +247,9 @@ Q3 e Bóc một khoanh vỏ quanh cành cây (khoanh vỏ có mạch rây), sau 
 Q4 s Một cây hút vào 500 g nước trong một ngày. Lượng nước thoát ra qua lá chiếm 98%. Hỏi còn lại bao nhiêu gam nước cho các hoạt động khác?
 = 10
 : Phần nước còn lại chiếm 100% − 98% = 2%. // 500 × 2 : 100 = 10 g. Phần lớn nước hút vào được dùng để thoát hơi, giúp kéo nước lên và làm mát lá.
+Q2 m Tính chất nào giúp nước hòa tan được nhiều chất trong cơ thể sinh vật?
+~ Tính phân cực|Không có màu|Không có mùi|Dễ bay hơi khi đun
+: Phân tử nước có một đầu mang phần điện tích âm, một đầu mang phần điện tích dương nên hút được nhiều chất tan.
 
 # s7-06|Nước, dinh dưỡng và vận chuyển ở động vật|Nhu cầu nước, tiêu hóa, tuần hoàn|Trao đổi chất|25
 > Con người có thể nhịn ăn vài tuần nhưng chỉ nhịn nước được vài ngày. Nước và thức ăn đi đâu sau khi em nuốt?
@@ -399,6 +404,7 @@ Q4 m Muốn diệt muỗi mà không phun thuốc, cách nào chặn đúng vòn
 > Cắt một đoạn thân rau muống cắm xuống đất là có cây mới. Nhưng muốn có gà con thì phải có cả gà trống và gà mái. Vì sao?
 ## Sinh sản vô tính|Physcomitrella_patens
 Sinh sản vô tính không có sự kết hợp giữa giao tử đực và giao tử cái, con sinh ra giống nhau và giống cơ thể mẹ. Ở thực vật có sinh sản sinh dưỡng từ rễ, thân, lá như khoai lang, gừng, lá bỏng; và sinh sản bằng bào tử như rêu, dương xỉ. Ở động vật có nảy chồi như thủy tức, phân mảnh như giun dẹp, trinh sinh như ong.
+Ngoài nảy chồi, phân mảnh, một số loài còn sinh sản bằng cách trinh sản: trứng không thụ tinh vẫn phát triển thành cơ thể mới. Ở ong mật, trứng không được thụ tinh nở thành ong đực.
 ## Ứng dụng|potato
 Giâm cành, chiết cành, ghép cây và nuôi cấy mô giúp nhân nhanh giống cây tốt, giữ được đặc tính của cây mẹ. Ví dụ: giâm sắn, chiết cam, ghép hoa hồng, nuôi cấy mô lan.
 ## Sinh sản hữu tính ở thực vật|flower_of_Dioscorea_tokoro

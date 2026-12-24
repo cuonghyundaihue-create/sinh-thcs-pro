@@ -322,6 +322,7 @@ Q4 s Ở ruồi giấm 2n = 8. Có 5 tế bào sinh tinh cùng giảm phân bìn
 > Sinh con trai hay con gái phụ thuộc vào ai? Ngày xưa nhiều người đổ lỗi cho người mẹ, còn di truyền học lại nói khác.
 ## Nhiễm sắc thể giới tính|Karyotype
 Ở người, nữ có cặp NST giới tính XX, nam có XY. Mẹ tạo một loại trứng mang X. Bố tạo hai loại tinh trùng X và Y với tỉ lệ ngang nhau. Trứng gặp tinh trùng X sinh con gái, gặp tinh trùng Y sinh con trai, nên tỉ lệ nam nữ xấp xỉ 1 : 1. Hormone và môi trường cũng ảnh hưởng sự phân hóa giới tính ở nhiều loài.
+Ở người, mẹ chỉ tạo một loại trứng mang X, bố tạo hai loại tinh trùng X và Y với tỉ lệ bằng nhau. Các tinh trùng có cơ hội thụ tinh như nhau nên tỉ lệ giới tính lúc sinh xấp xỉ 1 : 1. Giới tính ở một số loài còn chịu ảnh hưởng của môi trường: nhiệt độ ấp trứng quyết định giới tính của nhiều loài rùa biển, hormone có thể làm cá đổi giới tính.
 ## Liên kết gene|FruitFly
 Morgan nghiên cứu ruồi giấm và phát hiện di truyền liên kết: các gene cùng nằm trên một NST di truyền cùng nhau. Nhờ vậy các tính trạng tốt có thể di truyền cùng nhau, giúp chọn giống.
 ## Đột biến cấu trúc NST|nst-vong
@@ -365,6 +366,9 @@ Q3 e Vì sao việc lựa chọn giới tính thai nhi bị pháp luật cấm? 
 Q4 s Một loài có 2n = 24. Tế bào sinh dưỡng của thể tam bội có nhiều hơn tế bào sinh dưỡng của thể ba nhiễm bao nhiêu nhiễm sắc thể?
 = 11
 : Thể ba nhiễm: 2n + 1 = 25. // Thể tam bội: 3n = 36. // Hiệu: 36 − 25 = 11 chiếc.
+Q3 m Vì sao tỉ lệ con trai và con gái lúc sinh xấp xỉ 1 : 1?
+~ Vì bố tạo hai loại tinh trùng X và Y bằng nhau, thụ tinh ngẫu nhiên|Vì mẹ tạo hai loại trứng X và Y bằng nhau|Vì mọi hợp tử đều mang XY|Vì nhiệt độ cơ thể mẹ quyết định giới tính
+: Mẹ XX chỉ cho trứng X. Bố XY cho tinh trùng X và Y với tỉ lệ bằng nhau, gặp trứng ngẫu nhiên tạo XX và XY xấp xỉ nhau.
 
 # s9-08|Di truyền học người|Tính trạng người, bệnh di truyền, hôn nhân cận huyết|Di truyền & Tiến hóa|25
 > Người mẹ bình thường vẫn có thể sinh con trai mù màu đỏ và xanh lục, còn con gái lại hiếm khi mắc. Bí mật nằm ở nhiễm sắc thể X.
@@ -372,6 +376,7 @@ Q4 s Một loài có 2n = 24. Tế bào sinh dưỡng của thể tam bội có 
 Khó nghiên cứu ở người vì sinh ít con, thế hệ dài và lí do đạo đức. Người ta dùng phương pháp nghiên cứu phả hệ, nghiên cứu trẻ sinh đôi, phân tích NST, phân tích DNA. Phả hệ là sơ đồ theo dõi một tính trạng qua nhiều thế hệ của một gia đình.
 ## Bệnh và tật di truyền|falciform-erythrocyte-2
 Bạch tạng do gene lặn trên NST thường làm thiếu sắc tố melanin. Mù màu và máu khó đông do gene lặn nằm trên NST X nên gặp nhiều ở nam giới. Hội chứng Down, Turner do đột biến số lượng NST. Tật thừa ngón tay thường do gene trội.
+Hội chứng Klinefelter do bộ nhiễm sắc thể giới tính là XXY, người bệnh là nam, thường cao, chân tay dài và khó có con. Câm điếc bẩm sinh có thể do gene lặn. Tật di truyền là các khiếm khuyết hình thái như khe hở môi, vòm miệng, dính ngón tay, thừa ngón tay; nhiều tật có thể phẫu thuật chỉnh sửa.
 ## Hôn nhân và tư vấn di truyền|Genetic_Counseling04
 Kết hôn cận huyết làm các gene lặn có hại dễ gặp nhau ở trạng thái đồng hợp, tăng nguy cơ con mắc bệnh. Luật Hôn nhân và gia đình cấm kết hôn giữa những người có họ trong phạm vi ba đời. Phụ nữ sinh con sau tuổi 35 có nguy cơ sinh con mắc Down cao hơn.
 ## Phòng ngừa|Vaccine_bottle
@@ -416,6 +421,9 @@ Q4 s Bố mẹ đều Aa, a gây bệnh. Xác suất sinh hai con đều không 
 Q4 m Mù màu do gene lặn nằm trên nhiễm sắc thể X. Bố bình thường, mẹ bình thường nhưng ông ngoại bị mù màu. Xác suất sinh một con trai mù màu trong một lần sinh là bao nhiêu?
 ~ 1/4|1/2|3/4|0
 : Mẹ nhận X mang gene bệnh từ ông ngoại nên là người mang gene, bố cho con trai nhiễm sắc thể Y. // Xác suất sinh con trai là 1/2, con trai nhận X bệnh từ mẹ là 1/2. // 1/2 × 1/2 = 1/4.
+Q2 m Người có bộ nhiễm sắc thể giới tính XXY mắc hội chứng nào?
+~ Klinefelter|Turner|Down|Bạch tạng
+: XXY là hội chứng Klinefelter. Turner chỉ có một X, Down thừa một nhiễm sắc thể số 21.
 
 # s9-09|Công nghệ di truyền|Kĩ thuật gene, ứng dụng và đạo đức sinh học|Di truyền & Tiến hóa|25
 > Insulin chữa đái tháo đường ngày xưa phải lấy từ tụy lợn. Ngày nay người ta giao việc đó cho vi khuẩn E. coli.
@@ -474,6 +482,8 @@ Tiến hóa sinh học là quá trình thay đổi các đặc tính di truyền
 Chọn lọc nhân tạo là con người chọn, nhân giống những cá thể có đặc điểm mong muốn, tạo ra nhiều giống vật nuôi, cây trồng từ một loài ban đầu. Ví dụ súp lơ, bắp cải, su hào đều có nguồn gốc từ một loài cải dại.
 ## Chọn lọc tự nhiên|moth_adult_icon
 Theo Darwin, các cá thể trong quần thể có biến dị. Trong môi trường nhất định, cá thể mang đặc điểm thích nghi sống sót và sinh sản nhiều hơn, truyền đặc điểm đó cho đời sau. Qua nhiều thế hệ, đặc điểm thích nghi trở nên phổ biến. Ví dụ: vi khuẩn kháng kháng sinh, bướm sâu đo bạch dương ở vùng công nghiệp Anh.
+Lamarck là người sớm đưa ra học thuyết tiến hóa. Ông cho rằng cơ quan dùng nhiều thì phát triển và đặc điểm có được trong đời sẽ truyền cho con. Ngày nay ta biết biến đổi có được do luyện tập không di truyền. Darwin giải thích đúng hơn bằng chọn lọc tự nhiên trên các biến dị có sẵn.
+Thuyết tiến hóa tổng hợp hiện đại kết hợp Darwin với di truyền học. Nguồn biến dị là đột biến và biến dị tổ hợp. Các nhân tố tiến hóa gồm đột biến, di nhập gene, chọn lọc tự nhiên, yếu tố ngẫu nhiên và giao phối không ngẫu nhiên. Tiến hóa nhỏ là sự thay đổi tần số allele, thành phần kiểu gene của quần thể, dẫn tới hình thành loài mới. Tiến hóa lớn là quá trình hình thành các bậc trên loài như chi, họ, bộ.
 ## Lịch sử sự sống và loài người|monkey
 Trái Đất hình thành khoảng 4,6 tỉ năm trước, sự sống xuất hiện khoảng 3,8 đến 3,5 tỉ năm trước. Tế bào nhân sơ có trước, rồi đến nhân thực, đa bào, động vật lên cạn. Loài người hiện đại Homo sapiens xuất hiện ở châu Phi khoảng 300 nghìn đến 200 nghìn năm trước.
 * Tiến hóa = Sự thay đổi đặc tính di truyền của quần thể qua các thế hệ
@@ -518,4 +528,10 @@ Q4 h Vẽ trục thời gian các mốc: Trái Đất hình thành, sự sống 
 Q4 m Sau nhiều năm phun cùng một loại thuốc, sâu hại kháng thuốc ngày càng nhiều. Giải thích nào đúng theo chọn lọc tự nhiên?
 ~ Một số cá thể có sẵn biến dị kháng thuốc sống sót và sinh sản nhiều hơn|Từng con sâu tập quen dần với thuốc rồi truyền cho con|Thuốc tạo ra đúng biến dị kháng thuốc mà sâu cần|Sâu thay đổi gene theo ý muốn để thích nghi
 : Trong quần thể đã có sẵn vài cá thể mang biến dị kháng thuốc. // Thuốc diệt các con còn lại, các con kháng thuốc sinh sản nên tỉ lệ tăng qua từng thế hệ.
+Q2 m Quan điểm nào là của Lamarck và ngày nay được coi là chưa đúng?
+~ Đặc điểm có được do luyện tập trong đời truyền cho con|Cá thể mang biến dị có lợi sống sót nhiều hơn|Các loài có chung nguồn gốc|Đột biến tạo ra allele mới
+: Biến đổi do luyện tập không làm thay đổi gene trong giao tử nên không di truyền.
+Q3 m Tiến hóa nhỏ là gì?
+~ Sự thay đổi tần số allele và thành phần kiểu gene của quần thể|Sự hình thành các chi, họ, bộ mới|Sự nhỏ dần của cơ thể sinh vật|Sự thay đổi của một cá thể trong đời
+: Tiến hóa nhỏ diễn ra ở cấp quần thể và có thể dẫn đến loài mới. Hình thành chi, họ, bộ là tiến hóa lớn.
 

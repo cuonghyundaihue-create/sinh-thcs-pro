@@ -3,7 +3,7 @@ import { Check, Lightbulb, X } from "lucide-react";
 import type { AnswerInput, GradeResult, Question } from "../types";
 import { TYPE } from "../types";
 import { getLesson } from "../engine/content";
-import { hints } from "../engine/learning";
+import { hints, passage, whyWrong } from "../engine/learning";
 import { HandwritingCanvas } from "./HandwritingCanvas";
 import { Level, Speak } from "./ui";
 
@@ -35,9 +35,11 @@ export function Solution({ q, r, value, onChecked }: { q: Question; r: GradeResu
   return (
     <section className={`mt-5 rounded-lg border-l-4 px-5 py-4 ${r.correct ? "border-emerald-600 bg-emerald-50" : "border-amber-500 bg-amber-50"}`} aria-live="polite">
       <div className="flex flex-wrap items-center justify-between gap-2"><strong className="text-lg" data-testid="feedback">{r.feedback}</strong><span className="font-semibold">{r.score}/{r.max} điểm</span></div>
+      {!r.correct && whyWrong(q, value) && <p className="mt-2"><strong>Chỗ sai của em. </strong>{whyWrong(q, value)}</p>}
       {q.rubric && <ul className="mt-3 grid gap-1.5">{q.rubric.map((c) => { const on = r.matched.includes(c.id); return <li key={c.id}>{onChecked ? <label className="flex cursor-pointer items-start gap-2"><input type="checkbox" className="mt-1.5 h-4 w-4 accent-teal-700" checked={on} onChange={() => onChecked(on ? r.matched.filter((x) => x !== c.id) : [...r.matched, c.id])} disabled={q.type === "handwriting" && !value.ink?.length} /><span>{c.label}</span></label> : <span className="flex items-start gap-2">{on ? <Check size={18} className="mt-0.5 text-emerald-700" /> : <X size={18} className="mt-0.5 text-rose-700" />}{c.label}</span>}</li>; })}</ul>}
       {q.rubric && onChecked && <p className="mt-2 text-sm text-slate-700">{q.type === "essay" ? "Phần mềm chấm theo từ khóa nên có thể sót. Em so với bài mẫu rồi đánh dấu lại cho đúng." : "Em so hình của mình với hướng dẫn rồi đánh dấu các ý đã đạt."}</p>}
       <div className="mt-3"><div className="flex items-center gap-2 font-semibold">{q.rubric ? "Bài mẫu" : "Lời giải"}{!q.id.includes(":") && <Speak small k={`${q.id}-giai`} label="Nghe giải" />}</div>{q.solutionSteps.map((s, i) => <p key={i} className="mt-1">{s}</p>)}</div>
+      {!r.correct && <div className="mt-3 rounded-lg bg-white px-4 py-3 text-slate-800"><strong>Đọc lại trong bài, mục “{passage(q).section}”. </strong>{passage(q).text}</div>}
     </section>
   );
 }

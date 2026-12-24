@@ -10,6 +10,7 @@ Kính hiển vi quang học phóng to ảnh khoảng từ 40 đến 3000 lần, 
 Bước một, chọn vật kính nhỏ nhất, thường là 10x, để dễ tìm mẫu. Bước hai, điều chỉnh ánh sáng. Bước ba, đặt tiêu bản lên bàn kính và kẹp lại. Bước bốn, vặn ốc to để hạ vật kính gần sát tiêu bản, mắt nhìn từ bên ngoài để không làm vỡ kính. Bước năm, nhìn vào thị kính và vặn ốc to từ từ nâng vật kính lên đến khi thấy mẫu, rồi dùng ốc nhỏ để ảnh rõ nét.
 ## An toàn trong phòng thực hành|protectivegown
 Luôn mặc áo choàng, đeo kính bảo vệ và găng tay khi cần. Chỉ làm thí nghiệm khi có giáo viên hướng dẫn. Không ăn uống, không nếm hay ngửi trực tiếp hóa chất. Làm xong phải thu dọn, bỏ rác đúng nơi và rửa tay bằng xà phòng.
+Trước khi làm, em đọc các kí hiệu cảnh báo dán trên chai lọ và tường. Hình thoi hoặc tam giác có ngọn lửa là chất dễ cháy, giọt chất lỏng chảy xuống bàn tay là chất ăn mòn, đầu lâu xương chéo là chất độc, ba vòng cung giao nhau là nguy hiểm sinh học. Biển tròn viền đỏ có gạch chéo là việc bị cấm.
 * Thị kính = Bộ phận của kính hiển vi mà ta đặt mắt vào để nhìn
 * Vật kính = Bộ phận của kính hiển vi nằm sát tiêu bản, phóng to vật ở lần thứ nhất
 * Tiêu bản = Lam kính có sẵn mẫu vật để quan sát dưới kính hiển vi
@@ -52,6 +53,9 @@ Q4 h Vẽ sơ đồ đơn giản của kính hiển vi quang học và ghi chú:
 Q4 s Dưới kính hiển vi 400 lần, ảnh một tế bào dài 20 mm. Chiều dài thật của tế bào là bao nhiêu micrômét? (1 mm = 1000 µm)
 = 50
 : Kích thước thật bằng kích thước ảnh chia cho độ phóng đại: 20 : 400 = 0,05 mm. // Đổi đơn vị: 0,05 × 1000 = 50 µm.
+Q1 m Kí hiệu đầu lâu xương chéo trên chai hóa chất cho biết điều gì?
+~ Chất độc|Chất dễ cháy|Chất ăn mòn|Nguy hiểm sinh học
+: Đầu lâu xương chéo là kí hiệu chất độc. Ngọn lửa mới là chất dễ cháy.
 
 # s6-02|Tế bào, đơn vị cơ bản của sự sống|Hình dạng, kích thước, các thành phần chính; tế bào nhân sơ và nhân thực|Tế bào & Cơ thể|35
 > Ngôi nhà được xây từ những viên gạch. Cây cà chua, con cá hay chính em cũng được xây từ những viên gạch rất nhỏ, gọi là tế bào.

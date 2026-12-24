@@ -2,24 +2,54 @@ import type { AnswerInput, Attempt, Database, Difficulty, Grade, GradeResult, Le
 import { GRADES, LESSONS, curated, getLesson, getQuestion, lessonsOf } from "./content";
 import { addDays, dayKey, diffDays, weekStart } from "./date";
 import { generate } from "./generator";
-import { gradeQuestion } from "./grader";
+import { gradeQuestion, readNumbers } from "./grader";
 import { makeRng, newSeed, type Rng } from "./rng";
 
 /* ---------- Gợi ý 3 tầng và điểm kinh nghiệm ---------- */
 const KEEP = [1, 0.8, 0.5, 0.2];
+const words = (s: string) => new Set(s.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter((w) => w.length > 2));
+const SENT = new Map<string, { section: string; text: string; w: Set<string> }[]>();
+const sentences = (l: Lesson) => { let x = SENT.get(l.id); if (!x) { x = l.sections.flatMap((s) => s.body.flatMap((b) => b.split(/(?<=[.!?])\s+(?=\p{Lu})/u)).map((text) => ({ section: s.title, text, w: words(s.title + " " + text) }))); SENT.set(l.id, x); } return x; };
+/** Câu trong bài học sát với câu hỏi nhất: từ càng hiếm trong bài càng nặng, từ trong đáp án nặng gấp đôi. */
+export function passage(q: Question): { section: string; text: string } {
+  const l = getLesson(q.lessonId)!, all = sentences(l), ask = words(q.prompt), ans = words(q.finalAnswer + " " + (q.type === "mcq" ? "" : q.solutionSteps.join(" ")));
+  const rare = (w: string) => Math.log(1 + all.length / (1 + all.filter((s) => s.w.has(w)).length));
+  const point = (s: { w: Set<string> }) => { let n = 0; for (const w of s.w) n += rare(w) * ((ask.has(w) ? 1 : 0) + (ans.has(w) ? 2 : 0)); return n / Math.sqrt(8 + s.w.size); };
+  const best = all.map((s) => ({ s, n: point(s) })).sort((x, y) => y.n - x.n)[0].s;
+  const next = all[all.indexOf(best) + 1]; return { section: best.section, text: next?.section === best.section && best.text.length < 140 ? `${best.text} ${next.text}` : best.text };
+}
+/** Chỉ ra chỗ sai cụ thể khi nhận ra được: lẫn khái niệm, hiểu nhầm hay gặp, dừng giữa chừng, sai đơn vị. */
+export function whyWrong(q: Question, a: AnswerInput): string | undefined {
+  if (q.type === "mcq") {
+    const o = a.option === undefined ? "" : q.options![a.option], k = o.toLowerCase();
+    if (!o || a.option === q.correct) return undefined;
+    for (const l of LESSONS) {
+      const t = l.terms.find((x) => x.term.toLowerCase() === k); if (t) return `“${t.term}” là: ${t.def}.`;
+      const d = l.terms.find((x) => x.def === o); if (d) return `Điều em chọn là nói về “${d.term}”.`;
+      const m = l.mistakes.find((x) => x.wrong === o); if (m) return `Đây là chỗ hay nhầm. Đúng ra: ${m.right}.`;
+    }
+    return undefined;
+  }
+  if (q.type !== "short_answer") return undefined;
+  const right = readNumbers(q.finalAnswer)[0], mine = readNumbers(a.text ?? "")[0];
+  if (!right || !mine || Math.abs(right - mine) < 1e-9) return undefined;
+  const near = (x: number, y: number) => Math.abs(x / y - 1) < 1e-6;
+  for (const f of [10, 100, 1000]) if (near(mine, right * f) || near(mine * f, right)) return `Kết quả lệch đúng ${f} lần. Em xem lại chỗ đặt dấu phẩy hoặc đổi đơn vị.`;
+  const mid = q.solutionSteps.slice(0, -1).findIndex((s) => (s.match(/\d[\d.,]*/g) ?? []).some((x) => readNumbers(x.replace(/[.,]$/, "")).some((y) => y && near(y, mine))) && !q.prompt.includes((a.text ?? "").trim()));
+  if (mid >= 0) return `Số ${a.text!.trim()} mới là kết quả giữa chừng. Còn bước: ${q.solutionSteps[mid + 1]}`;
+  if (near(mine, right * 2) || near(mine * 2, right)) return "Kết quả lệch đúng 2 lần. Em xem lại đã nhân đôi hoặc chia đôi đúng chưa.";
+  return undefined;
+}
 export function hints(q: Question): { title: string; text: string }[] {
-  const l = getLesson(q.lessonId)!;
-  const words = (s: string) => new Set(s.toLowerCase().split(/[^\p{L}\p{N}]+/u).filter((w) => w.length > 2));
-  const w = words(`${q.prompt} ${q.solutionSteps.join(" ")}`);
-  const best = l.sections.map((s) => ({ s, n: [...words(s.title + " " + s.body.join(" "))].filter((x) => w.has(x)).length })).sort((a, b) => b.n - a.n)[0].s;
+  const l = getLesson(q.lessonId)!, best = passage(q);
   const steps = q.solutionSteps;
   const two = q.type === "mcq" ? `Loại bớt hai phương án: ${q.options!.filter((_, i) => i !== q.correct).slice(0, 2).map((o) => `“${o}”`).join(" và ")} không đúng.`
     : q.rubric ? `Bài làm nên có: ${q.rubric.slice(0, Math.ceil(q.rubric.length / 2)).map((c) => c.label.toLowerCase()).join("; ")}.`
     : steps.length > 1 ? steps[0] : `Đáp án là ${/^\d/.test(q.finalAnswer) ? "một con số" : `một cụm có ${q.finalAnswer.split(" ").length} tiếng, bắt đầu bằng chữ “${q.finalAnswer[0]}”`}.`;
   return [
-    { title: "Nhớ lại bài học", text: `Xem lại mục “${best.title}” của bài ${l.title}.` },
+    { title: "Nhớ lại bài học", text: `Xem lại mục “${best.section}” của bài ${l.title}.` },
     { title: "Gợi ý cách làm", text: two },
-    { title: "Hướng dẫn gần đủ", text: q.rubric ? `Các ý cần có: ${q.rubric.map((c) => c.label.toLowerCase()).join("; ")}.` : steps.length > 1 && q.type !== "mcq" ? steps.slice(0, -1).join(" ") + " Em làm nốt bước cuối nhé." : best.body[0] }
+    { title: "Hướng dẫn gần đủ", text: q.rubric ? `Các ý cần có: ${q.rubric.map((c) => c.label.toLowerCase()).join("; ")}.` : steps.length > 1 && q.type !== "mcq" ? steps.slice(0, -1).join(" ") + " Em làm nốt bước cuối nhé." : `Trong bài có viết: “${best.text}”` }
   ];
 }
 export function xpFor(q: Question, r: GradeResult, hint: number, mode: Mode, solvedBefore: boolean): number {

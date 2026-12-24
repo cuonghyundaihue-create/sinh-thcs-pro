@@ -1,10 +1,11 @@
 import { describe, expect, it } from "vitest";
 import fs from "node:fs"; import os from "node:os"; import path from "node:path";
 import { gradeQuestion, hasKeyword, matchShort, readNumbers } from "../src/engine/grader";
-import { EXAMS, PLACEMENT_LENGTH, STEPS, attemptsOf, buildExam, dailyPlan, evaluation, hints, leaderboard, levelFor, makeAttempt, mistakes, nextPlacement, placementResult, streak, sum, totals, type ExamKind, type PlacementState } from "../src/engine/learning";
+import { EXAMS, PLACEMENT_LENGTH, STEPS, attemptsOf, buildExam, dailyPlan, evaluation, hints, leaderboard, levelFor, makeAttempt, mistakes, nextPlacement, placementResult, streak, sum, totals, whyWrong, type ExamKind, type PlacementState } from "../src/engine/learning";
 import { LESSONS, QUESTIONS, getQuestion, lessonsOf } from "../src/engine/content";
 import { addDays, dayKey, diffDays, weekStart } from "../src/engine/date";
 import { makeRng } from "../src/engine/rng";
+import { rebuildGenerated } from "../src/engine/generator";
 import { codon, ecosystem, photosynthesis, punnett, selectGeneration, transcribe, translate } from "../src/engine/labs";
 import { createUser, emptyDb, mergeBackup, migrate, verifyPassword } from "../src/services/db";
 import { readDb, writeDb } from "../electron/storage";
@@ -70,3 +71,11 @@ describe("thí nghiệm ảo", () => {
   it("quang hợp, chọn lọc, hệ sinh thái có xu hướng đúng", () => { expect(photosynthesis(0, 0.1, 30).rate).toBe(0); expect(photosynthesis(80, 0.1, 30).rate).toBeGreaterThan(photosynthesis(20, 0.1, 30).rate); expect(photosynthesis(80, 0.1, 45).rate).toBeLessThan(photosynthesis(80, 0.1, 30).rate); const r = makeRng(1); let d = 6; for (let i = 0; i < 25; i++) d = selectGeneration(d, 60, true, r).nextDark; expect(d).toBeGreaterThan(45); const a = ecosystem(500, 40, 8), b = ecosystem(500, 40, 0); expect(a.at(-1)!.r).toBeGreaterThan(0); expect(a.at(-1)!.f).toBeGreaterThan(0); expect(b.at(-1)!.r).toBeGreaterThan(a.at(-1)!.r); expect(b.at(-1)!.g).toBeLessThan(a.at(-1)!.g); expect(ecosystem(500, 0, 8).at(-1)!.f).toBe(0); });
 });
 void LESSONS; void getQuestion;
+
+describe("chỉ ra chỗ sai", () => {
+  it("nhận ra kết quả giữa chừng, sai đơn vị, lẫn khái niệm và không báo sai khi đúng", () => {
+    const q = getQuestion("s6-01-q09")!; expect(whyWrong(q, { text: "0,05" })).toContain("1000 lần"); expect(whyWrong(q, { text: "50" })).toBeUndefined();
+    const k = getQuestion("s9-03-q09")!; expect(whyWrong(k, { text: "1200" })).toContain("giữa chừng");
+    for (const l of LESSONS) for (let i = 0; i < 20; i++) { const g = rebuildGenerated(`sinh:${["thuatngu", "dinhnghia", "haynham"][i % 3]}:${l.id}:${i}`)!; g.options!.forEach((_, o) => (o === g.correct ? expect(whyWrong(g, { option: o })).toBeUndefined() : expect(whyWrong(g, { option: o })).toBeTruthy())); }
+  });
+});

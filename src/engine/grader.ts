@@ -1,0 +1,74 @@
+import type { AnswerInput, GradeResult, Question } from "../types";
+
+const strip = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D");
+export const cleanText = (s: string) => s.normalize("NFC").toLowerCase().replace(/[.,;!?"'“”()]/g, " ").replace(/\s+/g, " ").trim();
+const compact = (s: string) => s.replace(/[\s\-–'’5′3]/g, "");
+const hasMarks = (s: string) => strip(s) !== s;
+
+/** Đọc số kiểu Việt Nam: 1.500 là một nghìn rưỡi, 0,5 là một nửa. Trả về mọi cách hiểu hợp lệ. */
+export function readNumbers(raw: string): number[] {
+  const s = raw.normalize("NFC").trim().replace(/−/g, "-").replace(/^[^\d]*=\s*/, "");
+  const m = /^(-?\d[\d.,\s]*)(?:\s*\/\s*(\d[\d.,]*))?\s*(%|[^\d]*)$/.exec(s);
+  if (!m) return [];
+  const one = (t: string): number[] => {
+    const u = t.trim().replace(/[.,]$/, "").replace(/(\d)\s+(?=\d{3}\b)/g, "$1");
+    if (/\s/.test(u)) return [];
+    const out: number[] = [];
+    if (/^-?\d+$/.test(u)) return [Number(u)];
+    if (/^-?\d{1,3}(\.\d{3})+(,\d+)?$/.test(u)) out.push(Number(u.replace(/\./g, "").replace(",", ".")));
+    if (/^-?\d+,\d+$/.test(u)) out.push(Number(u.replace(",", ".")));
+    if (/^-?\d+\.\d+$/.test(u) && !out.length) out.push(Number(u));
+    return out;
+  };
+  const a = one(m[1]);
+  if (!m[2]) return a;
+  const b = one(m[2]);
+  return a.flatMap((x) => b.filter((y) => y !== 0).map((y) => x / y));
+}
+
+const isGenotype = (s: string) => /^[ABDXYabdy]{1,8}$/.test(s.trim()) && /[A-Z]/.test(s);
+
+export function matchShort(accepted: string[], answer: string): boolean {
+  const a = answer.normalize("NFC").trim();
+  if (!a) return false;
+  return accepted.some((k) => {
+    if (isGenotype(k)) return a.replace(/\s/g, "") === k.replace(/\s/g, "");
+    const kn = readNumbers(k);
+    if (kn.length) {
+      const an = readNumbers(a);
+      const pct = /%/.test(k), apct = /%/.test(a);
+      return an.some((x) => kn.some((y) => Math.abs(x - y) < 1e-6 || (pct !== apct && Math.abs(pct ? x * 100 - y : x - y * 100) < 1e-6)));
+    }
+    const x = cleanText(a), y = cleanText(k);
+    if (x === y) return true;
+    if (/^[acgtu\s\-–'’5′3]+$/i.test(k)) return compact(x) === compact(y);
+    if (/^\d+(\s*:\s*\d+)+$/.test(k)) return x.replace(/\s/g, "") === y.replace(/\s/g, "");
+    return !hasMarks(x) && x === strip(y);
+  });
+}
+
+const escape = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+export function hasKeyword(text: string, kw: string): boolean {
+  let t = cleanText(text), k = cleanText(kw);
+  if (!hasMarks(t)) { t = strip(t); k = strip(k); }
+  return new RegExp(`(^|[^\\p{L}\\p{N}])${escape(k)}($|[^\\p{L}\\p{N}])`, "u").test(t);
+}
+
+/** Máy chấm trắc nghiệm, điền đáp án, tự luận theo từng ý; bài viết tay chỉ tính ý học sinh tự đối chiếu. */
+export function gradeQuestion(q: Question, a: AnswerInput): GradeResult {
+  const max = q.maxPoints;
+  if (q.type === "mcq" || q.type === "short_answer") {
+    const ok = q.type === "mcq" ? a.option === q.correct : matchShort(q.accepted ?? [], a.text ?? "");
+    return { score: ok ? max : 0, max, correct: ok, matched: [], feedback: ok ? "Đúng rồi!" : `Chưa đúng. Đáp án: ${q.finalAnswer}` };
+  }
+  const rubric = q.rubric ?? [];
+  const self = a.checked;
+  const text = a.text ?? "";
+  const matched = q.type === "handwriting" && !a.ink?.length ? []
+    : self ? rubric.filter((c) => self.includes(c.id)).map((c) => c.id)
+    : q.type === "essay" ? rubric.filter((c) => c.keywords?.some((k) => hasKeyword(text, k))).map((c) => c.id) : [];
+  const score = rubric.filter((c) => matched.includes(c.id)).reduce((s, c) => s + c.points, 0);
+  const correct = max > 0 && score / max >= 0.75;
+  return { score, max, correct, matched, feedback: `Đạt ${matched.length}/${rubric.length} ý.${score < max ? " Xem ý còn thiếu bên dưới." : ""}` };
+}
+export const isAnswered = (q: Question, a?: AnswerInput) => !!a && (q.type === "mcq" ? a.option !== undefined : q.type === "handwriting" ? !!a.ink?.length : !!a.text?.trim());

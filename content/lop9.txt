@@ -1,0 +1,521 @@
+# s9-01|Mendel và quy luật phân li|Tính trạng, allele, kiểu gene, phép lai một cặp tính trạng|Di truyền|40
+> Bố mẹ đều tóc xoăn mà con lại tóc thẳng. Hơn 150 năm trước, một tu sĩ trồng đậu trong vườn tu viện đã tìm ra lời giải.
+## Di truyền và biến dị|Genetic_Counseling01
+Di truyền là quá trình truyền đạt các đặc điểm từ thế hệ này sang thế hệ khác. Biến dị là hiện tượng con sinh ra khác nhau và khác bố mẹ. Gregor Mendel (1822 – 1884) là người đặt nền móng cho di truyền học nhờ thí nghiệm trên đậu hà lan.
+## Các khái niệm|white-beans
+Tính trạng là đặc điểm của cơ thể như màu hoa. Cặp tính trạng tương phản là hai trạng thái trái ngược của một tính trạng, ví dụ hoa tím và hoa trắng. Allele là các trạng thái khác nhau của cùng một gene. Kiểu gene là tổ hợp các allele, kiểu hình là đặc điểm biểu hiện ra ngoài.
+Cơ thể đồng hợp có hai allele giống nhau như AA, aa. Cơ thể dị hợp có hai allele khác nhau như Aa.
+## Thí nghiệm của Mendel|flower_of_Dioscorea_tokoro
+Mendel lai đậu hoa tím thuần chủng với hoa trắng thuần chủng. F1 toàn hoa tím. Cho F1 tự thụ phấn, F2 có tỉ lệ xấp xỉ 3 hoa tím, 1 hoa trắng. Tính trạng biểu hiện ở F1 là trội, tính trạng ẩn đi ở F1 là lặn.
+Quy luật phân li: mỗi tính trạng do một cặp allele quy định, khi hình thành giao tử, các allele phân li đồng đều về các giao tử, mỗi giao tử chỉ chứa một allele.
+## Phép lai phân tích|Genetic_Counseling03
+Lai phân tích là lai cá thể mang tính trạng trội chưa biết kiểu gene với cá thể mang tính trạng lặn. Nếu con đồng tính thì cá thể đó đồng hợp, nếu con phân tính 1 trội, 1 lặn thì cá thể đó dị hợp.
+* Tính trạng = Đặc điểm về hình thái, cấu tạo, sinh lí của cơ thể
+* Allele = Các trạng thái khác nhau của cùng một gene
+* Kiểu gene = Tổ hợp các allele của cơ thể
+* Kiểu hình = Tổ hợp các tính trạng biểu hiện ra bên ngoài của cơ thể
+* Thể đồng hợp = Cá thể mang hai allele giống nhau của một gene
+* Thể dị hợp = Cá thể mang hai allele khác nhau của một gene
+* Lai phân tích = Phép lai giữa cá thể mang tính trạng trội với cá thể mang tính trạng lặn
+! Tỉ lệ 3 : 1 nghĩa là cứ 4 con thì chắc chắn có 1 con lặn || Đó là xác suất, chỉ thấy rõ khi số con đủ lớn
+! Tính trạng trội luôn phổ biến hơn trong đời sống || Trội chỉ nói về việc lấn át allele lặn khi dị hợp, không nói về độ phổ biến
+? Lai một cặp tính trạng || Ở đậu hà lan, A quy định hạt vàng trội hoàn toàn so với a hạt xanh. Cho Aa × Aa, xác định tỉ lệ kiểu gene, kiểu hình đời con.
+- Mỗi bên cho giao tử 1/2 A và 1/2 a.
+- Đời con: 1/4 AA, 2/4 Aa, 1/4 aa.
+=> Kiểu gene 1 AA : 2 Aa : 1 aa; kiểu hình 3 hạt vàng : 1 hạt xanh
+Q1 m Kiểu gene nào là dị hợp?
+~ Aa|AA|aa|BB
+: Dị hợp là mang hai allele khác nhau.
+Q1 m Mendel dùng đối tượng nào làm thí nghiệm chính?
+~ Đậu hà lan|Ruồi giấm|Cây ngô|Chuột
+: Đậu hà lan tự thụ phấn chặt chẽ, có nhiều tính trạng tương phản rõ ràng.
+Q2 m A trội hoàn toàn so với a. Phép lai Aa × aa cho đời con có tỉ lệ kiểu hình nào?
+~ 1 trội : 1 lặn|3 trội : 1 lặn|Toàn trội|Toàn lặn
+: Aa cho giao tử A và a; aa chỉ cho a. Con là 1 Aa : 1 aa.
+Q2 s Cho Aa × Aa, xác suất sinh con có kiểu gene aa là bao nhiêu phần trăm?
+= 25
+: 1/2 a × 1/2 a = 1/4 = 25%.
+Q3 m Cây hoa tím chưa biết kiểu gene lai với cây hoa trắng, đời con 51 tím, 49 trắng. Cây hoa tím có kiểu gene gì? (A tím trội so với a trắng)
+~ Aa|AA|aa|Không xác định được
+: Đời con xấp xỉ 1 : 1 nên cây hoa tím cho hai loại giao tử, kiểu gene Aa.
+Q3 s Cho Aa × Aa thu được 400 cây con, A cao trội hoàn toàn so với a thấp. Theo lí thuyết có bao nhiêu cây cao?
+= 300
+: Tỉ lệ 3 cao : 1 thấp. // Số cây cao là 3/4 × 400 = 300.
+Q3 e Bố mẹ đều mắt đen sinh con mắt nâu sáng. Giả sử màu mắt do một gene, D mắt đen trội so với d. Hãy viết kiểu gene bố mẹ và giải thích.
++ Nêu con mang tính trạng lặn có kiểu gene dd :: dd
++ Nêu con nhận một d từ bố và một d từ mẹ :: từ bố,từ mẹ,mỗi bên,nhận
++ Kết luận bố mẹ đều có kiểu gene Dd :: dd,dị hợp
+: Con mắt nâu sáng là tính trạng lặn, kiểu gene dd. // Con nhận một allele d từ bố và một allele d từ mẹ. // Bố mẹ mắt đen nên có D. Vậy cả hai đều có kiểu gene Dd. Thực tế màu mắt do nhiều gene quy định, đây là bài toán đơn giản hóa.
+Q4 h Viết sơ đồ lai hoàn chỉnh từ P thuần chủng hoa tím × hoa trắng đến F2, ghi đủ kiểu gene, giao tử, kiểu hình.
++ P: AA × aa và giao tử đúng
++ F1: Aa toàn hoa tím
++ F2: 1 AA : 2 Aa : 1 aa và 3 tím : 1 trắng
+: P: AA (tím) × aa (trắng). GP: A; a. F1: Aa (100% tím). F1 × F1: Aa × Aa. GF1: A, a; A, a. F2: 1 AA : 2 Aa : 1 aa; 3 tím : 1 trắng.
+Q4 m Cho cây hoa tím (trội) chưa rõ kiểu gene lai với cây hoa trắng, đời con có 48 cây tím và 52 cây trắng. Cây hoa tím ban đầu có kiểu gene nào?
+~ Aa|AA|aa|AA hoặc Aa đều phù hợp
+: Đời con xấp xỉ 1 tím : 1 trắng. // Cây trắng aa chỉ cho giao tử a, nên cây tím phải cho cả A và a, tức là Aa. Nếu là AA thì đời con toàn tím.
+
+# s9-02|Quy luật phân li độc lập|Phép lai hai cặp tính trạng và biến dị tổ hợp|Di truyền|35
+> Một nhà có bốn anh em ruột mà không ai giống ai hoàn toàn. Toán học của các tổ hợp gene giải thích điều đó.
+## Thí nghiệm của Mendel|white-beans
+Mendel lai đậu hạt vàng, vỏ trơn thuần chủng với hạt xanh, vỏ nhăn thuần chủng. F1 toàn hạt vàng, trơn. Cho F1 tự thụ phấn, F2 xấp xỉ 9 vàng trơn, 3 vàng nhăn, 3 xanh trơn, 1 xanh nhăn.
+## Quy luật|meiosis
+Mỗi tính trạng xét riêng đều có tỉ lệ 3 trội, 1 lặn. Tỉ lệ 9 : 3 : 3 : 1 chính là tích của hai tỉ lệ 3 : 1. Quy luật phân li độc lập: các cặp allele quy định các tính trạng khác nhau phân li độc lập với nhau trong quá trình hình thành giao tử.
+Điều kiện: các cặp gene nằm trên các cặp nhiễm sắc thể tương đồng khác nhau.
+## Biến dị tổ hợp|Genetic_Counseling05
+Biến dị tổ hợp là sự tổ hợp lại các tính trạng của bố mẹ, tạo ra kiểu hình khác bố mẹ, ví dụ hạt vàng nhăn và xanh trơn ở F2. Biến dị tổ hợp làm sinh vật đa dạng và là nguồn nguyên liệu cho chọn giống, tiến hóa.
+## Cách tính nhanh|Genetic_Counseling07
+Cơ thể có n cặp gene dị hợp phân li độc lập tạo ra 2 mũ n loại giao tử. Muốn tìm xác suất của nhiều tính trạng, ta tính riêng từng tính trạng rồi nhân lại.
+* Phân li độc lập = Các cặp allele phân li không phụ thuộc nhau khi tạo giao tử
+* Biến dị tổ hợp = Sự tổ hợp lại các tính trạng của bố mẹ tạo kiểu hình mới
+* Giao tử = Tế bào sinh dục đực hoặc cái, mang một allele của mỗi cặp
+* Thuần chủng = Dòng có kiểu gene đồng hợp, đời con giống hệt bố mẹ
+! Mọi cặp gene đều phân li độc lập || Chỉ đúng khi các cặp gene nằm trên các cặp nhiễm sắc thể khác nhau
+! Cơ thể AaBb tạo hai loại giao tử || AaBb tạo bốn loại: AB, Ab, aB, ab
+? Tính xác suất || Cho AaBb × AaBb, A vàng, a xanh, B trơn, b nhăn. Tính xác suất hạt xanh, nhăn.
+- Xác suất xanh (aa) là 1/4, nhăn (bb) là 1/4.
+- Nhân lại: 1/4 × 1/4 = 1/16.
+=> 1/16 = 6,25%
+Q1 m Cơ thể có kiểu gene AaBb, các gene phân li độc lập, tạo ra mấy loại giao tử?
+~ 4|2|1|8
+: Có 2 cặp dị hợp nên số loại giao tử là 2 × 2 = 4: AB, Ab, aB, ab.
+Q1 m Kiểu gene nào thuần chủng?
+~ AAbb|AaBB|AABb|AaBb
+: Thuần chủng là đồng hợp ở mọi cặp gene.
+Q2 m Phép lai AaBb × AaBb, trội hoàn toàn, cho đời con có tỉ lệ kiểu hình nào?
+~ 9 : 3 : 3 : 1|3 : 1|1 : 1 : 1 : 1|1 : 2 : 1
+: (3 : 1) × (3 : 1) = 9 : 3 : 3 : 1.
+Q2 s Cơ thể AaBbDd (các gene phân li độc lập) tạo tối đa bao nhiêu loại giao tử?
+= 8
+: 3 cặp dị hợp nên số loại giao tử là 2 × 2 × 2 = 8.
+Q3 m Phép lai AaBb × aabb cho đời con có tỉ lệ kiểu hình nào? (trội hoàn toàn)
+~ 1 : 1 : 1 : 1|9 : 3 : 3 : 1|3 : 1|1 : 1
+: Aa × aa cho 1 : 1; Bb × bb cho 1 : 1. // (1 : 1) × (1 : 1) = 1 : 1 : 1 : 1.
+Q3 s Cho AaBb × AaBb thu được 1600 hạt. Theo lí thuyết có bao nhiêu hạt vàng, trơn (A-B-)?
+= 900
+: Xác suất A-B- là 3/4 × 3/4 = 9/16. // 9/16 × 1600 = 900 hạt.
+Q3 e Vì sao sinh sản hữu tính tạo ra nhiều biến dị tổ hợp hơn sinh sản vô tính?
++ Nêu giảm phân tạo nhiều loại giao tử :: giao tử,giảm phân,phân li
++ Nêu thụ tinh kết hợp ngẫu nhiên các giao tử :: thụ tinh,ngẫu nhiên,kết hợp
++ Nêu sinh sản vô tính con giống hệt mẹ :: vô tính,giống mẹ,nguyên phân
+: Trong sinh sản hữu tính, các cặp gene phân li độc lập khi tạo giao tử nên có rất nhiều loại giao tử. // Các giao tử kết hợp ngẫu nhiên khi thụ tinh, tạo nhiều kiểu gene mới. // Sinh sản vô tính dựa vào nguyên phân nên con giống hệt mẹ.
+Q4 s Cho AaBbDd × AaBbDd, trội hoàn toàn, phân li độc lập. Xác suất đời con mang cả ba tính trạng trội là a/64. Tìm a.
+= 27
+: Xác suất mỗi tính trạng trội là 3/4. // 3/4 × 3/4 × 3/4 = 27/64. // Vậy a = 27.
+Q4 s Cho AaBb tự thụ phấn, phân li độc lập, trội hoàn toàn. Đời con thu được 1600 cây. Lí thuyết có bao nhiêu cây mang một tính trạng trội và một tính trạng lặn?
+= 600
+: Đời con phân li 9 : 3 : 3 : 1. // Một trội một lặn chiếm 3/16 + 3/16 = 6/16. // 1600 × 6/16 = 600 cây.
+
+# s9-03|Nucleic acid và gene|Cấu trúc DNA, RNA, nguyên tắc bổ sung, gene|Di truyền|40
+> Nếu kéo thẳng toàn bộ DNA trong một tế bào của em, nó dài khoảng 2 mét. Vậy mà nhân tế bào chỉ rộng vài phần nghìn milimét.
+## Nucleic acid|DNA_double_helix
+Nucleic acid là đại phân tử gồm hai loại: DNA và RNA, cấu tạo từ các đơn phân gọi là nucleotide. Mỗi nucleotide gồm một phân tử đường, một nhóm phosphate và một base.
+## DNA|dna-nucleotides
+DNA có bốn loại nucleotide: A (adenine), T (thymine), G (guanine), C (cytosine). DNA gồm hai mạch xoắn quanh một trục tưởng tượng, từ trái sang phải. Các nucleotide trên hai mạch liên kết theo nguyên tắc bổ sung: A liên kết với T bằng 2 liên kết hydrogen, G liên kết với C bằng 3 liên kết hydrogen.
+Vì vậy trong DNA, số A bằng số T, số G bằng số C. Mỗi chu kì xoắn dài 3,4 nanomét gồm 10 cặp nucleotide.
+## Chức năng DNA|cell-complete
+DNA lưu giữ, bảo quản và truyền đạt thông tin di truyền. Trình tự các nucleotide mang thông tin quy định đặc điểm của cơ thể. Nhờ trình tự DNA đặc trưng cho mỗi người, người ta xác định huyết thống, truy tìm tội phạm.
+## RNA và gene|dna-nucleotides
+RNA thường có một mạch, bốn loại nucleotide là A, U (uracil), G, C. Có ba loại chính: mRNA mang thông tin tổng hợp protein, tRNA vận chuyển amino acid, rRNA cấu tạo nên ribosome. Gene là một đoạn của phân tử DNA mang thông tin quy định một sản phẩm nhất định là RNA hoặc chuỗi polypeptide.
+* Nucleotide = Đơn phân cấu tạo nên DNA và RNA
+* Nguyên tắc bổ sung = Trong DNA, A liên kết với T, G liên kết với C
+* Gene = Đoạn DNA mang thông tin mã hóa một sản phẩm nhất định
+* mRNA = RNA mang thông tin từ gene để tổng hợp protein
+* tRNA = RNA vận chuyển amino acid tới ribosome
+* rRNA = RNA tham gia cấu tạo nên ribosome
+! DNA có uracil || DNA có thymine (T); uracil (U) chỉ có ở RNA
+! DNA và gene là một || Gene chỉ là một đoạn của DNA; một phân tử DNA chứa nhiều gene
+? Tính số nucleotide || Một đoạn DNA có 1000 cặp nucleotide, trong đó A = 400. Tính số T, G, C và tổng liên kết hydrogen.
+- T = A = 400. Tổng số nucleotide là 2000.
+- G = C = (2000 - 800) : 2 = 600.
+- Liên kết hydrogen: 2 × 400 + 3 × 600 = 2600.
+=> T = 400; G = C = 600; 2600 liên kết hydrogen
+Q1 m Đơn phân của DNA là gì?
+~ Nucleotide|Amino acid|Glucose|Acid béo
+: DNA và RNA đều cấu tạo từ các nucleotide.
+Q1 m Loại nucleotide nào chỉ có ở RNA?
+~ U|T|A|G
+: RNA có uracil thay cho thymine.
+Q2 s Một đoạn DNA có A = 300 nucleotide. Số nucleotide loại T là bao nhiêu?
+= 300
+: Theo nguyên tắc bổ sung, A = T = 300.
+Q2 m Mạch 1 của DNA là A-T-G-C-A. Mạch 2 bổ sung là gì?
+~ T-A-C-G-T|A-T-G-C-A|U-A-C-G-U|T-A-G-C-T
+: A liên kết với T, G liên kết với C.
+Q3 s Đoạn DNA có 1200 nucleotide, trong đó A = 200. Số liên kết hydrogen là bao nhiêu?
+= 1600
+: T = A = 200, G = C = (1200 - 400) : 2 = 400. // Liên kết hydrogen = 2 × 200 + 3 × 400 = 1600.
+Q3 m Một phân tử DNA có 20% nucleotide loại A. Tỉ lệ G là bao nhiêu?
+~ 30%|20%|60%|40%
+: A = T = 20% nên A + T = 40%. // G + C = 60%, G = C = 30%.
+Q3 e Vì sao có thể dùng DNA để xác định quan hệ cha con?
++ Nêu DNA đặc trưng cho mỗi người :: đặc trưng,riêng,khác nhau
++ Nêu con nhận một nửa DNA từ bố, một nửa từ mẹ :: một nửa,từ bố,từ mẹ,nửa
++ Nêu so sánh trình tự để kết luận :: so sánh,trình tự,trùng,giống
+: Trình tự nucleotide của DNA đặc trưng cho mỗi người (trừ sinh đôi cùng trứng). // Con nhận một nửa DNA từ bố và một nửa từ mẹ. // So sánh nhiều đoạn DNA của con với người nghi là bố, nếu các đoạn không có ở mẹ đều trùng với người đó thì kết luận có quan hệ cha con.
+Q4 h Vẽ sơ đồ một đoạn DNA gồm 6 cặp nucleotide bất kì, ghi rõ số liên kết hydrogen giữa mỗi cặp.
++ Hai mạch, các cặp đúng nguyên tắc bổ sung
++ A-T có 2 liên kết, G-C có 3 liên kết
++ Có chú thích đường, phosphate hoặc khung mạch
+: Ví dụ mạch 1: A T G C G A; mạch 2: T A C G C T. Các cặp A-T nối bằng 2 vạch, G-C nối bằng 3 vạch.
+Q4 s Một đoạn DNA dài 3000 cặp nucleotide có A chiếm 20% tổng số nucleotide. Đoạn DNA có bao nhiêu liên kết hydrogen?
+= 7800
+: Tổng số nucleotide là 6000, A = T = 20% × 6000 = 1200. // G = C = 3000 − 1200 = 1800. // Số liên kết hydrogen: 2A + 3G = 2400 + 5400 = 7800.
+
+# s9-04|Tái bản, phiên mã, dịch mã|Từ gene đến protein và tính trạng|Di truyền|40
+> Gene giống như sách công thức nấu ăn nằm trong thư viện không cho mang ra ngoài. Muốn nấu, đầu bếp phải chép lại một bản.
+## Tái bản DNA|dna-nucleotides-forked
+Tái bản DNA là quá trình tạo ra hai phân tử DNA con giống phân tử DNA mẹ. Hai mạch tách nhau, mỗi mạch làm khuôn để tổng hợp mạch mới theo nguyên tắc bổ sung. Mỗi DNA con có một mạch cũ, một mạch mới, gọi là nguyên tắc bán bảo toàn. Sau n lần tái bản, một DNA tạo 2 mũ n DNA con.
+## Phiên mã|transkription
+Phiên mã là tổng hợp RNA dựa trên một mạch khuôn của gene. A của khuôn ghép với U, T ghép với A, G ghép với C, C ghép với G. Kết quả tạo ra phân tử RNA.
+## Mã di truyền|Protein_primary_structure
+Mã di truyền là mã bộ ba: cứ ba nucleotide kế tiếp trên mRNA, gọi là codon, mã hóa một amino acid. Có 64 bộ ba, trong đó AUG là mã mở đầu và UAA, UAG, UGA là mã kết thúc. Nhiều bộ ba cùng mã hóa một amino acid gọi là tính thoái hóa.
+## Dịch mã|ribosome-translation
+Dịch mã là tổng hợp chuỗi polypeptide dựa trên mRNA tại ribosome. tRNA mang amino acid đến, đối mã trên tRNA khớp với codon trên mRNA. Ribosome dịch chuyển từng bộ ba đến khi gặp mã kết thúc.
+Mối quan hệ: gene, phiên mã thành mRNA, dịch mã thành protein, protein biểu hiện thành tính trạng.
+* Tái bản DNA = Quá trình tạo ra hai DNA con giống DNA mẹ
+* Phiên mã = Quá trình tổng hợp RNA dựa trên mạch khuôn của gene
+* Dịch mã = Quá trình tổng hợp chuỗi polypeptide dựa trên mRNA tại ribosome
+* Codon = Bộ ba nucleotide kế tiếp trên mRNA mã hóa một amino acid
+* Bán bảo toàn = Nguyên tắc mỗi DNA con có một mạch cũ của mẹ và một mạch mới
+! Khi phiên mã, A trên gene ghép với T || Khi phiên mã, A ghép với U vì RNA không có T
+! Mỗi amino acid chỉ có một bộ ba mã hóa || Phần lớn amino acid được nhiều bộ ba mã hóa
+? Từ gene đến amino acid || Mạch khuôn của gene có trình tự TAC GGA ATT. Viết trình tự mRNA và cho biết số amino acid tối đa được mã hóa (không tính mã kết thúc).
+- mRNA bổ sung: AUG CCU UAA.
+- AUG mã hóa amino acid mở đầu, CCU mã hóa một amino acid, UAA là mã kết thúc.
+=> mRNA là AUG CCU UAA, có 2 amino acid
+Q1 m Dịch mã diễn ra ở bào quan nào?
+~ Ribosome|Nhân|Lục lạp|Không bào
+: Ribosome là nơi tổng hợp chuỗi polypeptide.
+Q1 m Mã mở đầu trên mRNA là bộ ba nào?
+~ AUG|UAA|UAG|UGA
+: AUG là mã mở đầu; ba bộ ba kia là mã kết thúc.
+Q2 s Một phân tử DNA tái bản 3 lần liên tiếp tạo ra bao nhiêu phân tử DNA con?
+= 8
+: 2 × 2 × 2 = 8 phân tử.
+Q2 m Mạch khuôn của gene là ATG CCA. mRNA được tổng hợp có trình tự nào?
+~ UAC GGU|TAC GGT|AUG CCA|UAG GGU
+: A ghép với U, T với A, G với C, C với G.
+Q3 s Một mRNA có 303 nucleotide tính từ mã mở đầu đến hết mã kết thúc. Chuỗi polypeptide mới dịch mã xong có bao nhiêu amino acid?
+= 100
+: Số bộ ba: 303 : 3 = 101. // Mã kết thúc không mã hóa amino acid nên có 101 - 1 = 100 amino acid.
+Q3 m Vì sao hai gene có trình tự khác nhau vẫn có thể tạo cùng một chuỗi polypeptide?
+~ Nhiều bộ ba khác nhau có thể mã hóa cùng một amino acid|DNA không liên quan đến protein|Ribosome sửa lại trình tự|mRNA có hai mạch
+: Đó là nhờ tính thoái hóa của mã di truyền.
+Q3 e Hãy giải thích sơ đồ: gene → mRNA → protein → tính trạng.
++ Nêu gene là khuôn tổng hợp mRNA qua phiên mã :: phiên mã,khuôn
++ Nêu mRNA là khuôn tổng hợp protein qua dịch mã :: dịch mã,ribosome,amino acid
++ Nêu protein tham gia cấu tạo, chức năng, biểu hiện tính trạng :: tính trạng,cấu tạo,chức năng,enzyme
+: Trình tự nucleotide của gene quy định trình tự nucleotide của mRNA qua phiên mã. // mRNA quy định trình tự amino acid của protein qua dịch mã. // Protein cấu tạo tế bào hoặc xúc tác phản ứng, từ đó biểu hiện thành tính trạng của cơ thể.
+Q4 h Vẽ sơ đồ dịch mã: mRNA, ribosome, tRNA mang amino acid, chuỗi polypeptide đang dài ra.
++ Ribosome gắn trên mRNA
++ tRNA có đối mã khớp codon
++ Chuỗi amino acid nối dài
+: mRNA nằm ngang, ribosome ôm lấy mRNA, tRNA mang amino acid đi vào khớp đối mã với codon, chuỗi amino acid dài dần ra.
+Q4 s Một mRNA có đoạn mã hóa gồm 603 nucleotide, tính cả bộ ba mở đầu và bộ ba kết thúc. Chuỗi polypeptide khi vừa dịch mã xong có bao nhiêu amino acid?
+= 200
+: Số bộ ba: 603 : 3 = 201. // Bộ ba kết thúc không mã hóa amino acid nên có 201 − 1 = 200 amino acid.
+
+# s9-05|Đột biến gene|Các dạng, nguyên nhân, ý nghĩa và tác hại|Di truyền|25
+> Chỉ thay một chữ cái trong ba tỉ chữ cái của bộ gene, hồng cầu tròn có thể biến thành hình lưỡi liềm.
+## Khái niệm và các dạng|deletion_mutation
+Đột biến gene là những biến đổi trong cấu trúc của gene, thường liên quan đến một hoặc một số cặp nucleotide. Ba dạng: mất cặp, thêm cặp, thay thế một cặp nucleotide bằng cặp khác. Cá thể mang đột biến biểu hiện ra kiểu hình gọi là thể đột biến.
+## Hậu quả|falciform-erythrocytes
+Mất hoặc thêm một cặp làm thay đổi toàn bộ bộ ba từ chỗ đột biến trở đi, thường gây hậu quả lớn. Thay thế một cặp có thể làm thay đổi một amino acid, không thay đổi gì, hoặc tạo mã kết thúc sớm. Ví dụ bệnh hồng cầu hình liềm do thay thế một cặp nucleotide trong gene mã hóa hemoglobin.
+## Nguyên nhân|damaged_DNA
+Đột biến gene xảy ra tự nhiên do sai sót khi tái bản DNA, hoặc do tác nhân vật lí như tia phóng xạ, tia tử ngoại, tác nhân hóa học như chất độc da cam, thuốc bảo vệ thực vật, và một số virus.
+## Ý nghĩa|fruitfly_drosophila-redeyes
+Đột biến gene tạo ra allele mới, làm sinh vật đa dạng, là nguyên liệu cho tiến hóa và chọn giống. Phần lớn đột biến có hại hoặc trung tính, một số ít có lợi. Con người chủ động gây đột biến để tạo giống mới như giống lúa chịu mặn, chịu hạn.
+* Đột biến gene = Biến đổi trong cấu trúc của gene, thường liên quan một hoặc vài cặp nucleotide
+* Thể đột biến = Cá thể mang đột biến đã biểu hiện ra kiểu hình
+* Tác nhân gây đột biến = Yếu tố vật lí, hóa học, sinh học làm biến đổi gene
+* Allele mới = Kết quả của đột biến gene, làm phong phú vốn gene
+! Mọi đột biến đều có hại || Có đột biến có lợi hoặc trung tính, tùy tổ hợp gene và môi trường sống
+! Thay thế một cặp nucleotide luôn làm thay đổi protein || Do tính thoái hóa của mã di truyền, có khi amino acid không đổi
+? Xác định dạng đột biến || Gene ban đầu có 2400 nucleotide và 3000 liên kết hydrogen. Sau đột biến, gene có 2398 nucleotide và 2998 liên kết hydrogen. Đây là dạng đột biến nào?
+- Số nucleotide giảm 2, tức mất một cặp.
+- Liên kết hydrogen giảm 2, cặp A-T có 2 liên kết.
+=> Mất một cặp A-T
+Q1 m Dạng nào không phải là đột biến gene?
+~ Mất cả một nhiễm sắc thể|Mất một cặp nucleotide|Thêm một cặp nucleotide|Thay thế một cặp nucleotide
+: Mất cả nhiễm sắc thể là đột biến số lượng nhiễm sắc thể.
+Q1 m Tác nhân nào có thể gây đột biến gene?
+~ Tia tử ngoại|Nước sạch|Ánh trăng|Tiếng nhạc
+: Tia tử ngoại, phóng xạ và một số hóa chất làm hỏng DNA.
+Q2 s Gene có 1500 cặp nucleotide bị thêm một cặp. Gene đột biến có bao nhiêu nucleotide?
+= 3002
+: Gene ban đầu có 1500 × 2 = 3000 nucleotide. // Thêm một cặp là thêm 2 nucleotide: 3002.
+Q2 m Đột biến thay một cặp A-T bằng một cặp G-C làm số liên kết hydrogen thay đổi thế nào?
+~ Tăng 1|Giảm 1|Không đổi|Tăng 2
+: A-T có 2 liên kết, G-C có 3 liên kết nên tăng 1.
+Q3 m Dạng đột biến nào thường gây hậu quả lớn nhất cho protein?
+~ Mất một cặp nucleotide ở gần đầu gene|Thay thế một cặp ở cuối gene|Thay thế không đổi amino acid|Thêm một cặp ở ngay cuối gene
+: Mất một cặp ở đầu gene làm lệch toàn bộ các bộ ba phía sau.
+Q3 m Vì sao ra nắng gắt nên bôi kem chống nắng?
+~ Tia tử ngoại có thể gây đột biến ở tế bào da, dẫn đến ung thư|Nắng làm da mất hết gene|Nắng gây bệnh do virus|Kem giúp da quang hợp
+: Tia tử ngoại làm hỏng DNA tế bào da, tích lũy đột biến có thể gây ung thư da.
+Q3 e Vì sao nói đột biến gene vừa có hại vừa có ý nghĩa với tiến hóa và chọn giống?
++ Nêu phần lớn đột biến gây hại hoặc bệnh :: hại,bệnh
++ Nêu tạo allele mới, làm đa dạng :: allele,đa dạng,phong phú
++ Nêu làm nguyên liệu cho chọn lọc, tạo giống :: chọn lọc,chọn giống,tiến hóa,giống
+: Phần lớn đột biến làm rối loạn tổng hợp protein nên gây hại, gây bệnh như hồng cầu hình liềm. // Đột biến tạo ra allele mới, làm quần thể đa dạng. // Khi môi trường thay đổi, một số allele có thể có lợi; con người cũng chọn các đột biến tốt để tạo giống mới.
+Q4 m Một gene bị mất một cặp nucleotide ở gần đầu vùng mã hóa. Vì sao thường gây hậu quả nặng hơn thay thế một cặp?
+~ Vì các bộ ba từ vị trí đó về sau đều bị đọc lệch|Vì gene bị mất hoàn toàn|Vì chỉ một amino acid thay đổi|Vì số nhiễm sắc thể thay đổi
+: Mã di truyền được đọc liên tiếp theo từng bộ ba. // Mất một cặp làm xê dịch toàn bộ các bộ ba phía sau, chuỗi polypeptide khác hẳn. Thay một cặp thường chỉ ảnh hưởng một bộ ba.
+
+# s9-06|Nhiễm sắc thể, nguyên phân, giảm phân|Cấu trúc NST, bộ NST lưỡng bội, phân bào|Di truyền|40
+> Từ một hợp tử, em đã thành cơ thể có hàng chục nghìn tỉ tế bào, và gần như tế bào nào cũng có đúng 46 nhiễm sắc thể. Làm sao mà không bị nhầm?
+## Nhiễm sắc thể|chromosome
+Nhiễm sắc thể, viết tắt NST, là cấu trúc mang gene nằm trong nhân tế bào, gồm DNA quấn quanh protein histone. NST thấy rõ nhất ở kì giữa của phân bào, có hai chromatid dính nhau ở tâm động.
+## Bộ nhiễm sắc thể|Karyotype
+Tế bào sinh dưỡng có bộ NST lưỡng bội 2n, các NST xếp thành cặp tương đồng, một chiếc từ bố, một chiếc từ mẹ. Giao tử có bộ NST đơn bội n. Mỗi loài có số NST đặc trưng: người 2n = 46, ruồi giấm 2n = 8, lúa 2n = 24, đậu hà lan 2n = 14.
+## Nguyên phân|Mitosis
+Nguyên phân xảy ra ở tế bào sinh dưỡng và tế bào sinh dục sơ khai. NST nhân đôi một lần rồi phân chia một lần, từ một tế bào mẹ 2n tạo ra hai tế bào con 2n giống hệt nhau và giống mẹ. Các kì: kì đầu, kì giữa, kì sau, kì cuối. Ở kì giữa, NST xếp một hàng ở mặt phẳng xích đạo; ở kì sau, chromatid tách ra về hai cực.
+Nguyên phân giúp cơ thể lớn lên, thay tế bào già, là cơ sở của sinh sản vô tính.
+## Giảm phân|meiosis
+Giảm phân xảy ra ở tế bào sinh dục chín. NST nhân đôi một lần nhưng phân chia hai lần, từ một tế bào 2n tạo ra bốn tế bào con n. Ở kì đầu của giảm phân một, các NST tương đồng có thể trao đổi đoạn, tạo nhiều loại giao tử. Nguyên phân, giảm phân và thụ tinh giữ cho bộ NST của loài ổn định qua các thế hệ.
+* Nhiễm sắc thể = Cấu trúc mang gene trong nhân tế bào, gồm DNA và protein histone
+* Bộ NST lưỡng bội = Bộ NST 2n ở tế bào sinh dưỡng, gồm các cặp tương đồng
+* Bộ NST đơn bội = Bộ NST n ở giao tử, mỗi cặp tương đồng chỉ còn một chiếc
+* Nguyên phân = Phân bào tạo hai tế bào con có bộ NST giống tế bào mẹ
+* Giảm phân = Phân bào tạo bốn tế bào con có số NST giảm một nửa
+* Tâm động = Điểm nối hai chromatid của NST kép
+! Giảm phân nhân đôi NST hai lần || Giảm phân chỉ nhân đôi NST một lần nhưng phân chia hai lần nên số NST giảm một nửa
+! Loài tiến hóa hơn có nhiều NST hơn || Số NST không phản ánh mức tiến hóa, ví dụ gà 2n = 78 còn người 2n = 46
+? Tính số NST || Một tế bào ruồi giấm 2n = 8 nguyên phân liên tiếp 3 lần. Tổng số NST trong các tế bào con là bao nhiêu?
+- Số tế bào con: 2 × 2 × 2 = 8.
+- Mỗi tế bào con có 8 NST: 8 × 8 = 64.
+=> 64 nhiễm sắc thể
+Q1 m Bộ NST lưỡng bội của người là bao nhiêu?
+~ 46|23|48|44
+: Người có 2n = 46, gồm 23 cặp.
+Q1 m Kết quả của giảm phân từ một tế bào mẹ 2n là gì?
+~ Bốn tế bào con n|Hai tế bào con 2n|Bốn tế bào con 2n|Hai tế bào con n
+: Nhân đôi một lần, phân chia hai lần nên có bốn tế bào con đơn bội.
+Q2 s Lúa có 2n = 24. Giao tử của lúa có bao nhiêu NST?
+= 12
+: Giao tử có bộ đơn bội n = 24 : 2 = 12.
+Q2 m Ở kì nào của nguyên phân, NST xếp một hàng ở mặt phẳng xích đạo?
+~ Kì giữa|Kì đầu|Kì sau|Kì cuối
+: Ở kì giữa, NST co ngắn cực đại và xếp thành một hàng.
+Q3 s Một tế bào 2n = 14 nguyên phân 4 lần. Tổng số NST trong các tế bào con là bao nhiêu?
+= 224
+: Số tế bào con: 2 mũ 4 = 16. // 16 × 14 = 224 NST.
+Q3 s Một tế bào 2n = 46 ở kì sau của nguyên phân có bao nhiêu NST đơn?
+= 92
+: Ở kì sau, mỗi NST kép tách thành hai NST đơn: 46 × 2 = 92.
+Q3 e So sánh nguyên phân và giảm phân về nơi diễn ra, số lần phân chia và kết quả.
++ Nêu nơi diễn ra: tế bào sinh dưỡng và tế bào sinh dục chín :: sinh dưỡng,sinh dục
++ Nêu số lần phân chia: 1 lần và 2 lần :: một lần,hai lần,1 lần,2 lần
++ Nêu kết quả: 2 tế bào 2n và 4 tế bào n :: 2n,n
+: Nguyên phân ở tế bào sinh dưỡng và tế bào sinh dục sơ khai, giảm phân ở tế bào sinh dục chín. // Cả hai đều nhân đôi NST một lần; nguyên phân phân chia một lần, giảm phân phân chia hai lần. // Nguyên phân tạo hai tế bào con 2n giống mẹ; giảm phân tạo bốn tế bào con n.
+Q4 h Vẽ sơ đồ kì giữa và kì sau của nguyên phân ở tế bào có 2n = 4.
++ Kì giữa: 4 NST kép xếp một hàng
++ Kì sau: 8 NST đơn, 4 chiếc về mỗi cực
++ Có vẽ thoi phân bào
+: Kì giữa: 4 NST kép xếp thành một hàng trên mặt phẳng xích đạo. Kì sau: mỗi NST kép tách, mỗi cực có 4 NST đơn, được thoi phân bào kéo về.
+Q4 s Ở ruồi giấm 2n = 8. Có 5 tế bào sinh tinh cùng giảm phân bình thường. Tổng số nhiễm sắc thể trong tất cả các tinh trùng tạo ra là bao nhiêu?
+= 80
+: Mỗi tế bào sinh tinh tạo 4 tinh trùng, 5 tế bào tạo 20 tinh trùng. // Mỗi tinh trùng có n = 4 nhiễm sắc thể. // Tổng: 20 × 4 = 80.
+
+# s9-07|NST giới tính, liên kết gene, đột biến NST|Cơ chế xác định giới tính, di truyền liên kết, các dạng đột biến|Di truyền|30
+> Sinh con trai hay con gái phụ thuộc vào ai? Ngày xưa nhiều người đổ lỗi cho người mẹ, còn di truyền học lại nói khác.
+## Nhiễm sắc thể giới tính|Karyotype
+Ở người, nữ có cặp NST giới tính XX, nam có XY. Mẹ tạo một loại trứng mang X. Bố tạo hai loại tinh trùng X và Y với tỉ lệ ngang nhau. Trứng gặp tinh trùng X sinh con gái, gặp tinh trùng Y sinh con trai, nên tỉ lệ nam nữ xấp xỉ 1 : 1. Hormone và môi trường cũng ảnh hưởng sự phân hóa giới tính ở nhiều loài.
+## Liên kết gene|FruitFly
+Morgan nghiên cứu ruồi giấm và phát hiện di truyền liên kết: các gene cùng nằm trên một NST di truyền cùng nhau. Nhờ vậy các tính trạng tốt có thể di truyền cùng nhau, giúp chọn giống.
+## Đột biến cấu trúc NST|nst-vong
+Đột biến cấu trúc gồm mất đoạn, lặp đoạn, đảo đoạn, chuyển đoạn. Mất đoạn ở NST số 5 gây hội chứng tiếng mèo kêu ở người.
+## Đột biến số lượng NST|Karyotype
+Thể dị bội là thừa hoặc thiếu một vài NST, ví dụ người có ba NST số 21 mắc hội chứng Down. Thể đa bội là số NST tăng theo bội số của n và lớn hơn 2n, như 3n, 4n. Thể đa bội thường có tế bào to, cơ quan to, ví dụ dưa hấu không hạt 3n.
+* Liên kết gene = Hiện tượng các gene trên cùng một NST di truyền cùng nhau
+* NST giới tính = Cặp NST quy định giới tính, ở người là XX và XY
+* Thể dị bội = Cơ thể thừa hoặc thiếu một vài NST so với bình thường
+* Thể đa bội = Cơ thể có số NST là bội số của n và lớn hơn 2n
+* Hội chứng Down = Hội chứng do có ba NST số 21
+! Sinh con trai hay gái là do mẹ || Mẹ chỉ cho trứng mang X; tinh trùng X hoặc Y của bố quyết định giới tính con
+! Thể đa bội và thể dị bội là một || Dị bội thay đổi ở một vài cặp; đa bội tăng cả bộ NST
+? Đếm NST || Người mắc hội chứng Down có bao nhiêu NST trong tế bào sinh dưỡng?
+- Người bình thường có 46 NST.
+- Người mắc Down thừa một NST số 21.
+=> 47 nhiễm sắc thể
+Q1 m Nam giới có cặp NST giới tính nào?
+~ XY|XX|YY|XO
+: Nam có XY, nữ có XX.
+Q1 m Hội chứng Down do thừa NST số mấy?
+~ 21|5|18|23
+: Người mắc Down có ba NST số 21.
+Q2 s Dưa hấu bình thường 2n = 22. Dưa hấu tam bội 3n có bao nhiêu NST?
+= 33
+: n = 22 : 2 = 11. // 3n = 3 × 11 = 33.
+Q2 m Vì sao tỉ lệ sinh con trai và con gái xấp xỉ 1 : 1?
+~ Bố tạo hai loại tinh trùng X và Y với tỉ lệ ngang nhau|Mẹ tạo hai loại trứng|Mỗi nhà luôn sinh đều|Trứng chọn tinh trùng
+: Tinh trùng X và Y ngang nhau, xác suất gặp trứng như nhau.
+Q3 m Vì sao dưa hấu 3n không có hạt?
+~ NST không phân li đều khi giảm phân nên không tạo được giao tử bình thường|Không có nhụy hoa|Không được tưới nước|Không quang hợp được
+: Ba chiếc của mỗi nhóm tương đồng khó phân li đều nên cây hầu như bất thụ.
+Q3 s Người nữ mắc hội chứng Turner chỉ có một NST X. Tế bào sinh dưỡng của người đó có bao nhiêu NST?
+= 45
+: 46 - 1 = 45 NST, kí hiệu XO.
+Q3 e Vì sao việc lựa chọn giới tính thai nhi bị pháp luật cấm? Nêu lí do sinh học và xã hội.
++ Nêu tỉ lệ nam nữ tự nhiên xấp xỉ 1 : 1 :: 1 : 1,1:1,cân bằng,tự nhiên
++ Nêu gây mất cân bằng giới tính :: mất cân bằng,thừa nam,thiếu nữ,chênh lệch
++ Nêu hậu quả xã hội, bất bình đẳng, phá thai :: xã hội,bất bình đẳng,phá thai,kết hôn
+: Trong tự nhiên, tỉ lệ nam nữ khi sinh xấp xỉ 1 : 1, giúp duy trì nòi giống. // Lựa chọn giới tính gây mất cân bằng, nhiều nam ít nữ, khó kết hôn. // Việc này còn làm tăng phá thai, bất bình đẳng giới, hại sức khỏe phụ nữ nên pháp luật nghiêm cấm.
+Q4 s Một loài có 2n = 24. Tế bào sinh dưỡng của thể tam bội có nhiều hơn tế bào sinh dưỡng của thể ba nhiễm bao nhiêu nhiễm sắc thể?
+= 11
+: Thể ba nhiễm: 2n + 1 = 25. // Thể tam bội: 3n = 36. // Hiệu: 36 − 25 = 11 chiếc.
+
+# s9-08|Di truyền học người|Tính trạng người, bệnh di truyền, hôn nhân cận huyết|Di truyền & Tiến hóa|25
+> Người mẹ bình thường vẫn có thể sinh con trai mù màu đỏ và xanh lục, còn con gái lại hiếm khi mắc. Bí mật nằm ở nhiễm sắc thể X.
+## Nghiên cứu di truyền người|Genetic_Counseling02
+Khó nghiên cứu ở người vì sinh ít con, thế hệ dài và lí do đạo đức. Người ta dùng phương pháp nghiên cứu phả hệ, nghiên cứu trẻ sinh đôi, phân tích NST, phân tích DNA. Phả hệ là sơ đồ theo dõi một tính trạng qua nhiều thế hệ của một gia đình.
+## Bệnh và tật di truyền|falciform-erythrocyte-2
+Bạch tạng do gene lặn trên NST thường làm thiếu sắc tố melanin. Mù màu và máu khó đông do gene lặn nằm trên NST X nên gặp nhiều ở nam giới. Hội chứng Down, Turner do đột biến số lượng NST. Tật thừa ngón tay thường do gene trội.
+## Hôn nhân và tư vấn di truyền|Genetic_Counseling04
+Kết hôn cận huyết làm các gene lặn có hại dễ gặp nhau ở trạng thái đồng hợp, tăng nguy cơ con mắc bệnh. Luật Hôn nhân và gia đình cấm kết hôn giữa những người có họ trong phạm vi ba đời. Phụ nữ sinh con sau tuổi 35 có nguy cơ sinh con mắc Down cao hơn.
+## Phòng ngừa|Vaccine_bottle
+Khám sức khỏe trước kết hôn, sàng lọc trước sinh và sau sinh, tránh hóa chất độc và phóng xạ, bảo vệ môi trường. Người mắc bệnh di truyền có quyền được tôn trọng, học tập và chăm sóc.
+* Phả hệ = Sơ đồ theo dõi một tính trạng qua các thế hệ của một gia đình
+* Bạch tạng = Bệnh do gene lặn trên NST thường, da và tóc thiếu sắc tố melanin
+* Máu khó đông = Bệnh do gene lặn trên NST X, máu chậm đông khi bị thương
+* Kết hôn cận huyết = Kết hôn giữa những người có quan hệ họ hàng gần
+* Tư vấn di truyền = Giúp đánh giá nguy cơ và phòng bệnh di truyền trong gia đình
+! Bố mẹ khỏe mạnh thì con chắc chắn không mắc bệnh di truyền || Bố mẹ có thể đều mang gene lặn ở thể dị hợp và sinh con mắc bệnh
+! Bệnh bẩm sinh nào cũng là bệnh di truyền || Có tật bẩm sinh do mẹ nhiễm virus hoặc hóa chất khi mang thai, không truyền cho đời sau
+? Tính nguy cơ || Bố mẹ đều không bạch tạng nhưng mang gene bệnh (Aa × Aa). Xác suất sinh con bạch tạng?
+- Con bạch tạng có kiểu gene aa.
+- Xác suất: 1/2 × 1/2 = 1/4.
+=> 25%
+Q1 m Bệnh bạch tạng do loại gene nào gây ra?
+~ Gene lặn trên NST thường|Gene trội trên NST X|Thừa NST 21|Gene trên NST Y
+: Người bệnh có kiểu gene đồng hợp lặn aa.
+Q1 m Bệnh nào do đột biến số lượng NST?
+~ Hội chứng Down|Bạch tạng|Mù màu|Máu khó đông
+: Down do thừa một NST số 21.
+Q2 m Vì sao bệnh mù màu gặp ở nam nhiều hơn nữ?
+~ Nam chỉ có một NST X nên một gene lặn đã biểu hiện bệnh|Nam có hai NST X|Gene bệnh nằm trên NST Y|Nữ không có gene này
+: Nữ cần hai gene lặn trên hai NST X mới biểu hiện bệnh.
+Q2 s Bố mẹ có kiểu gene Aa × aa, a gây bạch tạng. Xác suất sinh con bệnh là bao nhiêu phần trăm?
+= 50
+: Aa cho 1/2 a, aa cho 1 a, con aa có xác suất 1/2 = 50%.
+Q3 m Vì sao luật cấm kết hôn trong phạm vi ba đời?
+~ Tăng khả năng con nhận hai gene lặn có hại giống nhau|Con sẽ có nhiều NST hơn|Con chắc chắn mắc bệnh|Con không thể có giới tính
+: Người cùng họ hàng gần dễ mang chung một gene lặn có hại từ tổ tiên.
+Q3 m Mẹ bình thường mang gene mù màu (XM Xm), bố bình thường (XM Y). Xác suất sinh con trai mù màu trong tổng số con là bao nhiêu?
+~ 25%|50%|75%|0%
+: Con trai mù màu nhận Xm từ mẹ (1/2) và Y từ bố (1/2): 1/2 × 1/2 = 1/4.
+Q3 e Hãy viết lời khuyên cho cặp vợ chồng sắp cưới về việc phòng bệnh, tật di truyền cho con.
++ Nêu khám sức khỏe, tư vấn di truyền trước kết hôn :: khám,tư vấn,xét nghiệm,tiền hôn nhân
++ Nêu sàng lọc trước sinh, sau sinh :: sàng lọc,khám thai,trước sinh
++ Nêu tránh hóa chất, phóng xạ, rượu, thuốc lá :: hóa chất,phóng xạ,rượu,thuốc lá,độc
+: Nên khám sức khỏe tiền hôn nhân, xét nghiệm các bệnh như tan máu bẩm sinh. // Khi mang thai cần khám đều, làm sàng lọc trước sinh. // Tránh rượu, thuốc lá, hóa chất độc, phóng xạ và nên sinh con trước 35 tuổi.
+Q4 s Bố mẹ đều Aa, a gây bệnh. Xác suất sinh hai con đều không bệnh là a/16. Tìm a.
+= 9
+: Xác suất một con không bệnh là 3/4. // Hai con: 3/4 × 3/4 = 9/16. // Vậy a = 9.
+Q4 m Mù màu do gene lặn nằm trên nhiễm sắc thể X. Bố bình thường, mẹ bình thường nhưng ông ngoại bị mù màu. Xác suất sinh một con trai mù màu trong một lần sinh là bao nhiêu?
+~ 1/4|1/2|3/4|0
+: Mẹ nhận X mang gene bệnh từ ông ngoại nên là người mang gene, bố cho con trai nhiễm sắc thể Y. // Xác suất sinh con trai là 1/2, con trai nhận X bệnh từ mẹ là 1/2. // 1/2 × 1/2 = 1/4.
+
+# s9-09|Công nghệ di truyền|Kĩ thuật gene, ứng dụng và đạo đức sinh học|Di truyền & Tiến hóa|25
+> Insulin chữa đái tháo đường ngày xưa phải lấy từ tụy lợn. Ngày nay người ta giao việc đó cho vi khuẩn E. coli.
+## Công nghệ di truyền là gì|plasmid-l-insert-dna
+Công nghệ di truyền là quy trình tạo ra tế bào hoặc sinh vật có gene bị biến đổi hoặc có thêm gene mới. Sinh vật được đưa thêm gene từ loài khác gọi là sinh vật chuyển gene, viết tắt GMO là sinh vật biến đổi gene.
+Các bước chính: tạo DNA tái tổ hợp bằng cách cắt gene cần chuyển và nối vào thể truyền như plasmid; đưa vào tế bào nhận; chọn lọc tế bào mang gene mới.
+## Ứng dụng|Soybean_cartoon_v2
+Trong y học: vi khuẩn sản xuất insulin, vaccine, liệu pháp gene. Trong nông nghiệp: ngô kháng sâu, đu đủ kháng virus, lúa vàng giàu tiền vitamin A. Trong môi trường: vi khuẩn phân hủy dầu tràn. Trong pháp y: phân tích DNA tìm tội phạm.
+## Chỉnh sửa gene|CRISPR_Cas9
+CRISPR-Cas9 giống như chiếc kéo có thể cắt DNA ở vị trí mong muốn để sửa hoặc tắt một gene. Kĩ thuật này giúp chữa một số bệnh máu di truyền và tạo giống cây tốt.
+## Đạo đức sinh học|Meeting
+Đạo đức sinh học là các quy tắc ứng xử khi nghiên cứu và ứng dụng thành tựu sinh học. Cần đảm bảo an toàn cho người và môi trường, dán nhãn thực phẩm biến đổi gene, không nhân bản vô tính người, bảo vệ thông tin di truyền cá nhân.
+* Công nghệ di truyền = Quy trình tạo tế bào hoặc sinh vật có gene bị biến đổi hoặc thêm gene mới
+* Plasmid = Phân tử DNA vòng nhỏ ở vi khuẩn, thường dùng làm thể truyền
+* Sinh vật chuyển gene = Sinh vật được đưa thêm gene từ loài khác vào hệ gene
+* CRISPR-Cas9 = Công cụ cắt và chỉnh sửa gene ở vị trí chọn trước
+* Đạo đức sinh học = Quy tắc ứng xử khi nghiên cứu và ứng dụng sinh học
+! Ăn thực phẩm biến đổi gene thì gene của ta cũng biến đổi || DNA trong thức ăn bị tiêu hóa thành nucleotide, không gắn vào gene của người ăn
+! Công nghệ di truyền chỉ có lợi || Có lợi lớn nhưng cũng có nguy cơ với đa dạng sinh học và vấn đề đạo đức nên phải kiểm soát
+? Sắp xếp quy trình || Sắp xếp các bước tạo vi khuẩn sản xuất insulin: đưa plasmid vào vi khuẩn; cắt gene insulin và nối vào plasmid; nuôi vi khuẩn và thu insulin; chọn vi khuẩn mang gene.
+- Trước hết phải tạo DNA tái tổ hợp, rồi mới đưa vào vi khuẩn.
+- Chọn đúng vi khuẩn mang gene rồi nuôi số lượng lớn.
+=> Cắt nối gene, đưa vào vi khuẩn, chọn lọc, nuôi và thu insulin
+Q1 m Thể truyền thường dùng trong công nghệ gene là gì?
+~ Plasmid|Ribosome|Hồng cầu|Lục lạp
+: Plasmid là DNA vòng nhỏ dễ mang gene vào vi khuẩn.
+Q1 m Ứng dụng nào của công nghệ di truyền thuộc lĩnh vực y học?
+~ Vi khuẩn sản xuất insulin|Ngô kháng sâu|Vi khuẩn phân hủy dầu|Hoa có màu mới
+: Insulin tái tổ hợp dùng chữa bệnh đái tháo đường.
+Q2 m Lúa vàng được chuyển gene nhằm mục đích gì?
+~ Tăng tiền vitamin A trong hạt|Hạt có màu đẹp để trang trí|Cây không cần nước|Hạt không có tinh bột
+: Lúa vàng chứa tiền vitamin A, nhằm giảm bệnh khô mắt ở vùng thiếu dinh dưỡng.
+Q2 s Phân tử DNA vòng nhỏ ở vi khuẩn dùng làm thể truyền tên là gì?
+= plasmid
+: Plasmid được cắt mở vòng, nối thêm gene cần chuyển rồi đưa vào tế bào nhận.
+Q3 m Vì sao vi khuẩn mang gene người có thể tạo ra insulin người?
+~ Mã di truyền dùng chung cho hầu hết sinh vật|Vi khuẩn là tế bào người|Insulin có sẵn trong nước nuôi|Vi khuẩn có tuyến tụy
+: Các bộ ba mã hóa cùng amino acid ở hầu hết sinh vật nên gene người được đọc đúng trong vi khuẩn.
+Q3 m Lo ngại hợp lí về cây biến đổi gene kháng thuốc diệt cỏ là gì?
+~ Gene kháng thuốc có thể lan sang cây dại họ hàng|Cây sẽ biết đi|Người ăn sẽ có thêm NST|Cây không còn quang hợp
+: Phấn hoa có thể mang gene sang cây dại cùng họ, tạo cỏ khó diệt.
+Q3 e Em ủng hộ hay phản đối thực phẩm biến đổi gene? Nêu hai lí do và một điều kiện đảm bảo an toàn.
++ Nêu ít nhất một lợi ích :: năng suất,kháng sâu,vitamin,dinh dưỡng,giảm thuốc
++ Nêu ít nhất một nguy cơ :: nguy cơ,dị ứng,đa dạng,lan,môi trường
++ Nêu điều kiện như kiểm nghiệm, dán nhãn :: dán nhãn,kiểm nghiệm,kiểm tra,ghi nhãn,kiểm soát
+: Lợi ích: năng suất cao, giảm thuốc trừ sâu, thêm chất dinh dưỡng. // Nguy cơ: có thể ảnh hưởng đa dạng sinh học, cần theo dõi dị ứng. // Điều kiện: phải kiểm nghiệm kĩ, dán nhãn rõ ràng để người mua tự chọn.
+Q4 m Muốn vi khuẩn sản xuất insulin của người, người ta phải làm thế nào?
+~ Chuyển gene mã hóa insulin của người vào vi khuẩn rồi nuôi cho chúng nhân lên|Tiêm insulin vào vi khuẩn rồi nuôi|Lai vi khuẩn với tế bào tuyến tụy người|Nuôi vi khuẩn trong môi trường nhiều glucose
+: Vi khuẩn chỉ tạo được protein khi có gene quy định protein đó. // Gene insulin được gắn vào thể truyền rồi đưa vào vi khuẩn. Vi khuẩn nhân lên nhanh và tổng hợp insulin.
+
+# s9-10|Tiến hóa|Bằng chứng, chọn lọc tự nhiên và nhân tạo, lịch sử sự sống|Di truyền & Tiến hóa|35
+> Chó pug và chó sói trông khác nhau một trời một vực, nhưng tổ tiên của chúng là một. Con người đã làm điều đó chỉ trong vài chục nghìn năm.
+## Tiến hóa và bằng chứng|Tree_Life_Prokarytes
+Tiến hóa sinh học là quá trình thay đổi các đặc tính di truyền của quần thể sinh vật qua các thế hệ. Bằng chứng gồm: hóa thạch, giải phẫu so sánh như cơ quan tương đồng ở tay người, cánh dơi, vây cá voi; bằng chứng tế bào và phân tử như mọi sinh vật đều có DNA và dùng chung mã di truyền.
+## Chọn lọc nhân tạo|dog_beagle
+Chọn lọc nhân tạo là con người chọn, nhân giống những cá thể có đặc điểm mong muốn, tạo ra nhiều giống vật nuôi, cây trồng từ một loài ban đầu. Ví dụ súp lơ, bắp cải, su hào đều có nguồn gốc từ một loài cải dại.
+## Chọn lọc tự nhiên|moth_adult_icon
+Theo Darwin, các cá thể trong quần thể có biến dị. Trong môi trường nhất định, cá thể mang đặc điểm thích nghi sống sót và sinh sản nhiều hơn, truyền đặc điểm đó cho đời sau. Qua nhiều thế hệ, đặc điểm thích nghi trở nên phổ biến. Ví dụ: vi khuẩn kháng kháng sinh, bướm sâu đo bạch dương ở vùng công nghiệp Anh.
+## Lịch sử sự sống và loài người|monkey
+Trái Đất hình thành khoảng 4,6 tỉ năm trước, sự sống xuất hiện khoảng 3,8 đến 3,5 tỉ năm trước. Tế bào nhân sơ có trước, rồi đến nhân thực, đa bào, động vật lên cạn. Loài người hiện đại Homo sapiens xuất hiện ở châu Phi khoảng 300 nghìn đến 200 nghìn năm trước.
+* Tiến hóa = Sự thay đổi đặc tính di truyền của quần thể qua các thế hệ
+* Chọn lọc tự nhiên = Quá trình môi trường giữ lại cá thể mang đặc điểm thích nghi
+* Chọn lọc nhân tạo = Con người chọn, nhân giống cá thể có đặc điểm mong muốn
+* Hóa thạch = Di tích của sinh vật để lại trong các lớp đất đá
+* Cơ quan tương đồng = Cơ quan có cùng nguồn gốc nhưng có thể khác chức năng
+! Con người tiến hóa từ khỉ ngày nay || Người và khỉ hiện nay có chung tổ tiên xa, khỉ ngày nay không phải tổ tiên của người
+! Hươu cao cổ có cổ dài vì cố vươn cổ || Những con cổ dài hơn sống sót và sinh con nhiều hơn, qua nhiều thế hệ cổ dài trở nên phổ biến
+? Giải thích kháng thuốc || Vì sao dùng một loại thuốc trừ sâu nhiều năm thì thuốc kém tác dụng?
+- Trong quần thể sâu có sẵn vài con mang gene kháng thuốc.
+- Thuốc giết con không kháng, con kháng thuốc sống sót và sinh sản nhiều.
+=> Qua nhiều thế hệ, phần lớn sâu đều kháng thuốc
+Q1 m Bằng chứng nào là di tích sinh vật trong đất đá?
+~ Hóa thạch|Cơ quan tương đồng|Mã di truyền|Biến dị tổ hợp
+: Hóa thạch cho biết sinh vật nào từng sống ở thời kì nào.
+Q1 m Người đưa ra học thuyết chọn lọc tự nhiên là ai?
+~ Charles Darwin|Gregor Mendel|Louis Pasteur|Robert Hooke
+: Darwin công bố cuốn Nguồn gốc các loài năm 1859.
+Q2 m Tay người và cánh dơi là ví dụ của loại cơ quan nào?
+~ Cơ quan tương đồng|Cơ quan tương tự|Cơ quan thoái hóa|Cơ quan sinh sản
+: Chúng có cùng kiểu cấu tạo xương vì có chung nguồn gốc, dù chức năng khác nhau.
+Q2 m Súp lơ, su hào, bắp cải đều từ một loài cải dại là kết quả của gì?
+~ Chọn lọc nhân tạo|Chọn lọc tự nhiên|Đột biến do phóng xạ|Sinh sản vô tính
+: Con người chọn những cây có bộ phận mong muốn để nhân giống qua nhiều thế hệ.
+Q3 m Vì sao phải uống kháng sinh đủ liều, đủ ngày?
+~ Để diệt hết vi khuẩn, tránh chọn lọc ra vi khuẩn kháng thuốc|Để thuốc hết nhanh|Vì thuốc rẻ|Để tăng số lượng bạch cầu
+: Uống nửa chừng, vi khuẩn khỏe nhất còn sống sẽ sinh sôi, tạo chủng kháng thuốc.
+Q3 s Trong 200 con bướm có 10% màu đen. Sau chọn lọc, tỉ lệ bướm đen tăng lên 40% trong quần thể 200 con. Số bướm đen tăng bao nhiêu con?
+= 60
+: Ban đầu 200 × 10% = 20 con. // Sau đó 200 × 40% = 80 con. // Tăng 80 - 20 = 60 con.
+Q3 e Dùng chọn lọc tự nhiên giải thích vì sao gấu Bắc Cực có lông trắng.
++ Nêu quần thể ban đầu có biến dị về màu lông :: biến dị,khác nhau,nhiều màu,màu lông
++ Nêu lông trắng giúp ngụy trang, săn mồi tốt :: ngụy trang,tuyết,săn mồi,băng
++ Nêu sống sót, sinh sản nhiều và di truyền cho con :: sống sót,sinh sản,di truyền,truyền lại
+: Quần thể gấu ban đầu có con lông sáng, con lông sẫm do biến dị. // Trên nền băng tuyết, gấu lông trắng ngụy trang tốt, săn mồi dễ hơn. // Chúng sống sót, sinh sản nhiều hơn và truyền gene lông trắng cho con. Qua nhiều thế hệ, lông trắng trở nên phổ biến.
+Q4 h Vẽ trục thời gian các mốc: Trái Đất hình thành, sự sống đầu tiên, động vật lên cạn, loài người hiện đại.
++ Đặt đúng thứ tự bốn mốc
++ Ghi số năm gần đúng
++ Trục chia tỉ lệ hợp lí
+: 4,6 tỉ năm: Trái Đất hình thành. Khoảng 3,8 đến 3,5 tỉ năm: sự sống đầu tiên. Khoảng 375 triệu năm: động vật có xương sống lên cạn. Khoảng 300 nghìn năm: loài người hiện đại.
+Q4 m Sau nhiều năm phun cùng một loại thuốc, sâu hại kháng thuốc ngày càng nhiều. Giải thích nào đúng theo chọn lọc tự nhiên?
+~ Một số cá thể có sẵn biến dị kháng thuốc sống sót và sinh sản nhiều hơn|Từng con sâu tập quen dần với thuốc rồi truyền cho con|Thuốc tạo ra đúng biến dị kháng thuốc mà sâu cần|Sâu thay đổi gene theo ý muốn để thích nghi
+: Trong quần thể đã có sẵn vài cá thể mang biến dị kháng thuốc. // Thuốc diệt các con còn lại, các con kháng thuốc sinh sản nên tỉ lệ tăng qua từng thế hệ.
+

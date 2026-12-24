@@ -1,0 +1,496 @@
+# s7-01|Trao đổi chất và chuyển hóa năng lượng|Khái niệm và vai trò với cơ thể sống|Trao đổi chất|25
+> Nằm yên cả ngày em vẫn thấy đói. Cơ thể đang làm gì mà tốn năng lượng ngay cả khi ngủ?
+## Trao đổi chất|mitochondrium-1
+Trao đổi chất là quá trình cơ thể lấy các chất từ môi trường, biến đổi chúng thành các chất cần thiết và tạo năng lượng cho hoạt động sống, đồng thời thải chất thừa ra ngoài. Người lấy thức ăn, nước, oxygen và thải carbon dioxide, nước tiểu, mồ hôi.
+## Chuyển hóa các chất|enzyme-orange-3d
+Chuyển hóa các chất trong tế bào gồm hai mặt. Tổng hợp là tạo chất phức tạp từ chất đơn giản, ví dụ tạo tinh bột từ glucose, và tích lũy năng lượng. Phân giải là phá vỡ chất phức tạp thành chất đơn giản, ví dụ phân giải glucose trong hô hấp tế bào, và giải phóng năng lượng.
+## Chuyển hóa năng lượng|runner
+Chuyển hóa năng lượng là sự biến đổi năng lượng từ dạng này sang dạng khác. Trong quang hợp, quang năng thành hóa năng. Khi chạy, hóa năng trong chất dinh dưỡng thành cơ năng và nhiệt năng.
+## Vai trò|DicotSeedling
+Trao đổi chất và chuyển hóa năng lượng cung cấp nguyên liệu để cấu tạo cơ thể và năng lượng cho mọi hoạt động sống. Nếu quá trình này ngừng lại, sinh vật sẽ chết.
+* Trao đổi chất = Quá trình cơ thể lấy chất từ môi trường, biến đổi, sử dụng và thải chất thừa ra ngoài
+* Chuyển hóa năng lượng = Sự biến đổi năng lượng từ dạng này sang dạng khác
+* Tổng hợp = Tạo chất phức tạp từ chất đơn giản, đồng thời tích lũy năng lượng
+* Phân giải = Phá vỡ chất phức tạp thành chất đơn giản, đồng thời giải phóng năng lượng
+! Khi ngủ cơ thể ngừng trao đổi chất || Khi ngủ tim vẫn đập, phổi vẫn thở nên trao đổi chất vẫn diễn ra, chỉ chậm hơn
+! Chỉ động vật mới trao đổi chất || Mọi sinh vật đều trao đổi chất, kể cả cây và vi khuẩn
+? Phân tích ví dụ || Khi đạp xe, năng lượng trong cơ thể chuyển hóa như thế nào?
+- Chất dinh dưỡng trong thức ăn chứa hóa năng.
+- Tế bào cơ phân giải chất dinh dưỡng, hóa năng chuyển thành cơ năng để đạp xe và nhiệt năng làm người nóng lên.
+=> Hóa năng chuyển thành cơ năng và nhiệt năng
+Q1 m Chất nào sau đây được cơ thể người lấy vào để hô hấp?
+~ Oxygen|Carbon dioxide|Nitrogen|Mồ hôi
+: Tế bào cần oxygen để phân giải chất dinh dưỡng tạo năng lượng.
+Q1 m Quá trình nào sau đây là tổng hợp?
+~ Tạo tinh bột từ glucose|Phân giải glucose tạo năng lượng|Phân giải protein thành amino acid|Tiêu hóa thức ăn
+: Tinh bột là chất phức tạp tạo từ nhiều phân tử glucose đơn giản hơn.
+Q2 m Trong quang hợp, năng lượng chuyển hóa thế nào?
+~ Quang năng thành hóa năng|Hóa năng thành quang năng|Nhiệt năng thành cơ năng|Cơ năng thành điện năng
+: Ánh sáng được cây tích lũy vào chất hữu cơ dưới dạng hóa năng.
+Q2 m Vì sao khi vận động mạnh cơ thể nóng lên?
+~ Một phần hóa năng chuyển thành nhiệt năng|Da hấp thụ nhiều ánh sáng|Máu ngừng chảy|Cơ thể ngừng trao đổi chất
+: Phân giải chất dinh dưỡng tạo ra cơ năng và cả nhiệt năng.
+Q3 m Người lao động nặng cần ăn nhiều hơn người làm văn phòng vì sao?
+~ Tiêu tốn nhiều năng lượng hơn|Không tiêu hóa được thức ăn|Có ít tế bào hơn|Không cần nước
+: Vận động nhiều thì phân giải nhiều chất dinh dưỡng nên cần bổ sung nhiều hơn.
+Q3 s Một học sinh ăn uống cung cấp 2200 kcal một ngày, hoạt động hết 2000 kcal. Mỗi ngày dư bao nhiêu kcal?
+= 200
+: 2200 - 2000 = 200 kcal. // Phần dư chủ yếu tích lũy dưới dạng mỡ.
+Q3 e Vì sao nói trao đổi chất là điều kiện để sinh vật tồn tại?
++ Nêu cung cấp nguyên liệu xây dựng tế bào, cơ thể :: nguyên liệu,cấu tạo,xây dựng,tế bào
++ Nêu cung cấp năng lượng cho hoạt động sống :: năng lượng
++ Nêu thải chất thừa, nếu ngừng thì sinh vật chết :: thải,chết,loại bỏ
+: Trao đổi chất cung cấp nguyên liệu để tạo tế bào, giúp cơ thể lớn lên. // Nó cung cấp năng lượng cho mọi hoạt động sống. // Nó thải chất độc và chất thừa. Ngừng trao đổi chất thì sinh vật chết.
+Q4 m Khi chạy nhanh, người nóng lên và ra mồ hôi. Chuyển hóa năng lượng nào giải thích đúng nhất?
+~ Hóa năng trong chất dinh dưỡng chuyển thành động năng và nhiệt năng|Nhiệt năng chuyển thành hóa năng trong cơ|Động năng chuyển thành hóa năng trong thức ăn|Quang năng chuyển thành động năng của cơ
+: Tế bào cơ phân giải chất dinh dưỡng, giải phóng hóa năng. // Một phần thành động năng để cơ co, phần còn lại tỏa ra dạng nhiệt nên cơ thể nóng lên và tiết mồ hôi để làm mát.
+
+# s7-02|Quang hợp|Phương trình, vai trò lá, các yếu tố ảnh hưởng|Trao đổi chất|35
+> Hạt lúa, củ khoai và cả miếng thịt em ăn đều bắt nguồn từ ánh nắng. Chiếc lá xanh chính là nhà máy biến nắng thành thức ăn.
+## Quang hợp là gì|Rubisco-activity
+Quang hợp là quá trình lá cây sử dụng nước và khí carbon dioxide nhờ năng lượng ánh sáng đã được diệp lục hấp thụ để tổng hợp chất hữu cơ, chủ yếu là glucose, và giải phóng oxygen.
+Phương trình chữ: nước cộng carbon dioxide, nhờ ánh sáng và diệp lục, tạo thành glucose cộng oxygen.
+## Lá phù hợp với quang hợp|Leaf
+Phiến lá dạng bản mỏng, rộng giúp thu nhiều ánh sáng. Lớp biểu bì có nhiều khí khổng để carbon dioxide đi vào, oxygen và hơi nước đi ra. Lục lạp chứa diệp lục hấp thụ ánh sáng. Gân lá vận chuyển nước đến lục lạp và đưa chất hữu cơ đi nuôi cây.
+## Yếu tố ảnh hưởng|plant-axes
+Ánh sáng: tăng ánh sáng thì quang hợp tăng, đến một mức nào đó thì không tăng nữa, quá mạnh thì giảm. Carbon dioxide: nồng độ tăng thì quang hợp tăng đến mức bão hòa. Nước: thiếu nước khí khổng đóng lại, quang hợp giảm. Nhiệt độ: phần lớn cây quang hợp tốt ở khoảng 25 đến 35 độ C.
+## Vai trò và ứng dụng|Rice_cartoon
+Quang hợp cung cấp chất hữu cơ và năng lượng cho hầu hết sinh vật, giữ cân bằng oxygen và carbon dioxide trong không khí. Trong trồng trọt, người ta trồng đúng mật độ, tưới đủ nước, thắp đèn cho cây để tăng năng suất.
+* Quang hợp = Quá trình dùng ánh sáng để tổng hợp chất hữu cơ từ nước và carbon dioxide
+* Diệp lục = Chất màu xanh trong lục lạp, hấp thụ năng lượng ánh sáng
+* Khí khổng = Khe nhỏ trên bề mặt lá, nơi khí và hơi nước đi vào, đi ra
+* Glucose = Chất hữu cơ được tạo ra trong quang hợp
+* Gân lá = Bộ phận của lá vận chuyển nước và chất hữu cơ
+! Cây lấy chất hữu cơ từ đất || Cây chỉ lấy nước và chất khoáng từ đất, còn chất hữu cơ do cây tự tổng hợp bằng quang hợp
+! Cây chỉ quang hợp, không hô hấp || Cây hô hấp cả ngày lẫn đêm, quang hợp chỉ khi có ánh sáng
+? Thí nghiệm chứng minh quang hợp tạo tinh bột || Bịt một phần lá bằng giấy đen, để cây ngoài nắng vài giờ rồi thử lá bằng dung dịch iodine. Kết quả thế nào?
+- Tinh bột gặp iodine chuyển màu xanh tím.
+- Phần bịt giấy đen không có ánh sáng nên không quang hợp, không tạo tinh bột.
+=> Phần không bịt có màu xanh tím, phần bịt không có màu xanh tím
+Q1 m Nguyên liệu của quang hợp là gì?
+~ Nước và carbon dioxide|Glucose và oxygen|Nước và oxygen|Glucose và carbon dioxide
+: Cây dùng nước và carbon dioxide để tạo glucose, thải ra oxygen.
+Q1 s Chất khí nào được thải ra trong quá trình quang hợp?
+= oxygen;oxi;ô xi;o2;khí oxygen
+: Quang hợp tạo ra glucose và oxygen.
+Q2 m Khí khổng có vai trò gì trong quang hợp?
+~ Cho carbon dioxide đi vào và oxygen đi ra|Hấp thụ ánh sáng|Vận chuyển chất khoáng từ rễ|Chứa tinh bột
+: Khí khổng là cửa trao đổi khí giữa lá và môi trường.
+Q2 m Vì sao trồng cây quá dày làm giảm năng suất?
+~ Lá che nhau nên thiếu ánh sáng|Cây có quá nhiều oxygen|Rễ không cần nước|Lá có quá nhiều diệp lục
+: Cây chen chúc sẽ tranh ánh sáng, nước và chất khoáng nên quang hợp kém.
+Q3 m Thắp đèn ban đêm cho vườn thanh long hoặc rau nhà kính có tác dụng chính về quang hợp là gì?
+~ Kéo dài thời gian chiếu sáng|Diệt cỏ dại|Giảm nhiệt độ|Giảm lượng nước cần dùng
+: Có thêm ánh sáng, cây có thêm thời gian quang hợp. Với thanh long, đèn còn kích thích ra hoa.
+Q3 m Thử một lá có viền trắng bằng iodine sau khi để ngoài nắng. Phần viền trắng có màu gì, vì sao?
+~ Không xanh tím vì không có diệp lục|Xanh tím vì nhiều tinh bột|Đỏ vì có oxygen|Đen vì cháy nắng
+: Phần trắng không có diệp lục nên không quang hợp, không tạo tinh bột.
+Q3 e Vì sao nên thả thêm cây thủy sinh vào bể nuôi cá? Giải thích bằng kiến thức quang hợp.
++ Nêu cây quang hợp thải oxygen vào nước :: oxygen,oxi,o2
++ Nêu cá cần oxygen để hô hấp :: hô hấp,thở
++ Nêu cây hấp thụ carbon dioxide do cá thải ra, cần có ánh sáng :: carbon dioxide,co2,cacbonic,ánh sáng
+: Khi có ánh sáng, cây thủy sinh quang hợp và thải oxygen vào nước. // Cá dùng oxygen để hô hấp. // Cây còn hấp thụ carbon dioxide do cá thải ra, giúp nước trong lành hơn.
+Q4 h Vẽ một chiếc lá và ghi mũi tên cho các chất đi vào, đi ra trong quang hợp, kèm nguồn năng lượng.
++ Nước và carbon dioxide đi vào
++ Oxygen đi ra, glucose tạo thành trong lá
++ Có ánh sáng mặt trời chiếu tới lá
+: Mũi tên vào: nước từ rễ qua gân lá, carbon dioxide qua khí khổng. Mũi tên ra: oxygen qua khí khổng. Trong lá tạo glucose. Mặt trời chiếu xuống lá.
+Q4 m Một cây để trong tối hai ngày. Sau đó một lá được bịt băng giấy đen ở giữa rồi đưa cây ra nắng vài giờ. Tẩy màu lá và nhỏ dung dịch iodine, kết quả nào đúng?
+~ Chỉ phần không bịt chuyển màu xanh tím|Chỉ phần bị bịt chuyển màu xanh tím|Cả lá chuyển màu xanh tím|Cả lá không đổi màu xanh tím
+: Để trong tối hai ngày để lá dùng hết tinh bột có sẵn. // Khi ra nắng, chỉ phần được chiếu sáng mới quang hợp tạo tinh bột, nên chỉ phần đó chuyển xanh tím với iodine.
+
+# s7-03|Hô hấp tế bào|Phương trình, mối quan hệ với quang hợp, bảo quản nông sản|Trao đổi chất|30
+> Đống thóc mới gặt ủ kín sờ vào thấy nóng. Hạt thóc không chạy nhảy, vậy hơi nóng từ đâu ra?
+## Hô hấp tế bào là gì|mitochondrium-1
+Hô hấp tế bào là quá trình phân giải chất hữu cơ, chủ yếu là glucose, thành nước và carbon dioxide, đồng thời giải phóng năng lượng ATP cung cấp cho hoạt động sống. Quá trình này diễn ra chủ yếu ở ti thể.
+Phương trình chữ: glucose cộng oxygen tạo thành carbon dioxide cộng nước cộng năng lượng, gồm ATP và nhiệt.
+## Quan hệ với quang hợp|Structure_of_Plant_Cell
+Quang hợp tổng hợp chất hữu cơ và tích lũy năng lượng, hô hấp phân giải chất hữu cơ và giải phóng năng lượng. Hai quá trình trái ngược nhưng phụ thuộc nhau: sản phẩm của quá trình này là nguyên liệu của quá trình kia.
+## Yếu tố ảnh hưởng|Soybean_cartoon
+Hô hấp tế bào chịu ảnh hưởng của nhiệt độ, thường mạnh nhất ở khoảng 30 đến 40 độ C; hàm lượng nước, hạt càng khô hô hấp càng yếu; nồng độ oxygen và carbon dioxide.
+## Bảo quản nông sản|wheat
+Muốn giữ nông sản lâu, ta làm hô hấp tế bào xảy ra ở mức thấp nhất. Có ba cách chính: bảo quản lạnh với rau quả tươi, bảo quản khô với các loại hạt, bảo quản trong điều kiện carbon dioxide cao và oxygen thấp như đóng túi hút chân không.
+* Hô hấp tế bào = Quá trình phân giải chất hữu cơ, giải phóng năng lượng cho hoạt động sống
+* Ti thể = Bào quan diễn ra chủ yếu quá trình hô hấp tế bào
+* ATP = Dạng năng lượng tế bào sử dụng trực tiếp cho hoạt động sống
+* Bảo quản khô = Cách phơi, sấy hạt để giảm lượng nước, làm hô hấp yếu đi
+! Hô hấp là hít vào và thở ra || Hít thở là trao đổi khí ở phổi. Hô hấp tế bào là phân giải chất hữu cơ ở trong tế bào
+! Muốn bảo quản rau tươi lâu thì phơi khô || Rau quả tươi cần giữ nước nên bảo quản lạnh; phơi khô chỉ hợp với hạt
+? Giải thích thực tế || Vì sao không nên để nhiều cây xanh trong phòng ngủ đóng kín vào ban đêm?
+- Ban đêm không có ánh sáng nên cây không quang hợp.
+- Cây vẫn hô hấp, lấy oxygen và thải carbon dioxide.
+=> Không khí trong phòng kín bớt oxygen, tăng carbon dioxide nên không tốt cho người ngủ
+Q1 m Hô hấp tế bào diễn ra chủ yếu ở bào quan nào?
+~ Ti thể|Lục lạp|Không bào|Thành tế bào
+: Ti thể được ví như nhà máy năng lượng của tế bào.
+Q1 m Sản phẩm của hô hấp tế bào là gì?
+~ Carbon dioxide, nước và năng lượng|Glucose và oxygen|Tinh bột và oxygen|Chỉ có nước
+: Glucose kết hợp oxygen tạo carbon dioxide, nước và giải phóng năng lượng.
+Q2 m Vì sao hạt giống cần được phơi khô trước khi cất giữ?
+~ Ít nước thì hô hấp tế bào yếu, hạt giữ được lâu|Để hạt chết hẳn|Để hạt quang hợp mạnh|Để hạt nảy mầm ngay
+: Hàm lượng nước thấp làm hô hấp rất yếu, chất hữu cơ trong hạt ít bị hao hụt.
+Q2 s Bảo quản rau quả tươi trong gia đình thường dùng cách nào: lạnh hay khô?
+= lạnh;bảo quản lạnh
+: Rau quả tươi chứa nhiều nước, nhiệt độ thấp làm hô hấp chậm lại mà vẫn giữ được độ tươi.
+Q3 m Vì sao đống thóc ẩm ủ kín bị nóng lên?
+~ Hô hấp tế bào tỏa nhiệt|Quang hợp tỏa nhiệt|Hạt thóc hút nhiệt từ đất|Hạt thóc không hô hấp
+: Hô hấp giải phóng năng lượng, một phần dưới dạng nhiệt.
+Q3 m Trước khi gieo, người ta ngâm hạt trong nước ấm nhằm mục đích gì?
+~ Tăng lượng nước và nhiệt độ thích hợp để hô hấp mạnh, hạt nảy mầm|Làm hạt ngừng hô hấp|Rửa hết tinh bột trong hạt|Để hạt quang hợp
+: Hạt nảy mầm cần nhiều năng lượng, nước và ấm giúp hô hấp mạnh lên.
+Q3 e So sánh quang hợp và hô hấp tế bào về nguyên liệu, sản phẩm và thời gian diễn ra.
++ Nêu quang hợp dùng nước và carbon dioxide, tạo glucose và oxygen :: carbon dioxide,co2,glucose
++ Nêu hô hấp dùng glucose và oxygen, tạo carbon dioxide, nước, năng lượng :: năng lượng,atp
++ Nêu quang hợp cần ánh sáng, hô hấp diễn ra cả ngày đêm :: ánh sáng,ngày đêm,ban đêm,liên tục
+: Quang hợp: nước và carbon dioxide tạo glucose và oxygen, tích lũy năng lượng, chỉ khi có ánh sáng. // Hô hấp: glucose và oxygen tạo carbon dioxide, nước, giải phóng năng lượng, diễn ra cả ngày lẫn đêm ở mọi tế bào sống. // Sản phẩm của quá trình này là nguyên liệu của quá trình kia.
+Q4 m Bình 1 chứa hạt đang nảy mầm, bình 2 chứa hạt đã luộc chín để nguội và khử trùng. Sau một ngày, đưa que diêm đang cháy vào từng bình đậy kín thì bình 1 tắt ngay, bình 2 vẫn cháy một lúc. Kết luận nào đúng?
+~ Hạt nảy mầm hô hấp đã dùng bớt oxygen trong bình|Hạt nảy mầm quang hợp tạo ra oxygen|Hạt luộc chín hô hấp mạnh hơn|Hạt luộc chín thải nhiều carbon dioxide hơn
+: Lửa cần oxygen để cháy. Bình 1 tắt ngay chứng tỏ còn ít oxygen. // Hạt nảy mầm hô hấp mạnh, lấy oxygen và thải carbon dioxide. Hạt luộc đã chết nên không hô hấp.
+
+# s7-04|Trao đổi khí ở sinh vật|Khí khổng ở thực vật và cơ quan trao đổi khí ở động vật|Trao đổi chất|25
+> Con cá mắc cạn chung quanh đầy không khí mà vẫn chết ngạt. Con giun gặp mưa to lại phải bò lên mặt đất. Tất cả đều liên quan đến trao đổi khí.
+## Trao đổi khí là gì|gas-exchange-pulmonary
+Trao đổi khí là sự trao đổi các chất khí giữa cơ thể với môi trường. Khí di chuyển từ nơi có nồng độ cao sang nơi có nồng độ thấp, gọi là khuếch tán.
+## Ở thực vật|Leaf
+Trao đổi khí ở thực vật chủ yếu qua khí khổng ở lá. Mỗi khí khổng có hai tế bào hình hạt đậu úp vào nhau, tạo khe ở giữa. Tế bào hạt đậu no nước thì khí khổng mở, mất nước thì khí khổng khép lại. Ở nhiều cây trên cạn, khí khổng tập trung nhiều ở mặt dưới lá để giảm mất nước.
+## Ở động vật|Japanese_earthworm
+Động vật có các cơ quan trao đổi khí khác nhau. Giun đất trao đổi khí qua da. Côn trùng dùng hệ thống ống khí. Cá, tôm, cua dùng mang. Bò sát, chim, thú dùng phổi. Ếch dùng cả da và phổi.
+## Ở người|trachea-bronchi
+Khi hít vào, không khí qua mũi, họng, khí quản, phế quản đến phế nang. Tại phế nang, oxygen đi vào máu, carbon dioxide từ máu đi ra phế nang rồi được thở ra ngoài.
+* Trao đổi khí = Sự trao đổi các chất khí giữa cơ thể và môi trường
+* Khuếch tán = Sự di chuyển của chất từ nơi nồng độ cao sang nơi nồng độ thấp
+* Mang = Cơ quan trao đổi khí của cá, tôm, cua
+* Ống khí = Hệ thống trao đổi khí của côn trùng
+* Phế nang = Túi khí nhỏ trong phổi, nơi trao đổi khí giữa phổi và máu
+! Cá thở bằng cách uống nước vào bụng || Nước vào miệng cá rồi chảy qua mang, oxygen hòa tan trong nước đi vào máu ở mang
+! Côn trùng thở bằng mũi || Côn trùng lấy khí qua các lỗ thở ở hai bên thân, dẫn vào hệ thống ống khí
+? Giải thích hiện tượng || Vì sao sau mưa lớn giun đất thường bò lên mặt đất?
+- Giun đất trao đổi khí qua da nhờ oxygen trong các khe đất.
+- Mưa lớn làm nước lấp đầy khe đất, oxygen rất ít.
+=> Giun bò lên mặt đất để lấy oxygen
+Q1 m Cơ quan trao đổi khí của cá là gì?
+~ Mang|Phổi|Da|Ống khí
+: Mang có nhiều phiến mỏng chứa mao mạch để lấy oxygen hòa tan trong nước.
+Q1 m Thực vật trao đổi khí chủ yếu qua bộ phận nào?
+~ Khí khổng ở lá|Gân lá|Mạch gỗ|Hoa
+: Khí khổng là các khe nhỏ trên biểu bì lá.
+Q2 s Châu chấu trao đổi khí bằng gì?
+= ống khí;hệ thống ống khí
+: Côn trùng có hệ thống ống khí phân nhánh đến tận tế bào.
+Q2 m Khi thiếu nước, khí khổng của cây thường như thế nào?
+~ Khép lại|Mở rộng|Rụng đi|Biến thành gân lá
+: Tế bào hạt đậu mất nước nên khí khổng khép, giúp cây giảm mất nước.
+Q3 m Vì sao cá lên cạn lâu sẽ chết?
+~ Các phiến mang dính lại và khô nên không trao đổi khí được|Trên cạn không có oxygen|Cá sợ ánh sáng|Cá không có máu
+: Mang cần nước để các phiến mang xòe ra và ẩm. Trên cạn chúng dính lại, cá không lấy được oxygen.
+Q3 m Để trao đổi khí tốt, bề mặt trao đổi khí cần có đặc điểm gì?
+~ Mỏng, ẩm, diện tích rộng|Dày, khô, diện tích nhỏ|Cứng và nhẵn|Có màu xanh
+: Mỏng và ẩm giúp khí khuếch tán nhanh, diện tích rộng giúp trao đổi được nhiều.
+Q3 e Vì sao nên vệ sinh lá cây cảnh trong nhà bằng cách lau bụi? Giải thích.
++ Nêu bụi bít khí khổng, cản trao đổi khí :: khí khổng,trao đổi khí
++ Nêu bụi che ánh sáng làm giảm quang hợp :: ánh sáng,quang hợp
+: Bụi bám làm bít khí khổng nên carbon dioxide và oxygen khó ra vào lá. // Bụi còn che bớt ánh sáng làm quang hợp giảm, cây yếu đi. Lau lá giúp cây trao đổi khí và quang hợp tốt.
+Q4 h Vẽ đường đi của khí oxygen từ mũi đến máu ở người và ghi tên các bộ phận.
++ Đủ mũi, họng, khí quản, phế quản, phế nang
++ Mũi tên oxygen từ phế nang vào máu
++ Mũi tên carbon dioxide từ máu ra phế nang
+: Mũi → họng → khí quản → phế quản → phế nang; oxygen từ phế nang vào mao mạch, carbon dioxide đi ngược lại.
+Q4 m Bôi kín vaseline (chất không cho khí và hơi nước đi qua) lên mặt dưới của lá một cây có khí khổng tập trung ở mặt dưới. Điều gì xảy ra với lá đó?
+~ Quang hợp và thoát hơi nước đều giảm mạnh|Quang hợp tăng, thoát hơi nước giảm|Quang hợp giảm, thoát hơi nước tăng|Cả hai không thay đổi
+: Khí khổng là nơi khí carbon dioxide đi vào và hơi nước đi ra. // Khi bị bịt, lá thiếu carbon dioxide nên quang hợp giảm, hơi nước cũng khó thoát ra.
+
+# s7-05|Nước, chất dinh dưỡng và vận chuyển ở thực vật|Vai trò của nước, hấp thụ ở rễ, thoát hơi nước|Trao đổi chất|30
+> Không có máy bơm, vậy mà cây cổ thụ vẫn đưa được hàng trăm lít nước lên ngọn cao mấy chục mét mỗi ngày.
+## Vai trò của nước|carrot
+Nước chiếm phần lớn khối lượng cơ thể sinh vật, ở người trưởng thành khoảng 60 đến 70 phần trăm. Nước là dung môi hòa tan và vận chuyển các chất, là nguyên liệu của quang hợp, giúp điều hòa thân nhiệt. Mất nhiều nước cơ thể sẽ mệt mỏi, có thể nguy hiểm tính mạng.
+## Chất dinh dưỡng|bell-pepper
+Chất dinh dưỡng cung cấp nguyên liệu để xây dựng cơ thể và năng lượng. Thực vật cần chất khoáng như nitrogen, phosphorus, potassium. Người và động vật cần carbohydrate, protein, lipid, vitamin và chất khoáng.
+## Hấp thụ và vận chuyển|Arabidopsis_DeepRoots
+Rễ hút nước và chất khoáng từ đất nhờ các lông hút. Nước và chất khoáng đi từ rễ lên lá theo mạch gỗ, gọi là dòng đi lên. Chất hữu cơ tạo ở lá đi đến các bộ phận khác theo mạch rây, gọi là dòng đi xuống.
+## Thoát hơi nước|Rice_cartoon
+Phần lớn nước cây hút vào được thoát ra ngoài qua khí khổng. Thoát hơi nước tạo lực kéo nước từ rễ lên, làm mát lá, và giúp khí khổng mở để carbon dioxide đi vào. Ánh sáng mạnh, nhiệt độ cao, gió và không khí khô làm cây thoát nước nhanh hơn.
+* Lông hút = Tế bào ở rễ kéo dài ra, hấp thụ nước và chất khoáng
+* Mạch gỗ = Mạch vận chuyển nước và chất khoáng từ rễ lên lá
+* Mạch rây = Mạch vận chuyển chất hữu cơ từ lá đến các bộ phận khác
+* Thoát hơi nước = Quá trình nước đi ra khỏi lá dưới dạng hơi, chủ yếu qua khí khổng
+! Mạch rây đưa nước từ rễ lên lá || Mạch gỗ mới đưa nước lên; mạch rây đưa chất hữu cơ từ lá đi
+! Bón càng nhiều phân cây càng tốt || Bón quá nhiều làm cây khó hút nước, có thể héo và chết, còn gây ô nhiễm đất
+? Thí nghiệm với hoa trắng || Cắm cành hoa cúc trắng vào cốc nước pha phẩm đỏ, sau vài giờ cánh hoa có màu đỏ. Giải thích.
+- Nước màu đi vào cành qua mạch gỗ.
+- Thoát hơi nước ở lá và hoa kéo nước màu lên cánh hoa.
+=> Thí nghiệm chứng tỏ mạch gỗ vận chuyển nước lên các bộ phận phía trên
+Q1 m Bộ phận nào của rễ hút nước và chất khoáng?
+~ Lông hút|Chóp rễ|Mạch rây|Vỏ thân
+: Rễ có rất nhiều lông hút làm tăng diện tích tiếp xúc với đất.
+Q1 m Nước được vận chuyển từ rễ lên lá nhờ mạch nào?
+~ Mạch gỗ|Mạch rây|Khí khổng|Lông hút
+: Mạch gỗ vận chuyển nước và chất khoáng theo dòng đi lên.
+Q2 m Vì sao đứng dưới bóng cây mát hơn dưới mái tôn?
+~ Lá cây thoát hơi nước làm giảm nhiệt độ xung quanh|Lá cây không quang hợp|Mái tôn cách nhiệt tốt hơn|Lá cây tỏa ra khí lạnh
+: Nước bay hơi lấy nhiệt từ lá và không khí, nên dưới tán cây mát hơn.
+Q2 s Chất hữu cơ từ lá được vận chuyển đến rễ nhờ mạch nào?
+= mạch rây;rây
+: Mạch rây vận chuyển chất hữu cơ do quang hợp tạo ra.
+Q3 m Khi trồng cây con sang nơi mới, người ta thường tỉa bớt lá để làm gì?
+~ Giảm thoát hơi nước khi rễ chưa hút nước tốt|Cho cây bớt nặng|Cho cây quang hợp nhiều hơn|Để rễ không mọc thêm
+: Rễ bị tổn thương khi chuyển cây, bớt lá giúp cây không bị mất nước quá nhiều.
+Q3 s Cây hút vào 200 lít nước, thoát hơi 98% lượng nước đó. Cây giữ lại bao nhiêu lít?
+= 4
+: Lượng nước giữ lại chiếm 100% - 98% = 2%. // 2% của 200 lít là 4 lít.
+Q3 e Bóc một khoanh vỏ quanh cành cây (khoanh vỏ có mạch rây), sau vài tuần phần vỏ phía trên vết cắt phình to. Hãy giải thích.
++ Nêu mạch rây nằm ở phần vỏ bị cắt đứt :: mạch rây
++ Nêu chất hữu cơ từ lá xuống bị ứ lại :: chất hữu cơ,ứ,tích tụ,không xuống
++ Nêu mạch gỗ còn nguyên nên lá vẫn có nước, cành không héo :: mạch gỗ,nước
+: Bóc vỏ là cắt đứt mạch rây. // Chất hữu cơ từ lá đi xuống bị ứ lại ở mép trên, tế bào ở đó được nuôi nhiều nên phình to. // Mạch gỗ ở phần gỗ còn nguyên nên nước vẫn lên lá. Người ta dùng cách này để chiết cành.
+Q4 s Một cây hút vào 500 g nước trong một ngày. Lượng nước thoát ra qua lá chiếm 98%. Hỏi còn lại bao nhiêu gam nước cho các hoạt động khác?
+= 10
+: Phần nước còn lại chiếm 100% − 98% = 2%. // 500 × 2 : 100 = 10 g. Phần lớn nước hút vào được dùng để thoát hơi, giúp kéo nước lên và làm mát lá.
+
+# s7-06|Nước, dinh dưỡng và vận chuyển ở động vật|Nhu cầu nước, tiêu hóa, tuần hoàn|Trao đổi chất|25
+> Con người có thể nhịn ăn vài tuần nhưng chỉ nhịn nước được vài ngày. Nước và thức ăn đi đâu sau khi em nuốt?
+## Nhu cầu nước|bottle
+Nhu cầu nước phụ thuộc loài, kích thước, độ tuổi, mức vận động và thời tiết. Người lấy nước chủ yếu qua ăn uống, thải nước qua nước tiểu, mồ hôi, hơi thở và phân. Theo Viện Dinh dưỡng Quốc gia, trẻ vị thành niên cần khoảng 40 mililít nước cho mỗi kilôgam cơ thể mỗi ngày.
+## Con đường tiêu hóa|digestive-system
+Thức ăn qua ba giai đoạn: thu nhận, biến đổi và hấp thụ, rồi thải bã. Ở người, thức ăn đi từ miệng qua thực quản, dạ dày, ruột non, ruột già, trực tràng rồi hậu môn. Chất dinh dưỡng được hấp thụ chủ yếu ở ruột non.
+## Vận chuyển trong cơ thể|venous-circulation-body
+Ở người và nhiều động vật, hệ tuần hoàn vận chuyển các chất. Vòng tuần hoàn nhỏ đưa máu từ tim lên phổi lấy oxygen rồi về tim. Vòng tuần hoàn lớn đưa máu giàu oxygen và chất dinh dưỡng đi khắp cơ thể, nhận carbon dioxide và chất thải rồi về tim.
+## Vận dụng|weck-jar-with-media
+Uống đủ nước, uống khi chưa khát, thêm nước khi vận động nhiều hoặc sốt. Ăn đủ bốn nhóm chất, đa dạng, hợp vệ sinh. Rửa tay trước khi ăn, ăn chín uống sôi để tránh nhiễm khuẩn và giun sán.
+* Vòng tuần hoàn nhỏ = Đường máu từ tim lên phổi rồi về tim để trao đổi khí
+* Vòng tuần hoàn lớn = Đường máu từ tim đi khắp cơ thể rồi về tim
+* Hấp thụ = Quá trình chất dinh dưỡng đi từ ruột vào máu
+* Ruột non = Nơi hấp thụ phần lớn chất dinh dưỡng ở người
+! Chỉ cần uống nước khi khát || Khi thấy khát là cơ thể đã thiếu nước, nên uống đều trong ngày
+! Thức ăn được hấp thụ chủ yếu ở dạ dày || Dạ dày chủ yếu nghiền trộn và tiêu hóa một phần protein, hấp thụ chủ yếu ở ruột non
+? Tính lượng nước cần uống || Bạn Lan 13 tuổi nặng 42 kg. Mỗi ngày bạn cần khoảng bao nhiêu lít nước nếu nhu cầu là 40 ml cho mỗi kg?
+- Lượng nước: 42 × 40 = 1680 ml.
+- Đổi ra lít: 1680 ml = 1,68 lít.
+=> Khoảng 1,7 lít mỗi ngày, gồm cả nước trong thức ăn
+Q1 m Chất dinh dưỡng được hấp thụ chủ yếu ở đâu?
+~ Ruột non|Miệng|Thực quản|Ruột già
+: Ruột non dài, có nhiều nếp gấp và lông ruột nên hấp thụ tốt nhất.
+Q1 m Hệ cơ quan nào vận chuyển các chất trong cơ thể người?
+~ Hệ tuần hoàn|Hệ hô hấp|Hệ vận động|Hệ bài tiết
+: Máu trong hệ tuần hoàn mang oxygen, chất dinh dưỡng và chất thải.
+Q2 s Một học sinh nặng 50 kg cần bao nhiêu ml nước mỗi ngày nếu nhu cầu là 40 ml cho mỗi kg?
+= 2000
+: 50 × 40 = 2000 ml, tức 2 lít.
+Q2 m Thứ tự nào đúng về đường đi của thức ăn ở người?
+~ Miệng, thực quản, dạ dày, ruột non, ruột già|Miệng, dạ dày, thực quản, ruột non, ruột già|Miệng, thực quản, ruột non, dạ dày, ruột già|Miệng, thực quản, dạ dày, ruột già, ruột non
+: Thức ăn xuống thực quản vào dạ dày, rồi ruột non, ruột già, hậu môn.
+Q3 m Vì sao người bị tiêu chảy cần uống dung dịch oresol?
+~ Bù nước và chất khoáng đã mất|Diệt vi khuẩn trong ruột|Làm ngừng nhu động ruột|Cung cấp protein
+: Tiêu chảy làm mất nhiều nước và muối khoáng. Oresol pha đúng tỉ lệ giúp bù lại.
+Q3 m Máu từ phổi về tim có đặc điểm gì?
+~ Giàu oxygen|Giàu carbon dioxide|Không có hồng cầu|Không có nước
+: Ở phổi máu nhận oxygen và thải carbon dioxide nên máu về tim giàu oxygen.
+Q3 e Vì sao khi trời nóng hoặc chơi thể thao, em cần uống nhiều nước hơn bình thường?
++ Nêu cơ thể ra nhiều mồ hôi, mất nước :: mồ hôi,mất nước
++ Nêu mồ hôi bay hơi giúp làm mát cơ thể :: mát,nhiệt,thân nhiệt
++ Nêu thiếu nước gây mệt, chóng mặt, ảnh hưởng hoạt động :: mệt,chóng mặt,thiếu nước,bù
+: Trời nóng hoặc vận động, cơ thể tiết nhiều mồ hôi để làm mát nên mất nhiều nước. // Nếu không bù nước, cơ thể mệt mỏi, chóng mặt, có thể say nắng. Vì vậy cần uống thêm nước, chia thành nhiều lần.
+Q4 s Một bạn nặng 45 kg cần khoảng 40 mL nước cho mỗi kilôgam cơ thể trong một ngày. Thức ăn đã cung cấp 600 mL. Bạn cần uống thêm bao nhiêu mililít nước?
+= 1200
+: Nhu cầu cả ngày: 45 × 40 = 1800 mL. // Phần cần uống: 1800 − 600 = 1200 mL.
+
+# s7-07|Cảm ứng và tập tính|Cảm ứng ở thực vật, tập tính ở động vật và ứng dụng|Cảm ứng & Sinh sản|30
+> Chạm nhẹ vào cây trinh nữ, lá cụp lại ngay. Chậu cây đặt bên cửa sổ vài ngày là ngọn nghiêng về phía sáng. Không có mắt, cây biết bằng cách nào?
+## Cảm ứng|Dicot_ApicalHook
+Cảm ứng là phản ứng của sinh vật với các kích thích từ môi trường trong và ngoài cơ thể. Cảm ứng giúp sinh vật thích nghi với môi trường để tồn tại và phát triển.
+## Cảm ứng ở thực vật|Arabidopsis_NormalRoots
+Cảm ứng ở thực vật thường chậm, khó nhận thấy. Tính hướng sáng: ngọn cây mọc về phía có ánh sáng. Tính hướng nước: rễ mọc về phía có nước. Tính hướng đất: rễ mọc xuống đất. Tính hướng tiếp xúc: tua cuốn quấn quanh giàn.
+Ứng dụng: làm giàn cho bầu bí, tưới quanh gốc rộng để rễ lan xa, vun gốc.
+## Tập tính ở động vật|honey_bee_waggle_dance
+Tập tính là chuỗi phản ứng của động vật trả lời kích thích từ môi trường, giúp chúng tồn tại và phát triển. Tập tính bẩm sinh có từ khi sinh ra, di truyền từ bố mẹ, như nhện giăng tơ, ve kêu mùa hè. Tập tính học được hình thành trong đời sống nhờ học hỏi, như chó ngồi theo lệnh, người đi đường dừng khi đèn đỏ.
+## Ứng dụng tập tính|dog_beagle
+Huấn luyện chó nghiệp vụ, dùng đèn bẫy côn trùng, dùng bù nhìn đuổi chim, gọi gà về ăn bằng tiếng gõ. Con người xây dựng thói quen tốt như dậy sớm, đọc sách bằng cách lặp lại nhiều lần.
+* Cảm ứng = Phản ứng của sinh vật trả lời các kích thích từ môi trường
+* Tính hướng sáng = Phản ứng ngọn cây mọc về phía có ánh sáng
+* Tập tính bẩm sinh = Tập tính sinh ra đã có, di truyền từ bố mẹ, đặc trưng cho loài
+* Tập tính học được = Tập tính hình thành trong đời sống nhờ học tập và rút kinh nghiệm
+* Tính hướng tiếp xúc = Phản ứng của tua cuốn quấn quanh giá đỡ khi chạm vào
+! Thực vật không có cảm ứng vì không di chuyển || Thực vật vẫn cảm ứng, chỉ là phản ứng thường chậm và khó thấy
+! Nhện giăng tơ là do nhện mẹ dạy || Đó là tập tính bẩm sinh, nhện con nở ra đã biết giăng tơ
+? Phân loại tập tính || Phân loại: chim di cư, khỉ đi xe đạp, ếch đực kêu mùa sinh sản, chuột nghe tiếng mèo thì chạy.
+- Bẩm sinh: chim di cư, ếch đực kêu mùa sinh sản.
+- Học được: khỉ đi xe đạp nhờ người huấn luyện; chuột chạy khi nghe tiếng mèo hình thành qua kinh nghiệm sống.
+=> Hai tập tính bẩm sinh, hai tập tính học được
+Q1 m Ngọn cây cong về phía cửa sổ là biểu hiện của tính gì?
+~ Tính hướng sáng|Tính hướng nước|Tính hướng đất|Tính hướng tiếp xúc
+: Kích thích ở đây là ánh sáng từ một phía.
+Q1 m Tập tính nào là bẩm sinh?
+~ Nhện giăng tơ|Chó làm xiếc|Người đọc sách|Vẹt nói tiếng người
+: Nhện con sinh ra đã biết giăng tơ, không cần học.
+Q2 m Vì sao người ta làm giàn cho cây bầu, cây mướp?
+~ Cây có tính hướng tiếp xúc, tua cuốn bám vào giàn|Để cây không cần nước|Để rễ mọc lên cao|Để cây ngừng ra hoa
+: Tua cuốn chạm giàn sẽ quấn vào, cây leo lên nhận nhiều ánh sáng hơn.
+Q2 s Rễ cây mọc về phía có nguồn nước gọi là tính hướng gì?
+= hướng nước;nước;tính hướng nước
+: Đó là tính hướng nước, giúp rễ tìm được nước.
+Q3 m Người ta dùng đèn bẫy thiêu thân và rầy ban đêm là dựa vào tập tính nào?
+~ Bị thu hút bởi ánh sáng|Sợ ánh sáng|Kiếm ăn ban ngày|Sống theo đàn
+: Nhiều côn trùng hoạt động đêm bay về phía nguồn sáng nên dễ bị bẫy.
+Q3 m Muốn hình thành thói quen tập thể dục buổi sáng, điều quan trọng nhất là gì?
+~ Lặp lại đều đặn mỗi ngày|Tập thật nặng một lần|Chờ khi có hứng|Chỉ tập cuối tuần
+: Thói quen là tập tính học được, cần lặp lại nhiều lần mới bền vững.
+Q3 e Hãy thiết kế một thí nghiệm đơn giản chứng minh cây có tính hướng sáng.
++ Nêu dùng hai chậu cây giống nhau hoặc có đối chứng :: hai chậu,đối chứng,2 chậu,giống nhau
++ Nêu cho ánh sáng chiếu từ một phía :: một phía,hộp,lỗ,một bên
++ Nêu kết quả ngọn cây cong về phía sáng :: cong,nghiêng,về phía
+: Chuẩn bị hai chậu đậu giống nhau. // Đặt chậu một trong hộp kín có một lỗ ở một bên, chậu hai ở ngoài sáng đều. Tưới nước như nhau. // Sau khoảng một tuần, cây trong hộp cong về phía lỗ, cây ngoài mọc thẳng. Kết luận cây hướng về phía ánh sáng.
+Q4 m Trồng cây đậu trong chậu đặt nằm ngang, trong tối hoàn toàn. Vài ngày sau, ngọn cây cong lên và rễ cong xuống. Thí nghiệm này chứng minh tính hướng nào?
+~ Hướng trọng lực (hướng đất)|Hướng sáng|Hướng tiếp xúc|Hướng nước
+: Trong tối nên loại ánh sáng. Cây không chạm giá đỡ nên loại tiếp xúc. // Rễ mọc xuôi chiều trọng lực, thân mọc ngược chiều trọng lực.
+
+# s7-08|Sinh trưởng và phát triển ở sinh vật|Mô phân sinh, vòng đời, yếu tố ảnh hưởng|Cảm ứng & Sinh sản|30
+> Con sâu xù xì ăn lá suốt ngày, một thời gian sau lại thành cánh bướm rực rỡ. Điều gì đã diễn ra trong chiếc kén?
+## Khái niệm|DicotSeedling
+Sinh trưởng là sự tăng về kích thước và khối lượng cơ thể do tăng số lượng và kích thước tế bào. Phát triển gồm sinh trưởng, phân hóa tế bào và hình thành các cơ quan, cơ thể. Hai quá trình gắn liền với nhau: ví dụ cây đậu cao lên là sinh trưởng, ra hoa là phát triển.
+## Ở thực vật|Arabidopsis_Embryonic_Development
+Cây lớn lên nhờ mô phân sinh. Mô phân sinh đỉnh ở ngọn thân, cành và đầu rễ giúp thân, cành, rễ dài ra. Mô phân sinh bên giúp thân, cành to ra, có ở cây hai lá mầm như xoài, bàng.
+## Ở động vật|silk_moth_cocoon
+Nhiều động vật trải qua các giai đoạn khác nhau trong vòng đời. Vòng đời của bướm: trứng, ấu trùng là sâu, nhộng, bướm trưởng thành. Vòng đời của ếch: trứng, nòng nọc, ếch con, ếch trưởng thành. Gà và người thì con non đã khá giống con trưởng thành.
+## Yếu tố ảnh hưởng và ứng dụng|cabbage
+Nhiệt độ, ánh sáng, nước, chất dinh dưỡng ảnh hưởng đến sinh trưởng và phát triển. Con người tưới nước, bón phân hợp lí, giữ ấm cho vật nuôi mùa đông, tắm nắng sớm để cơ thể tổng hợp vitamin D. Diệt muỗi hiệu quả khi diệt ở giai đoạn ấu trùng, tức loăng quăng, vì chúng tập trung trong nước đọng.
+* Sinh trưởng = Sự tăng kích thước và khối lượng cơ thể do tế bào nhiều lên và lớn lên
+* Phát triển = Quá trình gồm sinh trưởng, phân hóa tế bào và hình thành các cơ quan, cơ thể
+* Mô phân sinh đỉnh = Mô ở ngọn thân, cành, đầu rễ giúp cây dài ra
+* Mô phân sinh bên = Mô giúp thân và cành to ra ở cây hai lá mầm
+* Ấu trùng = Giai đoạn con non mới nở, có hình dạng khác con trưởng thành
+! Cây tre to ra mãi theo năm như cây xoài || Tre là cây một lá mầm, không có mô phân sinh bên nên thân không to thêm nhiều
+! Nhộng là giai đoạn chết của bướm || Bên trong nhộng cơ thể đang biến đổi mạnh để thành bướm
+? Phân tích số liệu || Một cây đậu cao 5 cm, sau 10 ngày cao 25 cm. Trung bình mỗi ngày cây cao thêm bao nhiêu?
+- Cây cao thêm 25 - 5 = 20 cm.
+- Mỗi ngày: 20 : 10 = 2 cm.
+=> 2 cm mỗi ngày
+Q1 m Mô phân sinh đỉnh giúp cây như thế nào?
+~ Dài ra|To ra|Rụng lá|Đậu quả
+: Mô phân sinh đỉnh ở ngọn và đầu rễ làm thân, cành, rễ dài ra.
+Q1 m Giai đoạn nào sau đây có trong vòng đời của bướm?
+~ Nhộng|Nòng nọc|Bào thai|Chồi
+: Vòng đời bướm: trứng, sâu, nhộng, bướm.
+Q2 m Biểu hiện nào là phát triển, không chỉ là sinh trưởng?
+~ Cây ra hoa|Cây cao thêm 5 cm|Lợn tăng 10 kg|Lá to thêm
+: Ra hoa là hình thành cơ quan mới, thuộc về phát triển.
+Q2 s Ấu trùng của ếch gọi là gì?
+= nòng nọc
+: Nòng nọc sống dưới nước, thở bằng mang, có đuôi.
+Q3 m Vì sao người trồng thường bấm ngọn cây bầu, cây bí?
+~ Để cây ra nhiều cành, nhiều hoa quả|Để cây cao hơn|Để rễ ngừng hút nước|Để lá rụng bớt
+: Mất ngọn, cây ngừng cao, chất dinh dưỡng dồn cho chồi bên nên nhiều cành và quả.
+Q3 m Diệt muỗi hiệu quả nhất nên tác động vào giai đoạn nào?
+~ Trứng và loăng quăng trong nước đọng|Muỗi trưởng thành đang bay|Chỉ con đực|Chỉ ban ngày
+: Trứng, loăng quăng tập trung một chỗ và không bay được nên dễ diệt.
+Q3 e Phân biệt sinh trưởng và phát triển, cho một ví dụ ở động vật.
++ Nêu sinh trưởng là tăng kích thước, khối lượng :: kích thước,khối lượng
++ Nêu phát triển gồm phân hóa, hình thành cơ quan mới :: phân hóa,cơ quan,hình thành
++ Nêu ví dụ phù hợp :: ví dụ,gà,ếch,bướm,nòng nọc,lợn,mèo
+: Sinh trưởng là sự tăng kích thước và khối lượng cơ thể. // Phát triển gồm sinh trưởng, phân hóa tế bào và hình thành cơ quan mới. // Ví dụ: nòng nọc to dần là sinh trưởng, nòng nọc mọc chân, rụng đuôi thành ếch là phát triển.
+Q4 h Vẽ sơ đồ vòng đời của muỗi hoặc bướm, ghi tên từng giai đoạn.
++ Đủ bốn giai đoạn: trứng, ấu trùng, nhộng, trưởng thành
++ Mũi tên khép kín thành vòng
++ Hình các giai đoạn phân biệt được
+: Trứng → ấu trùng (sâu hoặc loăng quăng) → nhộng → con trưởng thành → đẻ trứng.
+Q4 m Muốn diệt muỗi mà không phun thuốc, cách nào chặn đúng vòng đời của muỗi hiệu quả nhất?
+~ Đổ bỏ nước đọng và thả cá vào bể để diệt trứng, bọ gậy|Bật đèn sáng suốt đêm|Chỉ ngủ màn vào ban đêm|Quét sạch lá khô trên mái nhà nhưng giữ các chum nước hở
+: Trứng, bọ gậy và loăng quăng của muỗi đều sống trong nước. // Không còn nước đọng thì muỗi không hoàn thành được vòng đời. Ngủ màn chỉ tránh bị đốt.
+
+# s7-09|Sinh sản ở sinh vật|Sinh sản vô tính, hữu tính và ứng dụng|Cảm ứng & Sinh sản|35
+> Cắt một đoạn thân rau muống cắm xuống đất là có cây mới. Nhưng muốn có gà con thì phải có cả gà trống và gà mái. Vì sao?
+## Sinh sản vô tính|Physcomitrella_patens
+Sinh sản vô tính không có sự kết hợp giữa giao tử đực và giao tử cái, con sinh ra giống nhau và giống cơ thể mẹ. Ở thực vật có sinh sản sinh dưỡng từ rễ, thân, lá như khoai lang, gừng, lá bỏng; và sinh sản bằng bào tử như rêu, dương xỉ. Ở động vật có nảy chồi như thủy tức, phân mảnh như giun dẹp, trinh sinh như ong.
+## Ứng dụng|potato
+Giâm cành, chiết cành, ghép cây và nuôi cấy mô giúp nhân nhanh giống cây tốt, giữ được đặc tính của cây mẹ. Ví dụ: giâm sắn, chiết cam, ghép hoa hồng, nuôi cấy mô lan.
+## Sinh sản hữu tính ở thực vật|flower_of_Dioscorea_tokoro
+Sinh sản hữu tính có sự kết hợp giữa giao tử đực và giao tử cái tạo thành hợp tử. Hoa là cơ quan sinh sản của cây hạt kín: nhị tạo hạt phấn, nhụy chứa noãn. Thụ phấn là hạt phấn rơi lên đầu nhụy. Thụ tinh là giao tử đực kết hợp với giao tử cái. Sau thụ tinh, noãn thành hạt, bầu nhụy thành quả.
+## Sinh sản hữu tính ở động vật|early_blastocyst_embryo
+Con đực tạo tinh trùng, con cái tạo trứng. Tinh trùng kết hợp với trứng tạo hợp tử, hợp tử phát triển thành phôi rồi thành cơ thể mới. Động vật đẻ trứng như gà, cá; động vật đẻ con như mèo, bò, phôi được nuôi và bảo vệ tốt hơn trong bụng mẹ.
+* Sinh sản vô tính = Hình thức sinh sản không có sự kết hợp giao tử đực và giao tử cái
+* Sinh sản hữu tính = Hình thức sinh sản có sự kết hợp giao tử đực và giao tử cái tạo hợp tử
+* Thụ phấn = Quá trình hạt phấn đến đầu nhụy của hoa
+* Thụ tinh = Sự kết hợp giữa giao tử đực và giao tử cái tạo thành hợp tử
+* Hợp tử = Tế bào đầu tiên của cơ thể mới, tạo ra sau thụ tinh
+* Giâm cành = Cắt một đoạn cành cắm xuống đất ẩm để mọc thành cây mới
+! Thụ phấn và thụ tinh là một || Thụ phấn là hạt phấn rơi lên đầu nhụy, xảy ra trước; thụ tinh là hai giao tử kết hợp, xảy ra sau
+! Củ khoai tây là rễ || Củ khoai tây là thân biến dạng vì có mắt chồi; củ khoai lang mới là rễ
+? So sánh hai cách nhân giống || Nhà vườn muốn cây cam con giống hệt cây mẹ quả ngọt và sớm có quả. Nên gieo hạt hay chiết cành?
+- Gieo hạt là sinh sản hữu tính, cây con có thể khác cây mẹ và lâu có quả.
+- Chiết cành là sinh sản vô tính, cây con giữ đặc tính cây mẹ và nhanh có quả.
+=> Nên chiết cành
+Q1 m Hình thức sinh sản nào là vô tính?
+~ Thủy tức nảy chồi|Gà đẻ trứng|Mèo đẻ con|Lúa tạo hạt sau thụ tinh
+: Chồi mọc trên cơ thể mẹ rồi tách ra, không có sự kết hợp giao tử.
+Q1 m Sau khi thụ tinh, bộ phận nào của hoa phát triển thành quả?
+~ Bầu nhụy|Cánh hoa|Đài hoa|Nhị hoa
+: Noãn thành hạt, bầu nhụy chứa noãn thành quả.
+Q2 s Tế bào được tạo thành khi giao tử đực kết hợp với giao tử cái gọi là gì?
+= hợp tử
+: Hợp tử là tế bào đầu tiên của cơ thể mới.
+Q2 m Hoa thụ phấn nhờ côn trùng thường có đặc điểm gì?
+~ Màu sặc sỡ, có hương thơm, mật ngọt|Nhỏ, không màu, không mùi|Không có nhị|Chỉ nở dưới nước
+: Màu, hương và mật thu hút côn trùng đến lấy mật và mang theo hạt phấn.
+Q3 m Vì sao đẻ con có ưu thế hơn đẻ trứng?
+~ Phôi được nuôi dưỡng và bảo vệ trong cơ thể mẹ|Con sinh ra nhiều hơn|Mẹ không cần ăn nhiều|Không cần thụ tinh
+: Trong bụng mẹ, phôi được cung cấp chất dinh dưỡng, nhiệt độ ổn định và tránh kẻ thù nên tỉ lệ sống cao.
+Q3 s Một quả đậu có 8 hạt. Để tạo ra 8 hạt đó cần ít nhất bao nhiêu noãn được thụ tinh?
+= 8
+: Mỗi noãn được thụ tinh phát triển thành một hạt. // Có 8 hạt nên cần 8 noãn được thụ tinh.
+Q3 e Vì sao trồng cây ăn quả mà phun thuốc trừ sâu lúc hoa nở thì dễ mất mùa?
++ Nêu thuốc làm chết ong bướm, côn trùng thụ phấn :: ong,bướm,côn trùng
++ Nêu hoa không được thụ phấn, không thụ tinh :: thụ phấn,thụ tinh
++ Nêu không tạo quả, năng suất giảm :: quả,năng suất,hạt
+: Lúc hoa nở có nhiều ong bướm đến thụ phấn. // Phun thuốc làm chết ong bướm nên hoa không được thụ phấn và thụ tinh. // Hoa không thụ tinh sẽ rụng, không thành quả, năng suất giảm.
+Q4 h Vẽ cấu tạo một bông hoa lưỡng tính và ghi chú: đài, cánh, nhị, nhụy, bầu nhụy, noãn.
++ Nhụy ở giữa, nhị xung quanh
++ Bầu nhụy ở gốc nhụy, chứa noãn
++ Ghi chú đúng đủ sáu bộ phận
+: Từ ngoài vào: đài hoa màu xanh, cánh hoa, nhị có bao phấn, nhụy ở chính giữa với bầu nhụy phình ở gốc chứa noãn.
+Q4 m Một nông dân có một cây bưởi rất ngon và muốn có nhiều cây con cho quả ngon y như cây mẹ, sớm ra quả. Nên chọn cách nào?
+~ Chiết cành từ cây bưởi đó|Gieo hạt lấy từ quả của cây đó|Thụ phấn cho cây đó bằng phấn cây bưởi khác rồi gieo hạt|Chờ hạt tự rụng và mọc thành cây
+: Chiết cành là sinh sản vô tính, cây con mang vật chất di truyền giống cây mẹ và ra quả sớm. // Cây mọc từ hạt là kết quả sinh sản hữu tính nên có thể khác cây mẹ, lại lâu ra quả.
+
+# s7-10|Điều hòa sinh sản và cơ thể thống nhất|Yếu tố ảnh hưởng sinh sản; mối quan hệ các hoạt động sống|Cảm ứng & Sinh sản|20
+> Khi em chạy, tim đập nhanh hơn, thở gấp hơn, mồ hôi túa ra và chân tay cử động nhịp nhàng. Không ai ra lệnh mà mọi bộ phận vẫn phối hợp với nhau.
+## Yếu tố ảnh hưởng sinh sản|Common_carp
+Nhiệt độ, ánh sáng, độ ẩm, thức ăn và hormone ảnh hưởng đến sinh sản. Ví dụ gà nuôi thêm ánh sáng nhân tạo có thể đẻ nhiều trứng hơn; cá chép cần nước ấm để đẻ; cây cúc ra hoa khi ngày ngắn.
+## Điều khiển sinh sản|TomatoFruit
+Con người điều khiển số con, giới tính, thời gian sinh sản để tăng năng suất. Ví dụ dùng hormone cho cá đẻ đồng loạt, thụ tinh nhân tạo cho bò, thắp đèn để thanh long ra quả trái vụ.
+## Cơ thể là thể thống nhất|simple_cell1
+Mỗi cơ thể sinh vật là một thể thống nhất. Tế bào cấu tạo nên cơ thể, thực hiện trao đổi chất để lớn lên, phân chia, cảm ứng. Các hoạt động trao đổi chất, sinh trưởng, phát triển, cảm ứng, sinh sản liên hệ chặt chẽ, tác động qua lại lẫn nhau.
+Cơ thể đơn bào chỉ có một tế bào nhưng vẫn làm mọi hoạt động sống, nên cũng là một thể thống nhất.
+* Hormone = Chất do cơ thể tạo ra với lượng nhỏ, điều hòa các hoạt động sống
+* Thụ tinh nhân tạo = Con người chủ động đưa tinh trùng kết hợp với trứng, không qua giao phối tự nhiên
+* Thể thống nhất = Các bộ phận, các hoạt động sống trong cơ thể phối hợp và phụ thuộc lẫn nhau
+! Trao đổi chất và sinh trưởng không liên quan nhau || Trao đổi chất cung cấp nguyên liệu và năng lượng cho sinh trưởng, thiếu nó cơ thể không lớn được
+! Càng nhiều hormone tăng trưởng cho vật nuôi càng tốt || Lạm dụng hormone gây hại cho vật nuôi và người ăn, nhiều loại bị cấm
+? Phân tích mối quan hệ || Một cây bị sâu ăn trụi lá. Điều gì xảy ra với sinh trưởng và sinh sản của cây?
+- Mất lá thì quang hợp giảm mạnh, cây thiếu chất hữu cơ và năng lượng.
+- Thiếu nguyên liệu nên cây chậm lớn, ra ít hoa quả.
+=> Trao đổi chất giảm kéo theo sinh trưởng và sinh sản giảm
+Q1 m Yếu tố nào bên trong cơ thể điều hòa sinh sản?
+~ Hormone|Ánh sáng|Nhiệt độ môi trường|Độ ẩm không khí
+: Hormone do cơ thể tạo ra; ba yếu tố còn lại thuộc môi trường ngoài.
+Q1 m Hoạt động nào cung cấp năng lượng cho các hoạt động sống khác?
+~ Trao đổi chất và chuyển hóa năng lượng|Cảm ứng|Sinh sản|Phát triển
+: Mọi hoạt động sống đều cần năng lượng từ chuyển hóa vật chất.
+Q2 m Vì sao trang trại gà đẻ thường thắp đèn thêm vào buổi tối?
+~ Kéo dài thời gian chiếu sáng giúp gà đẻ nhiều hơn|Để gà ngủ ngon|Để diệt vi khuẩn|Để gà ăn ít hơn
+: Ánh sáng kích thích cơ thể gà tiết hormone sinh sản.
+Q2 m Khi em chạy nhanh, hệ cơ quan nào hoạt động phối hợp?
+~ Vận động, tuần hoàn, hô hấp, thần kinh|Chỉ hệ vận động|Chỉ hệ hô hấp|Chỉ hệ tiêu hóa
+: Cơ co, tim đập nhanh, phổi thở gấp, thần kinh điều khiển tất cả.
+Q3 m Vì sao vật nuôi gặp rét kéo dài thường chậm lớn?
+~ Phải dùng nhiều chất dinh dưỡng để giữ ấm|Không cần trao đổi chất|Không cảm nhận được nhiệt độ|Sinh sản nhiều hơn
+: Phần lớn năng lượng dùng để sinh nhiệt nên còn ít cho sinh trưởng.
+Q3 s Một gà mái bình thường đẻ 20 trứng mỗi tháng. Thắp đèn thêm giúp số trứng tăng 15%. Mỗi tháng gà đẻ bao nhiêu trứng?
+= 23
+: Số trứng tăng thêm: 20 × 15% = 3. // Tổng: 20 + 3 = 23 trứng.
+Q3 e Lấy ví dụ một bữa bỏ ăn sáng để chứng minh cơ thể người là một thể thống nhất.
++ Nêu thiếu chất dinh dưỡng, năng lượng :: năng lượng,dinh dưỡng,glucose,đói
++ Nêu não, cơ hoạt động kém, mệt, khó tập trung :: mệt,não,tập trung,cơ
++ Kết luận các cơ quan phụ thuộc lẫn nhau :: phối hợp,phụ thuộc,thống nhất,ảnh hưởng
+: Bỏ ăn sáng, hệ tiêu hóa không cung cấp chất dinh dưỡng nên glucose trong máu giảm. // Não thiếu năng lượng nên khó tập trung, cơ mỏi, tay chân run. // Một hệ cơ quan thiếu hoạt động làm các hệ khác bị ảnh hưởng, chứng tỏ cơ thể là thể thống nhất.
+Q4 m Người trồng hoa cúc muốn hoa nở đúng Tết nên thắp đèn vào ban đêm một thời gian rồi mới ngừng. Cơ sở của việc này là gì?
+~ Cúc ra hoa khi đêm dài, thắp đèn làm đêm ngắn đi nên hoa chậm nở|Đèn làm đất ấm nên rễ hút nước mạnh|Cúc chỉ ra hoa khi có ánh sáng suốt đêm|Đèn xua sâu bọ nên cây không cần ra hoa
+: Cúc là cây ngày ngắn, ra hoa khi đêm đủ dài. // Thắp đèn ban đêm giữ cây ở giai đoạn sinh trưởng. Ngừng thắp thì cây mới ra nụ, nhờ vậy chọn được thời điểm hoa nở.
+

@@ -1,0 +1,23 @@
+@import "@fontsource/be-vietnam-pro/400.css";
+@import "@fontsource/be-vietnam-pro/500.css";
+@import "@fontsource/be-vietnam-pro/600.css";
+@import "@fontsource/be-vietnam-pro/700.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base {
+  html { font-size: calc(16px * var(--scale, 1)); }
+  body { font-family: "Be Vietnam Pro", system-ui, sans-serif; line-height: 1.6; }
+  button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, a:focus-visible { outline: 3px solid #14b8a6; outline-offset: 2px; }
+}
+@layer components {
+  .card { @apply rounded-xl border border-slate-200 bg-white p-5; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold transition disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-main { @apply btn bg-teal-700 text-white hover:bg-teal-800; }
+  .btn-soft { @apply btn border border-slate-300 bg-white text-slate-700 hover:bg-slate-50; }
+  .field { @apply w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-base; }
+  .tag { @apply inline-flex items-center rounded-md px-2 py-0.5 text-xs font-semibold; }
+}
+::-webkit-scrollbar { width: 9px; height: 9px; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9px; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }

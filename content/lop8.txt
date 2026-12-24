@@ -1,0 +1,517 @@
+# s8-01|Cơ thể người và hệ vận động|Cấu trúc cơ thể, xương, khớp, cơ, bệnh cong vẹo cột sống|Cơ thể người|35
+> Em có 206 chiếc xương và hơn 600 cơ. Chỉ một cái mỉm cười đã cần nhiều cơ mặt cùng phối hợp.
+## Khái quát cơ thể người|Human_male
+Cơ thể người gồm đầu, cổ, thân, hai tay và hai chân, bên ngoài được da bao bọc. Cơ hoành ngăn khoang ngực với khoang bụng. Cơ thể có các hệ cơ quan: vận động, tuần hoàn, hô hấp, tiêu hóa, bài tiết, thần kinh, nội tiết, sinh dục.
+## Bộ xương|Anterior_view_of_the_elbow_joint
+Bộ xương người trưởng thành có khoảng 206 xương, gồm xương đầu, xương thân và xương chi. Xương nâng đỡ, bảo vệ nội quan, tạo máu ở tủy đỏ và cùng cơ giúp vận động. Xương có chất hữu cơ làm xương đàn hồi và chất khoáng, chủ yếu là calcium, làm xương cứng chắc.
+## Khớp và cơ|muscle-1
+Nơi hai xương tiếp giáp là khớp: khớp bất động như ở hộp sọ, khớp bán động như ở cột sống, khớp động như khớp gối, khớp khuỷu. Cơ vân bám vào xương nhờ gân. Khi cơ co, nó kéo xương chuyển động quanh khớp như một đòn bẩy. Để gập cẳng tay, cơ nhị đầu co và cơ tam đầu dãn.
+## Bảo vệ hệ vận động|desk-job
+Loãng xương làm xương xốp, dễ gãy, hay gặp ở người lớn tuổi. Tật cong vẹo cột sống do ngồi sai tư thế, mang cặp lệch một bên. Phòng tránh: ngồi thẳng lưng, tập thể thao vừa sức, ăn đủ calcium, protein, vitamin D. Khi gãy xương phải cố định bằng nẹp trước khi chuyển người bệnh.
+* Khớp động = Khớp cử động dễ dàng, có dịch khớp, ví dụ khớp gối
+* Gân = Bộ phận nối cơ với xương
+* Dây chằng = Bộ phận nối các xương với nhau ở khớp
+* Cơ hoành = Cơ ngăn khoang ngực với khoang bụng, tham gia hô hấp
+* Loãng xương = Tình trạng mật độ chất khoáng của xương giảm, xương dễ gãy
+! Cơ vừa đẩy vừa kéo xương || Cơ chỉ sinh lực khi co để kéo xương; hai cơ đối nhau thay nhau co và dãn
+! Trẻ em bị gãy xương lâu lành hơn người già || Xương trẻ có nhiều chất hữu cơ, tế bào phân chia mạnh nên lành nhanh hơn
+? Phân tích tư thế || Vì sao đeo cặp quá nặng ở một bên vai dễ bị vẹo cột sống?
+- Trọng lượng dồn một bên, cơ thể phải nghiêng để giữ thăng bằng.
+- Xương học sinh còn mềm, nghiêng lâu ngày cột sống bị cong lệch.
+=> Nên đeo cặp hai quai, nặng không quá khoảng 10% cân nặng cơ thể
+Q1 m Bộ xương người trưởng thành có khoảng bao nhiêu xương?
+~ 206|106|306|600
+: Người trưởng thành có khoảng 206 xương; hơn 600 là số lượng cơ.
+Q1 m Khớp nào sau đây là khớp động?
+~ Khớp gối|Khớp giữa các xương hộp sọ|Khớp giữa các đốt sống thắt lưng|Khớp giữa các xương mặt
+: Khớp gối có bao khớp, dịch khớp, cử động linh hoạt.
+Q2 m Chất nào làm cho xương cứng chắc?
+~ Chất khoáng, chủ yếu là calcium|Chất hữu cơ|Nước|Mỡ
+: Chất khoáng làm xương cứng, chất hữu cơ làm xương đàn hồi.
+Q2 s Bộ phận nối cơ với xương gọi là gì?
+= gân
+: Gân nối cơ với xương, dây chằng nối xương với xương.
+Q3 m Khi gập cẳng tay, hai cơ ở cánh tay hoạt động thế nào?
+~ Cơ nhị đầu co, cơ tam đầu dãn|Cả hai cùng co|Cơ nhị đầu dãn, cơ tam đầu co|Cả hai cùng dãn
+: Hai cơ này hoạt động đối nhau: gập tay thì cơ nhị đầu co, duỗi tay thì cơ tam đầu co.
+Q3 m Gặp người nghi gãy xương cẳng chân, việc nên làm đầu tiên là gì?
+~ Giữ yên, dùng nẹp cố định chân rồi gọi cấp cứu 115|Kéo thẳng chân thật mạnh|Bảo nạn nhân đứng dậy đi thử|Xoa dầu nóng và bóp mạnh
+: Di chuyển sai cách làm đầu xương gãy đâm vào cơ, mạch máu. Phải cố định trước.
+Q3 e Hãy nêu ba biện pháp giúp học sinh phòng tránh cong vẹo cột sống.
++ Nêu ngồi học đúng tư thế, bàn ghế phù hợp :: tư thế,thẳng lưng,ngồi,bàn ghế
++ Nêu mang cặp đúng cách, không quá nặng :: cặp,balo,ba lô,hai vai
++ Nêu tập thể dục hoặc ăn đủ calcium :: thể dục,thể thao,calcium,canxi,dinh dưỡng,vitamin
+: Ngồi thẳng lưng, bàn ghế vừa tầm, không cúi quá thấp. // Đeo cặp bằng hai quai, không mang quá nặng. // Tập thể dục đều, ăn đủ calcium và protein, tắm nắng để có vitamin D.
+Q4 h Vẽ sơ đồ cánh tay khi gập: xương cánh tay, xương cẳng tay, cơ nhị đầu, cơ tam đầu, khớp khuỷu; ghi cơ nào co, cơ nào dãn.
++ Cơ nhị đầu ở phía trước, ghi co
++ Cơ tam đầu ở phía sau, ghi dãn
++ Ghi đúng xương và khớp khuỷu
+: Cơ nhị đầu nằm phía trước cánh tay, co ngắn và phồng lên; cơ tam đầu ở phía sau, dãn dài; cẳng tay quay quanh khớp khuỷu.
+Q4 s Xương cẳng tay hoạt động như một đòn bẩy. Cơ nhị đầu bám cách khớp khuỷu 4 cm, vật nặng 20 N nằm trong tay cách khớp khuỷu 32 cm. Bỏ qua trọng lượng cánh tay, cả hai lực vuông góc với cẳng tay. Cơ phải kéo một lực bao nhiêu niutơn để giữ vật?
+= 160
+: Để cẳng tay cân bằng: lực cơ × 4 = 20 × 32. // Lực cơ = 640 : 4 = 160 N. Cơ bám gần khớp nên phải kéo lực lớn hơn trọng lượng vật nhiều lần.
+
+# s8-02|Dinh dưỡng và hệ tiêu hóa|Các cơ quan tiêu hóa, chất dinh dưỡng, an toàn thực phẩm|Cơ thể người|35
+> Một miếng cơm nhai lâu trong miệng thấy có vị ngọt dù em không thêm đường. Nhà máy tiêu hóa đã bắt đầu làm việc.
+## Cấu tạo hệ tiêu hóa|digestive-system-labeled
+Ống tiêu hóa gồm khoang miệng, hầu, thực quản, dạ dày, ruột non, ruột già, hậu môn. Tuyến tiêu hóa gồm tuyến nước bọt, tuyến vị, gan, tụy, tuyến ruột.
+## Tiêu hóa ở từng nơi|stomach
+Ở miệng, răng nghiền thức ăn, enzyme amylase trong nước bọt biến một phần tinh bột chín thành đường maltose. Ở dạ dày, cơ co bóp trộn thức ăn, dịch vị có HCl và enzyme pepsin tiêu hóa một phần protein. Ở ruột non, dịch mật, dịch tụy, dịch ruột biến đổi hoàn toàn carbohydrate, protein, lipid thành chất đơn giản và được hấp thụ qua lông ruột. Ruột già hấp thụ thêm nước và tạo phân.
+## Chất dinh dưỡng và khẩu phần|pancreas
+Chất dinh dưỡng gồm carbohydrate, protein, lipid, vitamin, chất khoáng và nước. Khẩu phần ăn cần đủ năng lượng, cân đối các nhóm chất, phù hợp tuổi, giới, mức vận động. Một gam carbohydrate hoặc protein cho khoảng 4 kcal, một gam lipid cho khoảng 9 kcal.
+## Bệnh và an toàn thực phẩm|tooth
+Sâu răng do vi khuẩn lên men đường tạo acid làm mòn men răng. Viêm loét dạ dày thường do vi khuẩn Helicobacter pylori, ăn uống thất thường, căng thẳng. Phòng bệnh: đánh răng hai lần mỗi ngày, ăn chín uống sôi, chọn thực phẩm rõ nguồn gốc, xem hạn sử dụng.
+* Amylase = Enzyme trong nước bọt biến tinh bột chín thành đường maltose
+* Pepsin = Enzyme trong dạ dày tiêu hóa protein
+* Lông ruột = Cấu trúc trên thành ruột non làm tăng diện tích hấp thụ chất dinh dưỡng
+* Dịch mật = Dịch do gan tiết ra, giúp tiêu hóa lipid ở ruột non
+* Khẩu phần ăn = Lượng thực phẩm một người ăn trong một ngày
+! Dạ dày tiêu hóa mọi loại thức ăn || Dạ dày chỉ tiêu hóa một phần protein, phần lớn tiêu hóa và hấp thụ diễn ra ở ruột non
+! Mật do túi mật tạo ra || Gan tạo mật, túi mật chỉ chứa và cô đặc mật
+? Tính năng lượng bữa ăn || Một bữa ăn có 80 g carbohydrate, 20 g protein và 15 g lipid. Tính năng lượng.
+- Carbohydrate: 80 × 4 = 320 kcal. Protein: 20 × 4 = 80 kcal.
+- Lipid: 15 × 9 = 135 kcal.
+- Tổng: 320 + 80 + 135 = 535 kcal.
+=> 535 kcal
+Q1 m Nơi hấp thụ phần lớn chất dinh dưỡng là?
+~ Ruột non|Dạ dày|Ruột già|Thực quản
+: Ruột non dài, có lông ruột làm tăng diện tích hấp thụ.
+Q1 m Cơ quan nào tiết ra dịch mật?
+~ Gan|Tụy|Dạ dày|Túi mật
+: Gan tiết mật, túi mật là nơi dự trữ.
+Q2 m Vì sao nhai cơm lâu thấy ngọt?
+~ Amylase biến tinh bột thành đường|Cơm có sẵn nhiều đường|Protein biến thành đường|Lưỡi tiết ra đường
+: Enzyme amylase trong nước bọt biến một phần tinh bột chín thành đường maltose có vị ngọt.
+Q2 s Một gói bánh có 10 g lipid. Lượng lipid này cung cấp khoảng bao nhiêu kcal? (1 g lipid cho 9 kcal)
+= 90
+: 10 × 9 = 90 kcal.
+Q3 m Vì sao không nên vừa ăn vừa cười đùa?
+~ Thức ăn dễ rơi vào đường thở gây sặc, nghẹt thở|Thức ăn không có vị|Răng dễ bị sâu|Dạ dày ngừng co bóp
+: Khi nuốt, nắp thanh quản đóng lại. Cười nói làm nắp mở, thức ăn có thể lọt vào khí quản.
+Q3 s Khẩu phần của Minh có 300 g carbohydrate, 70 g protein, 60 g lipid. Tổng năng lượng là bao nhiêu kcal?
+= 2020
+: 300 × 4 = 1200; 70 × 4 = 280; 60 × 9 = 540. // Tổng 1200 + 280 + 540 = 2020 kcal.
+Q3 e Vì sao ăn chậm, nhai kĩ có lợi cho tiêu hóa?
++ Nêu thức ăn được nghiền nhỏ, tăng tiếp xúc với enzyme :: nghiền,nhỏ,enzyme,tiếp xúc
++ Nêu trộn đều nước bọt, amylase tiêu hóa tinh bột :: nước bọt,amylase,tinh bột
++ Nêu giảm gánh nặng dạ dày, hấp thụ tốt hơn :: dạ dày,hấp thụ,no
+: Nhai kĩ nghiền thức ăn nhỏ, tăng diện tích tiếp xúc với enzyme. // Thức ăn trộn đều nước bọt nên tinh bột được tiêu hóa một phần ngay ở miệng. // Dạ dày đỡ phải co bóp nhiều, ruột hấp thụ tốt hơn, cơ thể no lâu hơn.
+Q4 h Vẽ sơ đồ ống tiêu hóa, ghi tên các phần theo thứ tự và ghi chất nào được tiêu hóa ở miệng, dạ dày, ruột non.
++ Đúng thứ tự miệng, thực quản, dạ dày, ruột non, ruột già, hậu môn
++ Ghi đúng tinh bột ở miệng, protein ở dạ dày
++ Ghi ruột non tiêu hóa cả ba loại và hấp thụ
+: Miệng (tinh bột) → thực quản → dạ dày (protein) → ruột non (carbohydrate, protein, lipid; hấp thụ) → ruột già (hấp thụ nước) → hậu môn.
+Q4 s Một bữa ăn có 80 g carbohydrate, 25 g protein và 20 g lipid. Biết 1 g carbohydrate hoặc protein cho 4 kcal, 1 g lipid cho 9 kcal. Bữa ăn cung cấp bao nhiêu kilocalo?
+= 600
+: Carbohydrate và protein: (80 + 25) × 4 = 420 kcal. // Lipid: 20 × 9 = 180 kcal. // Tổng: 420 + 180 = 600 kcal.
+
+# s8-03|Máu, miễn dịch và hệ tuần hoàn|Thành phần máu, nhóm máu, tim mạch, vaccine|Cơ thể người|40
+> Trái tim em nhỏ bằng nắm tay, nặng chừng 300 gam ở người lớn, vậy mà mỗi ngày đập khoảng một trăm nghìn lần.
+## Thành phần của máu|erythrocyte
+Máu gồm huyết tương chiếm khoảng 55 phần trăm và các tế bào máu khoảng 45 phần trăm. Hồng cầu chứa hemoglobin, vận chuyển oxygen và carbon dioxide. Bạch cầu bảo vệ cơ thể. Tiểu cầu giúp đông máu khi bị thương. Huyết tương vận chuyển chất dinh dưỡng, chất thải, hormone.
+## Miễn dịch và vaccine|antibody
+Miễn dịch là khả năng cơ thể nhận biết và chống lại tác nhân gây bệnh. Khi mầm bệnh xâm nhập, bạch cầu thực bào, tiết kháng thể và phá hủy tế bào nhiễm bệnh. Vaccine chứa mầm bệnh đã chết, suy yếu hoặc một phần của nó, giúp cơ thể ghi nhớ để phòng bệnh.
+## Nhóm máu và truyền máu|blood_sample_tube
+Hệ nhóm máu ABO có bốn nhóm: A, B, AB, O. Tốt nhất là truyền cùng nhóm. Trong trường hợp khẩn cấp với lượng nhỏ, hồng cầu nhóm O có thể truyền cho các nhóm khác, người nhóm AB có thể nhận từ các nhóm khác. Truyền sai nhóm máu gây kết dính hồng cầu, nguy hiểm tính mạng.
+## Tim và mạch máu|heart-chambers-visible
+Tim có bốn ngăn: hai tâm nhĩ ở trên và hai tâm thất ở dưới. Các van tim cho máu chảy một chiều. Động mạch đưa máu từ tim đi, tĩnh mạch đưa máu về tim, mao mạch là nơi trao đổi chất với tế bào. Mỗi chu kì tim khi nghỉ kéo dài khoảng 0,8 giây.
+## Bảo vệ hệ tuần hoàn|electrocardiogram-ecg
+Huyết áp bình thường ở người lớn khoảng 120 trên 80 milimét thủy ngân. Các bệnh hay gặp: huyết áp cao, xơ vữa động mạch, thiếu máu, sốt xuất huyết, sốt rét. Phòng tránh: ăn ít muối và mỡ, tập thể dục, không hút thuốc, kiểm tra sức khỏe định kì.
+* Hồng cầu = Tế bào máu chứa hemoglobin, vận chuyển oxygen và carbon dioxide
+* Bạch cầu = Tế bào máu bảo vệ cơ thể chống lại tác nhân gây bệnh
+* Tiểu cầu = Thành phần của máu giúp đông máu khi bị thương
+* Kháng thể = Protein do cơ thể tạo ra để chống lại kháng nguyên
+* Động mạch = Mạch dẫn máu từ tim đi đến các cơ quan
+* Tĩnh mạch = Mạch dẫn máu từ các cơ quan về tim
+! Động mạch nào cũng chứa máu giàu oxygen || Động mạch phổi chứa máu nghèo oxygen; gọi là động mạch vì nó dẫn máu từ tim đi
+! Người nhóm máu O nhận được máu của mọi nhóm || Nhóm O cho được nhiều nhóm nhưng chỉ nhận được máu nhóm O
+? Tính nhịp tim || Một chu kì tim kéo dài 0,8 giây. Mỗi phút tim đập bao nhiêu lần?
+- Một phút có 60 giây.
+- Số nhịp: 60 : 0,8 = 75.
+=> 75 nhịp mỗi phút
+Q1 m Tế bào nào vận chuyển oxygen trong máu?
+~ Hồng cầu|Bạch cầu|Tiểu cầu|Tế bào lympho
+: Hemoglobin trong hồng cầu gắn với oxygen.
+Q1 m Tim người có mấy ngăn?
+~ 4|2|3|1
+: Hai tâm nhĩ ở trên, hai tâm thất ở dưới.
+Q2 m Người nhóm máu O khi cần truyền máu chỉ nhận được máu nhóm nào?
+~ O|A|AB|Mọi nhóm
+: Huyết tương người nhóm O có cả kháng thể chống A và chống B nên chỉ nhận máu O.
+Q2 s Một người có nhịp tim 70 lần mỗi phút, mỗi lần tim đẩy đi 70 ml máu. Mỗi phút tim bơm bao nhiêu ml máu?
+= 4900
+: 70 × 70 = 4900 ml, tức gần 5 lít.
+Q3 m Vì sao thành tâm thất trái dày nhất?
+~ Phải đẩy máu đi khắp cơ thể|Chứa nhiều máu nhất|Nằm gần phổi|Nhận máu từ tĩnh mạch chủ
+: Tâm thất trái đẩy máu vào động mạch chủ đi vòng tuần hoàn lớn, cần lực mạnh nhất.
+Q3 m Vì sao tiêm vaccine sởi rồi thì khó mắc sởi?
+~ Cơ thể đã tạo trí nhớ miễn dịch với virus sởi|Vaccine là thuốc kháng sinh|Vaccine giết hết virus ngoài môi trường|Máu không còn hồng cầu
+: Lần sau gặp virus, cơ thể nhận ra và tạo kháng thể rất nhanh.
+Q3 e Khi thấy người bị chảy máu động mạch ở cẳng tay, em cần sơ cứu thế nào?
++ Nêu ấn, bịt chặt vết thương hoặc động mạch phía trên :: ấn,bịt,ép
++ Nêu băng ép, nâng cao tay hoặc garô khi cần :: băng,garô,ga rô,nâng
++ Nêu gọi 115 hoặc đưa tới cơ sở y tế :: 115,bệnh viện,y tế,cấp cứu
+: Dùng tay hoặc vải sạch ấn mạnh vào vết thương để cầm máu, nâng cao tay. // Băng ép chặt; chỉ buộc garô khi máu phun mạnh không cầm được và phải ghi giờ buộc. // Gọi 115 và nhanh chóng đưa đến cơ sở y tế.
+Q4 h Vẽ sơ đồ hai vòng tuần hoàn, tô màu khác nhau cho máu giàu oxygen và nghèo oxygen.
++ Vòng nhỏ: tâm thất phải, phổi, tâm nhĩ trái
++ Vòng lớn: tâm thất trái, cơ quan, tâm nhĩ phải
++ Màu máu đúng ở động mạch phổi và tĩnh mạch phổi
+: Vòng nhỏ: tâm thất phải → động mạch phổi → phổi → tĩnh mạch phổi → tâm nhĩ trái. Vòng lớn: tâm thất trái → động mạch chủ → các cơ quan → tĩnh mạch chủ → tâm nhĩ phải.
+Q4 s Tim một người đập 75 nhịp mỗi phút, mỗi nhịp đẩy ra 70 mL máu. Trong 10 phút, tim đẩy ra bao nhiêu lít máu?
+= 52,5; 52.5
+: Mỗi phút: 75 × 70 = 5250 mL = 5,25 lít. // Trong 10 phút: 5,25 × 10 = 52,5 lít.
+
+# s8-04|Hệ hô hấp|Cấu tạo, thông khí, trao đổi khí, khói thuốc, hô hấp nhân tạo|Cơ thể người|30
+> Em có thể nhịn ăn, nhịn uống một lúc, nhưng thử nín thở xem được bao lâu? Hai lá phổi làm việc không nghỉ ngay từ tiếng khóc chào đời.
+## Cấu tạo|upper-respiartory-tract
+Đường dẫn khí gồm mũi, họng, thanh quản, khí quản, phế quản, làm nhiệm vụ dẫn khí, sưởi ấm, làm ẩm và lọc bụi. Hai lá phổi có khoảng 500 đến 700 triệu phế nang, tạo diện tích trao đổi khí rất lớn.
+## Thông khí ở phổi|breathing-inspiration
+Khi hít vào, cơ hoành và cơ liên sườn ngoài co, lồng ngực mở rộng, không khí vào phổi. Khi thở ra, các cơ dãn, lồng ngực thu hẹp, khí bị đẩy ra. Người lớn bình thường thở khoảng 12 đến 20 lần mỗi phút.
+## Trao đổi khí|gas-exchange-pulmonary
+Ở phổi, oxygen khuếch tán từ phế nang vào máu, carbon dioxide từ máu vào phế nang. Ở tế bào, oxygen từ máu vào tế bào, carbon dioxide từ tế bào vào máu.
+## Bảo vệ hệ hô hấp|emphysema
+Khói thuốc lá có nicotine gây nghiện, hắc ín gây ung thư, khí CO chiếm chỗ oxygen trong hồng cầu. Bệnh thường gặp: viêm họng, viêm phổi, lao phổi, hen. Phòng tránh: không hút thuốc, đeo khẩu trang, tiêm vaccine, trồng cây xanh.
+## Hô hấp nhân tạo|Examination_Man
+Với người ngừng thở do đuối nước, điện giật, cần nhanh chóng đưa ra nơi an toàn, gọi 115, làm thông đường thở, rồi hà hơi thổi ngạt kết hợp ép tim theo tỉ lệ 30 lần ép, 2 lần thổi. Nên học kĩ thuật này với người có chuyên môn.
+* Khí quản = Ống dẫn khí từ thanh quản đến hai phế quản
+* Cơ liên sườn = Cơ nằm giữa các xương sườn, giúp lồng ngực mở rộng khi hít vào
+* Dung tích sống = Lượng khí lớn nhất thở ra được sau khi hít vào thật sâu
+* Nicotine = Chất gây nghiện có trong khói thuốc lá
+! Hít vào là do không khí tự đẩy phổi nở ra || Cơ hoành và cơ liên sườn co làm lồng ngực rộng ra trước, nên không khí mới tràn vào
+! Khí thở ra không còn oxygen || Khí thở ra vẫn còn khoảng 16% oxygen, nên hà hơi thổi ngạt có tác dụng
+? Tính lượng khí || Một người thở 16 nhịp mỗi phút, mỗi nhịp hít 0,5 lít. Trong một giờ người đó hít bao nhiêu lít khí?
+- Mỗi phút: 16 × 0,5 = 8 lít.
+- Một giờ: 8 × 60 = 480 lít.
+=> 480 lít
+Q1 m Trao đổi khí ở phổi diễn ra tại đâu?
+~ Phế nang|Khí quản|Thanh quản|Phế quản
+: Phế nang có thành mỏng, bao quanh bởi mao mạch dày đặc.
+Q1 m Cơ nào co lại giúp hít vào?
+~ Cơ hoành|Cơ nhị đầu|Cơ tim|Cơ dạ dày
+: Cơ hoành co hạ xuống làm lồng ngực rộng theo chiều dọc.
+Q2 s Một bạn thở 18 nhịp mỗi phút, mỗi nhịp 400 ml. Mỗi phút bạn hít vào bao nhiêu ml khí?
+= 7200
+: 18 × 400 = 7200 ml.
+Q2 m Vì sao nên thở bằng mũi hơn thở bằng miệng?
+~ Mũi lọc bụi, làm ấm và ẩm không khí|Mũi có nhiều oxygen hơn|Miệng không dẫn khí|Mũi gần tim hơn
+: Lông mũi và chất nhầy cản bụi, mao mạch ở mũi làm ấm không khí.
+Q3 m Vì sao đốt than sưởi trong phòng kín rất nguy hiểm?
+~ Khí CO gắn chặt vào hemoglobin làm cơ thể thiếu oxygen|Than làm phòng quá lạnh|Than thải ra oxygen|Khói làm tim ngừng ngay
+: Carbon monoxide gắn hemoglobin mạnh hơn oxygen nhiều lần, người bị ngộ độc ngất rồi tử vong mà không hay biết.
+Q3 m Vì sao luyện tập thể thao đều đặn làm phổi khỏe hơn?
+~ Tăng dung tích sống, mỗi nhịp hít được nhiều khí|Làm phổi ngừng hoạt động khi nghỉ|Tăng số lượng lá phổi|Làm giảm nhu cầu oxygen của tế bào
+: Cơ hô hấp khỏe hơn nên hít sâu hơn, thở ít nhịp mà vẫn đủ oxygen.
+Q3 e Hãy viết ba lí do thuyết phục một người thân bỏ thuốc lá.
++ Nêu tác hại của nicotine, hắc ín, CO :: nicotine,hắc ín,co,gây nghiện
++ Nêu bệnh gây ra như ung thư phổi, tim mạch :: ung thư,phổi,tim
++ Nêu ảnh hưởng người xung quanh hoặc tốn tiền :: người xung quanh,thụ động,con,tiền,gia đình
+: Khói thuốc có nicotine gây nghiện, hắc ín gây ung thư, khí CO làm máu thiếu oxygen. // Hút thuốc gây ung thư phổi, viêm phế quản, bệnh tim mạch. // Người xung quanh hít khói thụ động cũng mắc bệnh, nhất là trẻ em; ngoài ra còn tốn tiền.
+Q4 s Mỗi nhịp thở một người hít vào 500 mL khí, trong đó 150 mL nằm lại ở đường dẫn khí, không tới phế nang. Người đó thở 12 nhịp mỗi phút. Mỗi phút có bao nhiêu mililít khí tới phế nang?
+= 4200
+: Khí tới phế nang mỗi nhịp: 500 − 150 = 350 mL. // Mỗi phút: 350 × 12 = 4200 mL. Vì vậy thở sâu có lợi hơn thở nông và nhanh.
+
+# s8-05|Bài tiết và môi trường trong|Thận, nước tiểu, cân bằng môi trường trong, chạy thận|Cơ thể người|25
+> Mỗi ngày hai quả thận của người lớn lọc khoảng 180 lít dịch từ máu, nhưng chỉ tạo ra khoảng 1,5 lít nước tiểu. Phần còn lại đi đâu?
+## Hệ bài tiết|kidney-1
+Bài tiết là lọc và thải chất cặn bã, chất độc và chất dư thừa ra khỏi cơ thể. Các cơ quan bài tiết chính: phổi thải carbon dioxide, da thải mồ hôi, thận thải nước tiểu. Hệ bài tiết nước tiểu gồm hai quả thận, hai ống dẫn nước tiểu, bóng đái và ống đái.
+## Tạo nước tiểu|nephron_2d
+Mỗi quả thận có khoảng một triệu nephron, đơn vị chức năng của thận. Nước tiểu được tạo qua ba giai đoạn: lọc máu ở cầu thận tạo nước tiểu đầu; tái hấp thụ nước, chất dinh dưỡng ở ống thận; bài tiết tiếp chất độc để tạo nước tiểu chính thức.
+## Môi trường trong|capillary
+Môi trường trong gồm máu, nước mô và bạch huyết, bao quanh tế bào. Cơ thể luôn giữ các chỉ số ổn định: thân nhiệt khoảng 37 độ C, pH máu khoảng 7,35 đến 7,45, glucose máu lúc đói khoảng 3,9 đến 6,4 milimol mỗi lít.
+## Bệnh và cách bảo vệ|big-calculi
+Bệnh thường gặp: sỏi thận, viêm cầu thận, suy thận. Người suy thận nặng phải chạy thận nhân tạo hoặc ghép thận. Phòng tránh: uống đủ nước, không ăn quá mặn, không nhịn tiểu, không tự ý dùng thuốc.
+* Nephron = Đơn vị chức năng của thận, nơi tạo nước tiểu
+* Nước tiểu đầu = Dịch được lọc từ máu ở cầu thận, còn nhiều chất dinh dưỡng
+* Môi trường trong = Máu, nước mô và bạch huyết bao quanh tế bào
+* Tái hấp thụ = Quá trình đưa nước và chất cần thiết từ ống thận trở lại máu
+* Chạy thận nhân tạo = Dùng máy lọc máu thay cho thận bị suy
+! Nước tiểu đầu và nước tiểu chính thức giống nhau || Nước tiểu đầu còn nhiều chất dinh dưỡng như glucose; nước tiểu chính thức đặc hơn, bình thường không có glucose
+! Chỉ thận mới bài tiết || Phổi và da cũng tham gia bài tiết
+? Tính tỉ lệ tái hấp thụ || Mỗi ngày cầu thận lọc 180 lít nước tiểu đầu, thải 1,8 lít nước tiểu chính thức. Bao nhiêu phần trăm nước được tái hấp thụ?
+- Lượng tái hấp thụ: 180 - 1,8 = 178,2 lít.
+- Tỉ lệ: 178,2 : 180 = 0,99.
+=> 99%
+Q1 m Đơn vị chức năng của thận là gì?
+~ Nephron|Phế nang|Neuron|Lông ruột
+: Mỗi thận có khoảng một triệu nephron.
+Q1 m Cơ quan nào thải carbon dioxide?
+~ Phổi|Thận|Da|Bóng đái
+: Carbon dioxide được thải qua phổi khi thở ra.
+Q2 m Người khỏe mạnh có chất nào trong nước tiểu đầu nhưng không có trong nước tiểu chính thức?
+~ Glucose|Nước|Urea|Muối
+: Glucose được tái hấp thụ hết ở ống thận.
+Q2 s Thân nhiệt bình thường của người khoảng bao nhiêu độ C?
+= 37
+: Cơ thể giữ thân nhiệt ổn định khoảng 37 độ C.
+Q3 m Vì sao không nên nhịn tiểu lâu?
+~ Dễ tạo sỏi và viêm đường tiết niệu|Làm tim ngừng đập|Làm mất hết nước trong máu|Làm thận to ra gấp đôi
+: Nước tiểu ứ lâu, chất khoáng lắng đọng tạo sỏi, vi khuẩn dễ sinh sôi.
+Q3 m Xét nghiệm nước tiểu thấy có nhiều glucose, người đó có thể mắc bệnh gì?
+~ Đái tháo đường|Cảm cúm|Cận thị|Sâu răng
+: Glucose trong máu quá cao, thận tái hấp thụ không hết nên có glucose trong nước tiểu.
+Q3 e Vì sao ăn quá mặn trong thời gian dài hại thận và tim mạch?
++ Nêu thừa muối làm thận phải làm việc nhiều để thải :: thận,thải,lọc
++ Nêu cơ thể giữ nước, tăng thể tích máu :: giữ nước,khát,nước
++ Nêu huyết áp tăng, hại tim mạch :: huyết áp,tim
+: Thừa muối, thận phải làm việc nhiều hơn để thải muối, lâu ngày bị tổn thương. // Muối giữ nước trong cơ thể làm thể tích máu tăng. // Huyết áp tăng gây hại cho tim, mạch máu và cả thận.
+Q4 m Xét nghiệm nước tiểu của một người thấy có nhiều protein và tế bào máu. Nhiều khả năng bộ phận nào của thận bị tổn thương?
+~ Cầu thận, nơi lọc máu|Bể thận, nơi chứa nước tiểu|Ống dẫn nước tiểu|Bóng đái
+: Bình thường màng lọc ở cầu thận giữ lại tế bào máu và protein. // Khi cầu thận hỏng, các thành phần này lọt qua và ra nước tiểu. Người có dấu hiệu này cần đi khám.
+
+# s8-06|Hệ thần kinh và các giác quan|Não, tủy sống, mắt, tai và phòng tránh tật|Cơ thể người|35
+> Tay chạm vào nồi nóng, em rụt lại trước cả khi kịp nghĩ "nóng quá". Ai đã ra lệnh nhanh đến vậy?
+## Hệ thần kinh|brain-1
+Hệ thần kinh gồm bộ phận trung ương là não và tủy sống, bộ phận ngoại biên là các dây thần kinh và hạch thần kinh. Nó điều khiển, điều hòa, phối hợp mọi hoạt động của cơ thể. Tế bào thần kinh gọi là neuron, có khả năng cảm ứng và dẫn truyền xung thần kinh.
+Phản xạ như rụt tay do tủy sống điều khiển nên rất nhanh.
+## Bảo vệ hệ thần kinh|Frontal_plane_of_the_brain_hippocampus
+Các bệnh: Parkinson, động kinh, Alzheimer. Ma túy, rượu bia gây hại não, gây nghiện. Giữ não khỏe bằng ngủ đủ 8 đến 10 tiếng ở tuổi học sinh, học và nghỉ hợp lí, đội mũ bảo hiểm, tránh xa chất kích thích.
+## Mắt|eye-crosssection
+Ánh sáng đi qua giác mạc, đồng tử, thể thủy tinh, hội tụ trên võng mạc; võng mạc biến thành xung thần kinh truyền về não. Cận thị là ảnh hội tụ trước võng mạc, đeo kính phân kì. Viễn thị là ảnh hội tụ sau võng mạc, đeo kính hội tụ. Phòng cận thị: đọc sách cách mắt khoảng 25 đến 30 cm, đủ sáng, nghỉ mắt sau 20 phút nhìn gần, ra ngoài trời nhiều.
+## Tai|ear-label
+Tai gồm tai ngoài, tai giữa, tai trong. Âm thanh làm rung màng nhĩ, chuỗi xương tai giữa truyền rung động đến ốc tai, rồi thành xung thần kinh về não. Bảo vệ tai: không ngoáy tai bằng vật nhọn, tránh nghe nhạc to, điều trị sớm viêm họng vì có thể gây viêm tai giữa.
+* Neuron = Tế bào thần kinh, có khả năng cảm ứng và dẫn truyền xung thần kinh
+* Phản xạ = Phản ứng của cơ thể trả lời kích thích nhờ hệ thần kinh
+* Võng mạc = Lớp ở đáy mắt có tế bào cảm nhận ánh sáng
+* Cận thị = Tật nhìn xa không rõ do ảnh hội tụ trước võng mạc
+* Màng nhĩ = Màng mỏng ở tai rung lên khi có âm thanh
+* Tủy sống = Phần thần kinh trung ương nằm trong ống xương sống, điều khiển nhiều phản xạ
+! Cận thị phải đeo kính hội tụ || Cận thị đeo kính phân kì để đưa ảnh lùi về đúng võng mạc
+! Nghe nhạc to qua tai nghe chỉ ù tai tạm thời || Tiếng ồn lớn kéo dài làm hỏng tế bào thính giác, có thể gây điếc không hồi phục
+? Phân tích phản xạ || Tay chạm nồi nóng rồi rụt lại. Mô tả đường đi của xung thần kinh.
+- Da cảm nhận nóng, xung thần kinh theo neuron cảm giác về tủy sống.
+- Tủy sống xử lí, xung theo neuron vận động đến cơ tay, cơ co, tay rụt lại.
+=> Da, neuron cảm giác, tủy sống, neuron vận động, cơ
+Q1 m Hệ thần kinh trung ương gồm những gì?
+~ Não và tủy sống|Não và dây thần kinh|Tủy sống và cơ|Dây thần kinh và hạch thần kinh
+: Dây và hạch thần kinh thuộc bộ phận ngoại biên.
+Q1 m Bộ phận nào của mắt có tế bào cảm nhận ánh sáng?
+~ Võng mạc|Giác mạc|Đồng tử|Thể thủy tinh
+: Võng mạc chứa tế bào nón và tế bào que.
+Q2 m Tật cận thị được khắc phục bằng loại kính nào?
+~ Kính phân kì|Kính hội tụ|Kính lúp|Kính râm
+: Kính phân kì giúp ảnh lùi về đúng võng mạc.
+Q2 s Tế bào thần kinh còn được gọi là gì?
+= neuron;nơron;nơ-ron
+: Neuron gồm thân, sợi nhánh và sợi trục.
+Q3 m Vì sao viêm họng kéo dài có thể gây viêm tai giữa?
+~ Vòi tai nối họng với tai giữa|Họng nằm trong tai|Máu từ họng chảy vào tai|Màng nhĩ nằm ở họng
+: Vi khuẩn có thể theo vòi tai từ họng lên tai giữa.
+Q3 m Khi chạy ở nơi nắng gắt rồi vào phòng tối, ban đầu ta khó nhìn vì sao?
+~ Đồng tử và tế bào võng mạc cần thời gian thích nghi với ánh sáng yếu|Võng mạc bị hỏng|Não ngừng hoạt động|Thể thủy tinh mất đi
+: Đồng tử phải giãn ra và tế bào que cần thời gian để nhạy với ánh sáng yếu.
+Q3 e Vì sao uống rượu bia rồi lái xe rất nguy hiểm? Giải thích bằng kiến thức hệ thần kinh.
++ Nêu rượu ức chế, làm rối loạn hoạt động não :: não,thần kinh,ức chế
++ Nêu phản xạ chậm, mất thăng bằng, khó tập trung :: phản xạ,thăng bằng,tập trung,chậm
++ Nêu hậu quả tai nạn, vi phạm pháp luật :: tai nạn,pháp luật,nguy hiểm
+: Rượu làm ức chế hoạt động của não và tiểu não. // Người uống rượu phản xạ chậm, nhìn mờ, mất thăng bằng, xử lí tình huống kém. // Vì vậy dễ gây tai nạn cho mình và người khác, đồng thời vi phạm pháp luật.
+Q4 h Vẽ đường truyền ánh sáng trong mắt thường và mắt cận, chỉ rõ vị trí ảnh so với võng mạc.
++ Mắt thường: ảnh nằm đúng trên võng mạc
++ Mắt cận: ảnh nằm trước võng mạc
++ Ghi chú giác mạc, thể thủy tinh, võng mạc
+: Mắt thường: tia sáng hội tụ đúng trên võng mạc. Mắt cận: cầu mắt dài hơn hoặc thể thủy tinh phồng, tia sáng hội tụ ở trước võng mạc.
+Q4 s Một xung thần kinh chạy với tốc độ 50 m/s từ đầu ngón chân tới tủy sống, dài 1 m. Mất bao nhiêu mili giây? (1 s = 1000 ms)
+= 20
+: Thời gian = quãng đường : tốc độ = 1 : 50 = 0,02 s. // Đổi: 0,02 × 1000 = 20 ms.
+
+# s8-07|Nội tiết, da và điều hòa thân nhiệt|Các tuyến nội tiết, đái tháo đường, da, cảm nóng|Cơ thể người|30
+> Chỉ vài giọt hormone nhỏ xíu cũng đủ làm em cao vọt lên trong một mùa hè, vỡ giọng hay nổi mụn.
+## Tuyến nội tiết và hormone|langerhans-islet-pancreas
+Tuyến nội tiết tiết hormone đổ thẳng vào máu. Tuyến yên tiết nhiều hormone, trong đó có hormone tăng trưởng GH, và điều khiển các tuyến khác. Tuyến giáp tiết hormone T3, T4 điều hòa trao đổi chất. Tuyến tụy tiết insulin làm giảm đường máu và glucagon làm tăng đường máu. Tuyến trên thận tiết adrenaline giúp cơ thể đối phó với nguy hiểm. Tuyến sinh dục tiết hormone sinh dục.
+## Bệnh nội tiết|pancreas-2
+Đái tháo đường do cơ thể thiếu insulin hoặc insulin hoạt động kém, làm đường trong máu cao kéo dài. Bướu cổ do thiếu iodine. Phòng tránh: hạn chế đồ ngọt, tập thể dục, giữ cân nặng hợp lí, dùng muối iodine.
+## Da|skin-normal
+Da gồm ba lớp: lớp biểu bì, lớp bì và lớp mỡ dưới da. Da bảo vệ cơ thể, điều hòa thân nhiệt, bài tiết mồ hôi, cảm nhận xúc giác. Chăm sóc da: tắm rửa sạch, tránh nắng gắt từ 10 giờ đến 16 giờ, dùng kem chống nắng, không tự nặn mụn.
+## Điều hòa thân nhiệt|skin
+Khi nóng, mạch máu dưới da dãn, mồ hôi tiết nhiều. Khi lạnh, mạch máu dưới da co, cơ run để sinh nhiệt. Say nắng, cảm nóng cần đưa vào chỗ mát, nới quần áo, chườm mát, cho uống nước. Cảm lạnh cần giữ ấm, uống nước ấm.
+* Hormone insulin = Hormone tuyến tụy làm giảm lượng đường trong máu
+* Tuyến yên = Tuyến nội tiết ở não, điều khiển hoạt động của nhiều tuyến khác
+* Đái tháo đường = Bệnh có lượng đường trong máu cao kéo dài
+* Biểu bì = Lớp ngoài cùng của da, có tế bào chết bong ra liên tục
+* Adrenaline = Hormone giúp cơ thể ứng phó khi sợ hãi hoặc nguy hiểm
+! Chỉ người béo mới bị đái tháo đường || Béo phì làm tăng nguy cơ, nhưng người gầy và trẻ em cũng có thể mắc
+! Khi sốt cao phải ủ kín chăn cho ra mồ hôi || Ủ kín làm thân nhiệt tăng thêm, nguy hiểm; cần mặc thoáng, chườm ấm, bù nước và đi khám
+? Phân tích đường máu || Sau bữa ăn nhiều tinh bột, đường máu tăng. Cơ thể đưa đường máu về bình thường thế nào?
+- Đường máu tăng kích thích tuyến tụy tiết insulin.
+- Insulin giúp tế bào lấy glucose và gan chuyển glucose thành glycogen dự trữ.
+=> Đường máu giảm về mức bình thường
+Q1 m Hormone nào làm giảm đường máu?
+~ Insulin|Glucagon|Adrenaline|Hormone tăng trưởng
+: Insulin do tuyến tụy tiết, làm tế bào nhận glucose.
+Q1 m Thiếu iodine lâu ngày có thể gây bệnh gì?
+~ Bướu cổ|Đái tháo đường|Cận thị|Loãng xương
+: Tuyến giáp cần iodine để tạo hormone, thiếu thì tuyến phình to.
+Q2 m Khi trời lạnh cơ thể run lên để làm gì?
+~ Co cơ sinh thêm nhiệt|Làm mát cơ thể|Tiết mồ hôi|Giảm nhịp tim
+: Cơ run là co liên tục, sinh nhiệt giữ ấm cơ thể.
+Q2 s Lớp ngoài cùng của da gọi là lớp gì?
+= biểu bì;lớp biểu bì
+: Ba lớp của da từ ngoài vào: biểu bì, bì, lớp mỡ dưới da.
+Q3 m Vì sao người đái tháo đường hay khát nước và đi tiểu nhiều?
+~ Đường máu cao làm thận thải nhiều nước theo glucose|Họ ăn quá mặn|Tuyến giáp ngừng hoạt động|Da không tiết mồ hôi
+: Glucose ra nước tiểu kéo theo nước, cơ thể mất nước nên khát.
+Q3 m Gặp người say nắng, cách xử lí nào đúng?
+~ Đưa vào chỗ mát, nới lỏng quần áo, chườm mát, gọi cấp cứu nếu nặng|Phủ chăn cho ra mồ hôi|Cho ngồi giữa nắng|Cho uống rượu ấm
+: Cần hạ thân nhiệt nhanh, sau đó bù nước khi người bệnh tỉnh.
+Q3 e Vì sao học sinh tuổi dậy thì cần ngủ đủ, ăn đủ chất? Giải thích dựa vào hormone.
++ Nêu hormone tăng trưởng GH tiết nhiều khi ngủ sâu :: hormone,tăng trưởng,gh
++ Nêu dinh dưỡng cung cấp nguyên liệu cho xương, cơ :: xương,cơ,nguyên liệu,dinh dưỡng,protein,calcium
++ Nêu kết quả tăng chiều cao, sức khỏe :: chiều cao,cao,phát triển
+: Hormone tăng trưởng do tuyến yên tiết, tiết mạnh nhất khi ngủ sâu vào ban đêm. // Hormone cần nguyên liệu như protein, calcium để xương và cơ lớn lên. // Ngủ đủ, ăn đủ, vận động giúp tăng chiều cao tốt nhất ở tuổi dậy thì.
+Q4 m Sau bữa ăn nhiều cơm, đường huyết của người khỏe mạnh tăng lên rồi trở về mức bình thường. Người có tuyến tụy không tiết đủ insulin sẽ thế nào?
+~ Đường huyết tăng cao và giảm rất chậm|Đường huyết giảm ngay dưới mức bình thường|Đường huyết không thay đổi sau bữa ăn|Đường huyết tăng ít hơn người khỏe mạnh
+: Insulin giúp tế bào lấy glucose và gan dự trữ glucose, làm đường huyết hạ. // Thiếu insulin thì glucose ở lại trong máu, đường huyết cao kéo dài, đó là bệnh đái tháo đường.
+
+# s8-08|Sinh sản ở người|Hệ sinh dục, thụ tinh, bảo vệ sức khỏe tuổi vị thành niên|Cơ thể người|30
+> Mỗi chúng ta đều bắt đầu từ một tế bào duy nhất, nhỏ hơn cả một dấu chấm trên trang sách.
+## Cơ quan sinh dục|sperm
+Cơ quan sinh dục nam có tinh hoàn tạo tinh trùng và tiết hormone testosterone, ống dẫn tinh, túi tinh, dương vật. Cơ quan sinh dục nữ có buồng trứng tạo trứng và tiết hormone estrogen, ống dẫn trứng, tử cung, âm đạo.
+## Thụ tinh và thụ thai|1cell_pn4_zygote
+Thụ tinh là trứng kết hợp với tinh trùng ở ống dẫn trứng, tạo thành hợp tử. Hợp tử phân chia nhiều lần tạo phôi, di chuyển về tử cung và làm tổ ở lớp niêm mạc, gọi là thụ thai. Thai phát triển trong khoảng 38 đến 40 tuần, trao đổi chất với mẹ qua nhau thai.
+## Kinh nguyệt|early_blastocyst_embryo
+Ở nữ dậy thì, mỗi tháng thường có một trứng rụng. Nếu trứng không được thụ tinh, lớp niêm mạc tử cung bong ra gây chảy máu gọi là kinh nguyệt. Chu kì kinh thường khoảng 28 đến 32 ngày, giữ vệ sinh sạch sẽ trong những ngày này là rất quan trọng.
+## Bảo vệ sức khỏe sinh sản|counseling01
+Dậy thì là lúc cơ thể có khả năng sinh sản, nhưng mang thai ở tuổi vị thành niên gây hại cho sức khỏe, học tập và tương lai. Các bệnh lây qua đường tình dục như lậu, giang mai, HIV/AIDS rất nguy hiểm. Em cần tìm hiểu từ cha mẹ, thầy cô, cán bộ y tế; biết nói không và báo người lớn tin cậy khi bị xâm hại. Tổng đài quốc gia bảo vệ trẻ em là 111.
+* Tinh trùng = Tế bào sinh dục đực, được tạo ra ở tinh hoàn
+* Trứng = Tế bào sinh dục cái, được tạo ra ở buồng trứng
+* Tử cung = Nơi phôi làm tổ và phát triển thành thai
+* Thụ thai = Hiện tượng phôi bám vào và làm tổ ở lớp niêm mạc tử cung
+* Dậy thì = Giai đoạn cơ thể phát triển mạnh và bắt đầu có khả năng sinh sản
+! Thụ tinh diễn ra trong tử cung || Thụ tinh thường diễn ra ở ống dẫn trứng, sau đó phôi mới về tử cung làm tổ
+! Ngồi cạnh hay bắt tay người nhiễm HIV thì bị lây || HIV lây qua máu, quan hệ tình dục và từ mẹ sang con, không lây qua tiếp xúc thông thường
+? Tính ngày trong chu kì || Một bạn nữ có chu kì đều 28 ngày, kinh nguyệt bắt đầu ngày 3 tháng 5. Dự đoán kì kinh sau bắt đầu ngày nào?
+- Chu kì tính từ ngày đầu kì này đến ngày đầu kì sau.
+- Ngày 3 tháng 5 cộng 28 ngày là ngày 31 tháng 5.
+=> Khoảng ngày 31 tháng 5
+Q1 m Trứng được tạo ra ở đâu?
+~ Buồng trứng|Tử cung|Tinh hoàn|Ống dẫn trứng
+: Buồng trứng tạo trứng và tiết hormone sinh dục nữ.
+Q1 m Thai phát triển ở đâu trong cơ thể mẹ?
+~ Tử cung|Dạ dày|Buồng trứng|Ruột non
+: Phôi làm tổ ở lớp niêm mạc tử cung và phát triển tại đó.
+Q2 m Thụ tinh thường diễn ra ở đâu?
+~ Ống dẫn trứng|Tử cung|Buồng trứng|Âm đạo
+: Tinh trùng gặp trứng ở khoảng một phần ba phía ngoài của ống dẫn trứng.
+Q2 s Cơ quan nào giúp thai lấy oxygen và chất dinh dưỡng từ máu mẹ?
+= nhau thai;nhau
+: Nhau thai nối thai với thành tử cung, là nơi trao đổi chất giữa mẹ và con.
+Q3 m HIV không lây qua đường nào?
+~ Ăn cơm chung mâm|Dùng chung kim tiêm|Quan hệ tình dục không an toàn|Từ mẹ sang con khi mang thai
+: HIV có trong máu và dịch cơ thể, không lây qua ăn uống chung hay tiếp xúc thông thường.
+Q3 m Vì sao mang thai ở tuổi học sinh có nhiều nguy cơ?
+~ Cơ thể chưa phát triển hoàn thiện, dễ biến chứng khi sinh|Vì thai lớn nhanh gấp đôi|Vì mẹ không cần ăn uống|Vì thai không cần oxygen
+: Xương chậu, tử cung chưa phát triển đủ nên dễ sinh non, băng huyết; việc học cũng bị gián đoạn.
+Q3 e Khi bạn em bị người lạ nhắn tin rủ gặp riêng hoặc đòi gửi ảnh riêng tư, em khuyên bạn thế nào?
++ Nêu không gửi ảnh, không gặp, chặn liên lạc :: không gửi,không gặp,chặn,từ chối
++ Nêu lưu bằng chứng và kể với cha mẹ, thầy cô :: cha mẹ,bố mẹ,thầy cô,người lớn,bằng chứng
++ Nêu gọi 111 hoặc báo công an khi cần :: 111,công an,tổng đài
+: Khuyên bạn không gửi ảnh, không đi gặp, chặn người đó. // Chụp lại tin nhắn làm bằng chứng, kể ngay với cha mẹ hoặc thầy cô tin cậy. // Có thể gọi Tổng đài quốc gia bảo vệ trẻ em 111 hoặc báo công an. Bạn không có lỗi trong chuyện này.
+Q4 m Hormone nào vừa do thể vàng tiết ra, vừa giữ lớp niêm mạc tử cung dày để phôi làm tổ, và giảm mạnh thì gây hành kinh?
+~ Progesterone|Insulin|Testosterone|Adrenaline
+: Sau khi trứng rụng, thể vàng tiết progesterone giữ niêm mạc tử cung dày. // Nếu trứng không được thụ tinh, thể vàng thoái hóa, progesterone giảm, niêm mạc bong ra gây hành kinh.
+
+# s8-09|Môi trường và quần thể sinh vật|Nhân tố sinh thái, giới hạn sinh thái, đặc trưng quần thể|Sinh thái & Môi trường|30
+> Cá rô phi chết khi nước lạnh dưới khoảng 5 đến 6 độ C, còn cá hồi lại sống khỏe trong nước lạnh. Mỗi loài có một vùng "dễ chịu" riêng.
+## Môi trường sống|Xenopus
+Môi trường sống bao gồm tất cả các nhân tố xung quanh sinh vật, ảnh hưởng đến sự tồn tại và phát triển của chúng. Có bốn loại môi trường: trên cạn, nước, trong đất và sinh vật.
+## Nhân tố sinh thái|Common_carp
+Nhân tố vô sinh là những yếu tố không sống như ánh sáng, nhiệt độ, độ ẩm, gió. Nhân tố hữu sinh là các sinh vật khác, trong đó con người có tác động rất lớn. Giới hạn sinh thái là khoảng giá trị của một nhân tố mà sinh vật tồn tại được. Cá rô phi sống được từ khoảng 5,6 đến 42 độ C, phát triển tốt nhất khoảng 30 độ C.
+## Quần thể sinh vật|Rice_cartoon
+Quần thể là tập hợp các cá thể cùng loài, cùng sống trong một khoảng không gian, thời gian nhất định, có khả năng sinh sản tạo thế hệ mới. Ví dụ đàn cá trắm cỏ trong một ao, rừng thông ở Đà Lạt.
+## Đặc trưng của quần thể|honey_bee_hive
+Kích thước là số lượng cá thể. Mật độ là số cá thể trên một đơn vị diện tích hoặc thể tích. Tỉ lệ giới tính, thành phần nhóm tuổi và kiểu phân bố: đều, theo nhóm, ngẫu nhiên. Nhóm tuổi cho biết quần thể đang phát triển, ổn định hay suy giảm.
+* Nhân tố vô sinh = Yếu tố không sống của môi trường như ánh sáng, nhiệt độ
+* Nhân tố hữu sinh = Các sinh vật có ảnh hưởng tới sinh vật đang xét
+* Giới hạn sinh thái = Khoảng giá trị của một nhân tố mà sinh vật tồn tại được
+* Quần thể = Tập hợp cá thể cùng loài sống trong một không gian, thời gian nhất định, có thể sinh sản
+* Mật độ quần thể = Số cá thể trên một đơn vị diện tích hoặc thể tích
+! Mọi con cá trong ao là một quần thể || Quần thể chỉ gồm cá cùng loài; nhiều loài cá trong ao là nhiều quần thể
+! Đàn gà bán ngoài chợ là một quần thể || Chúng bị gom ngẫu nhiên, không sống cùng nhau lâu dài để sinh sản nên không phải quần thể
+? Tính mật độ || Một ao rộng 500 mét vuông có 1500 con cá rô phi. Mật độ quần thể là bao nhiêu?
+- Mật độ = số cá thể : diện tích.
+- 1500 : 500 = 3.
+=> 3 con mỗi mét vuông
+Q1 m Nhân tố nào là vô sinh?
+~ Nhiệt độ|Cỏ|Sâu ăn lá|Con người
+: Nhiệt độ là yếu tố không sống.
+Q1 m Tập hợp nào là quần thể?
+~ Các cây thông trong một rừng thông Đà Lạt|Các con cá khác loài trong ao|Gà, vịt trong một chuồng|Hoa trong một lọ
+: Cùng loài, cùng nơi sống và sinh sản được với nhau.
+Q2 s Một ruộng 200 m² có 1000 cây lúa. Mật độ là bao nhiêu cây trên mỗi m²?
+= 5
+: 1000 : 200 = 5 cây mỗi mét vuông.
+Q2 m Nhóm tuổi trước sinh sản chiếm tỉ lệ cao nhất cho biết quần thể đang như thế nào?
+~ Đang phát triển|Đang suy giảm|Ổn định|Sắp tuyệt chủng
+: Nhiều cá thể non sẽ sinh sản trong tương lai nên số lượng có xu hướng tăng.
+Q3 m Mùa đông giá rét, người nuôi cá rô phi ở miền Bắc nên làm gì?
+~ Tăng độ sâu mực nước, che chắn ao|Tháo cạn nước ao|Cho cá lên cạn|Không làm gì vì cá chịu lạnh tốt
+: Nước sâu giữ nhiệt tốt hơn, giúp nhiệt độ không xuống quá giới hạn chịu của cá.
+Q3 m Giới hạn nhiệt độ của loài A là 5 đến 42 độ C, loài B là 2 đến 28 độ C. Kết luận nào đúng?
+~ Loài A chịu biến đổi nhiệt rộng hơn loài B|Loài B chịu nóng tốt hơn|Hai loài như nhau|Loài A chịu lạnh tốt hơn loài B
+: Khoảng của A rộng 37 độ, của B rộng 26 độ. B chịu lạnh tốt hơn vì sống được ở 2 độ C.
+Q3 e Vì sao nuôi cá với mật độ quá dày cá chậm lớn và dễ bệnh?
++ Nêu cạnh tranh thức ăn, nơi ở, oxygen :: cạnh tranh,thức ăn,oxygen,oxi
++ Nêu chất thải nhiều làm ô nhiễm nước :: chất thải,ô nhiễm,phân
++ Nêu bệnh lây lan nhanh :: bệnh,lây
+: Mật độ dày làm cá cạnh tranh thức ăn, chỗ ở và oxygen hòa tan nên chậm lớn. // Phân và thức ăn thừa làm nước ô nhiễm. // Cá ở gần nhau nên bệnh lây nhanh.
+Q4 s Bắt 50 con cá, đánh dấu rồi thả lại ao. Hôm sau bắt 60 con thấy 5 con có dấu. Ước tính ao có bao nhiêu cá?
+= 600
+: Trong mẫu thứ hai, tỉ lệ có dấu là 5 : 60 = 1/12. // Số cá trong ao khoảng 50 × 12 = 600 con.
+Q4 s Một quần thể có 200 con thỏ. Trong một năm có 90 con sinh ra, 50 con chết, 15 con nhập cư và 25 con rời đi. Cuối năm quần thể còn bao nhiêu con?
+= 230
+: Số tăng: 90 + 15 = 105 con. Số giảm: 50 + 25 = 75 con. // Cuối năm: 200 + 105 − 75 = 230 con.
+
+# s8-10|Quần xã, hệ sinh thái và bảo vệ môi trường|Chuỗi thức ăn, năng lượng, cân bằng tự nhiên|Sinh thái & Môi trường|35
+> Người ta diệt chim sẻ vì chúng ăn thóc, rồi năm sau mất mùa vì sâu rầy. Chuyện này từng xảy ra thật ở Trung Quốc cuối những năm 1950.
+## Quần xã sinh vật|fish-1
+Quần xã là tập hợp các quần thể khác loài cùng sống trong một không gian, thời gian nhất định và có quan hệ gắn bó với nhau. Đặc trưng: độ đa dạng loài, loài ưu thế và loài đặc trưng. Ví dụ tràm là loài ưu thế ở rừng U Minh.
+## Hệ sinh thái|anemone_with_zooxanthellae
+Hệ sinh thái gồm quần xã và môi trường sống của nó. Các thành phần: sinh vật sản xuất như cây xanh; sinh vật tiêu thụ như động vật; sinh vật phân giải như vi khuẩn, nấm; và các chất vô cơ, khí hậu.
+## Chuỗi và lưới thức ăn|catapillar_feeding
+Chuỗi thức ăn là dãy các loài có quan hệ dinh dưỡng, loài trước là thức ăn của loài sau. Ví dụ: lúa, châu chấu, ếch, rắn. Lưới thức ăn gồm nhiều chuỗi thức ăn có mắt xích chung.
+Năng lượng truyền theo chuỗi thức ăn, chỉ khoảng 10 phần trăm được chuyển lên bậc dinh dưỡng kế tiếp, phần còn lại mất qua hô hấp, chất thải. Vì thế chuỗi thức ăn thường ngắn.
+## Cân bằng tự nhiên và bảo vệ môi trường|crow
+Cân bằng tự nhiên là trạng thái ổn định của quần thể, quần xã, hệ sinh thái. Ô nhiễm môi trường do khí thải, rác, thuốc trừ sâu, nước thải. Bảo vệ môi trường: trồng rừng, tiết kiệm năng lượng, phân loại rác, dùng năng lượng sạch.
+* Quần xã = Tập hợp các quần thể khác loài cùng sống và có quan hệ gắn bó với nhau
+* Hệ sinh thái = Quần xã cùng môi trường sống của nó
+* Sinh vật sản xuất = Sinh vật tự tạo chất hữu cơ như cây xanh
+* Sinh vật phân giải = Sinh vật biến xác và chất thải thành chất vô cơ, như nấm, vi khuẩn
+* Chuỗi thức ăn = Dãy các loài mà loài đứng trước là thức ăn của loài đứng sau
+* Bậc dinh dưỡng = Vị trí của sinh vật trong chuỗi thức ăn
+! Mũi tên trong chuỗi thức ăn chỉ con nào ăn con nào || Mũi tên chỉ hướng truyền năng lượng: từ sinh vật bị ăn sang sinh vật ăn nó
+! Chuỗi thức ăn có thể dài mấy chục mắt xích || Mỗi bậc chỉ nhận khoảng 10% năng lượng nên chuỗi thường chỉ 4 đến 5 mắt xích
+? Tính năng lượng || Cỏ tích lũy 100000 kcal. Nếu hiệu suất chuyển năng lượng là 10%, cáo ăn thỏ, thỏ ăn cỏ thì cáo nhận bao nhiêu?
+- Thỏ nhận 10% của 100000 là 10000 kcal.
+- Cáo nhận 10% của 10000 là 1000 kcal.
+=> 1000 kcal
+Q1 m Sinh vật nào là sinh vật sản xuất?
+~ Cây lúa|Châu chấu|Ếch|Nấm rơm
+: Cây lúa quang hợp tạo chất hữu cơ.
+Q1 m Vi khuẩn và nấm phân giải xác chết thuộc nhóm nào?
+~ Sinh vật phân giải|Sinh vật sản xuất|Sinh vật tiêu thụ|Nhân tố vô sinh
+: Chúng biến chất hữu cơ thành chất vô cơ trả lại môi trường.
+Q2 m Chuỗi thức ăn nào viết đúng?
+~ Cỏ → thỏ → cáo|Thỏ → cỏ → cáo|Cáo → thỏ → cỏ|Cỏ → cáo → thỏ
+: Mũi tên đi từ sinh vật bị ăn tới sinh vật ăn nó.
+Q2 s Cỏ có 20000 kcal, thỏ ăn cỏ nhận 10%. Thỏ nhận bao nhiêu kcal?
+= 2000
+: 20000 × 10% = 2000 kcal.
+Q3 m Trong chuỗi lúa → chuột → rắn → đại bàng, nếu bắt hết rắn thì điều gì dễ xảy ra trước tiên?
+~ Chuột tăng, lúa bị phá nhiều hơn|Lúa tăng mạnh|Đại bàng tăng|Chuột tuyệt chủng
+: Mất kẻ thù, chuột sinh sản mạnh và ăn nhiều lúa.
+Q3 s Tảo có 5000000 kcal, tôm ăn tảo, cá ăn tôm, hiệu suất mỗi bậc 10%. Cá nhận bao nhiêu kcal?
+= 50000
+: Tôm nhận 500000 kcal. // Cá nhận 10% của 500000 = 50000 kcal.
+Q3 e Vì sao thả rác nhựa ra biển gây hại cho cả con người?
++ Nêu sinh vật biển ăn phải hoặc mắc vào nhựa :: ăn phải,mắc,rùa,cá,sinh vật
++ Nêu vi nhựa tích tụ qua chuỗi thức ăn :: vi nhựa,chuỗi thức ăn,tích tụ
++ Nêu con người ăn hải sản, bị ảnh hưởng sức khỏe hoặc kinh tế :: con người,hải sản,sức khỏe,du lịch
+: Rùa, cá, chim biển nuốt nhầm hoặc mắc vào nhựa rồi chết. // Nhựa vỡ thành vi nhựa, vào tôm cá và tích tụ qua chuỗi thức ăn. // Con người ăn hải sản có vi nhựa; biển bẩn còn làm giảm đánh bắt và du lịch.
+Q4 h Vẽ một lưới thức ăn trên đồng ruộng có ít nhất 6 sinh vật, chỉ ra sinh vật sản xuất, tiêu thụ, phân giải.
++ Có ít nhất 6 sinh vật và mũi tên đúng chiều
++ Ghi đúng ba nhóm sinh vật
++ Có ít nhất một mắt xích chung
+: Lúa → châu chấu → ếch → rắn; lúa → chuột → rắn; lúa → sâu → chim; tất cả → vi khuẩn, nấm. Lúa là sinh vật sản xuất; động vật là tiêu thụ; vi khuẩn, nấm là phân giải.
+Q4 s Cỏ tích lũy 50 000 kcal. Mỗi bậc sau nhận 10% năng lượng của bậc trước. Trong chuỗi cỏ → châu chấu → ếch → rắn, rắn nhận được bao nhiêu kilocalo?
+= 50
+: Châu chấu: 50 000 × 10% = 5000 kcal. // Ếch: 500 kcal. // Rắn: 50 kcal. Năng lượng giảm nhanh nên chuỗi thức ăn không thể quá dài.
+

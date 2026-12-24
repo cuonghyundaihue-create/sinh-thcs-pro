@@ -1,0 +1,173 @@
+@Tế bào và bào quan
+cell-complete|Tế bào động vật|Tế bào nhân thực có màng, chất tế bào, nhân và nhiều bào quan
+Structure_of_Plant_Cell|Tế bào thực vật|Có thành tế bào, lục lạp và không bào lớn
+bacterium-interior|Tế bào vi khuẩn|Tế bào nhân sơ, vật chất di truyền nằm ở vùng nhân
+nucleus-full-3d|Nhân tế bào|Chứa vật chất di truyền, điều khiển hoạt động của tế bào
+mitochondrium-1|Ti thể|Nơi hô hấp tế bào, tạo ra năng lượng ATP
+golgi-3d-1|Bộ máy Golgi|Đóng gói và phân phối các chất trong tế bào
+endoplasmatic-reticulum-3d-medium|Lưới nội chất|Hệ thống ống và túi vận chuyển, tổng hợp chất
+ribosome-translation|Ribosome|Nơi tổng hợp chuỗi polypeptide
+centriole|Trung thể|Tham gia tạo thoi phân bào ở tế bào động vật
+Neuron_cells|Tế bào thần kinh|Dẫn truyền xung thần kinh
+Muscle_cells|Tế bào cơ|Có khả năng co và dãn, giúp vận động
+Egg_cell|Tế bào trứng|Tế bào sinh dục cái
+Spermatozoa_cell|Tinh trùng|Tế bào sinh dục đực, có đuôi để di chuyển
+Photoreceptor_cell|Tế bào cảm quang|Tế bào ở võng mạc cảm nhận ánh sáng
+Epithelial_cells|Tế bào biểu mô|Lót bề mặt cơ thể và các khoang bên trong
+Fungal_cells|Tế bào nấm|Tế bào nhân thực, có thành tế bào chứa chitin
+@Vi sinh vật
+influenza-virus|Virus cúm|Gây bệnh cúm, có vỏ ngoài mang gai
+hiv-virus|HIV|Virus tấn công hệ miễn dịch, gây AIDS
+phage-2|Thể thực khuẩn|Virus kí sinh trong vi khuẩn, dạng hỗn hợp
+tobacco-mosaic-virus|Virus khảm thuốc lá|Virus dạng xoắn, gây bệnh ở cây thuốc lá
+adeno-virus|Adenovirus|Virus dạng hình khối, có thể gây viêm kết mạc, viêm họng
+herpes-simplex-virus|Virus herpes|Virus có vỏ ngoài, gây mụn rộp
+Bacteria1M_rod|Trực khuẩn|Vi khuẩn hình que
+Bacteria1M_coccus|Cầu khuẩn|Vi khuẩn hình cầu
+Bacteria2M_spiral|Xoắn khuẩn|Vi khuẩn hình xoắn
+Bacteria2M_comma|Phẩy khuẩn|Vi khuẩn hình dấu phẩy, ví dụ vi khuẩn tả
+Slipper_animalcule|Trùng giày|Động vật nguyên sinh bơi bằng lông bơi
+Chlamydomona_cells|Tảo lục đơn bào|Có lục lạp, quang hợp được
+volvox|Tập đoàn Volvox|Nhiều tế bào tảo lục sống thành quả cầu
+Yeast|Nấm men|Nấm đơn bào, sinh sản bằng nảy chồi
+Mycelium|Hệ sợi nấm|Phần nấm hút chất dinh dưỡng
+trypanosoma|Trùng roi kí sinh Trypanosoma|Gây bệnh ngủ châu Phi, truyền qua ruồi
+plasmodium-ring|Trùng sốt rét trong hồng cầu|Kí sinh ở hồng cầu, truyền qua muỗi Anopheles
+giardia_intestinalis-trophozoite|Trùng roi Giardia|Kí sinh ở ruột, gây tiêu chảy
+petri-dish-with-bacteria-yellow|Đĩa nuôi vi khuẩn|Mỗi đốm là một khuẩn lạc gồm rất nhiều vi khuẩn
+@Thực vật
+earthmoss_adult_gametophore|Cây rêu|Không có mạch dẫn, sống nơi ẩm ướt
+Fern_palm|Cây vạn tuế|Cây hạt trần, lá giống lá dương xỉ
+Ginkgo|Cây bạch quả|Cây hạt trần, lá hình quạt
+Rice_cartoon|Cây lúa|Cây hạt kín, một lá mầm
+wheat|Cây lúa mì|Cây lương thực, một lá mầm
+Zea_mays_cartoon|Cây ngô|Cây một lá mầm, thụ phấn nhờ gió
+Soybean_cartoon|Cây đậu tương|Cây hai lá mầm, hạt giàu protein
+DicotSeedling|Cây mầm hai lá mầm|Có hai lá mầm chứa chất dự trữ
+flower_of_Dioscorea_tokoro|Hoa|Cơ quan sinh sản của cây hạt kín
+Leaf|Lá cây|Cơ quan quang hợp chính của cây
+carrot|Củ cà rốt|Rễ củ, dự trữ chất dinh dưỡng
+potato|Củ khoai tây|Thân củ, có mắt chồi
+radish|Củ cải|Rễ củ dự trữ
+tomato|Quả cà chua|Quả mọng, giàu vitamin C
+lemon|Quả chanh|Quả có múi, giàu vitamin C
+peach-1|Quả đào|Quả hạch, có một hạt cứng ở giữa
+strawberry|Quả dâu tây|Phần ăn được do đế hoa phát triển thành
+white-beans|Hạt đậu|Hạt cây hai lá mầm, giàu protein
+cabbage|Bắp cải|Giống cây tạo ra từ cải dại nhờ chọn lọc nhân tạo
+Utricularia_trap|Bẫy của cây rong li|Cây ăn thịt dưới nước, hút con mồi vào túi
+@Động vật không xương sống
+Moon_jellyfish|Sứa|Ruột khoang, cơ thể đối xứng tỏa tròn
+green_Hydra_viridissima|Thủy tức|Ruột khoang, sinh sản bằng nảy chồi
+anemone_adult|Hải quỳ|Ruột khoang sống bám, có nhiều tua miệng
+Planaria|Sán lông Planaria|Giun dẹp, cắt đoạn vẫn mọc lại cơ thể
+Japanese_earthworm|Giun đất|Giun đốt, thở qua da, làm tơi xốp đất
+Bloodsucking_leech|Đỉa|Giun đốt hút máu
+ascaris-lumbricoides-female-adult|Giun đũa|Giun tròn kí sinh ở ruột non người
+taenia-t_solium|Sán dây lợn|Giun dẹp kí sinh, lây qua thịt lợn chưa chín
+liver-fluke-adult|Sán lá gan|Giun dẹp kí sinh ở gan
+snail|Ốc sên|Thân mềm có vỏ xoắn
+Asiatic_hard_clam|Ngao|Thân mềm có hai mảnh vỏ
+East_asian_common_octopus|Bạch tuộc|Thân mềm có 8 tua, vỏ tiêu giảm
+Chambered_nautilus|Ốc anh vũ|Thân mềm có vỏ xoắn chia ngăn
+Japanese_tiger_prawn|Tôm he|Chân khớp, nhóm giáp xác, thở bằng mang
+Pill_bug|Mọt ẩm|Giáp xác sống trên cạn, cuộn tròn khi bị chạm
+Common_house_spider|Nhện nhà|Chân khớp có 8 chân, giăng tơ bẩm sinh
+migratory_locust_gregarious_phase|Châu chấu|Côn trùng, thở bằng ống khí, phá hoại mùa màng
+Swallowtail|Bướm phượng|Côn trùng, thụ phấn cho hoa
+Silkworm|Tằm|Ấu trùng nhả tơ dệt lụa
+silk_moth_cocoon|Kén tằm|Giai đoạn nhộng nằm trong kén tơ
+western_honey_bee|Ong mật|Côn trùng sống thành đàn, thụ phấn cho cây
+Ant|Kiến|Côn trùng sống thành xã hội
+ladybird_bug_beetle|Bọ rùa|Côn trùng có ích, ăn rệp
+Tenodera_aridifolia|Bọ ngựa|Côn trùng ăn thịt, có ích cho cây trồng
+tiger_mosquito|Muỗi vằn|Truyền virus sốt xuất huyết
+anopheles|Muỗi Anopheles|Truyền trùng sốt rét
+Genji_firefly|Đom đóm|Côn trùng phát sáng để tìm bạn
+brown_cicada|Ve sầu|Con đực kêu vào mùa hè, là tập tính bẩm sinh
+Blue_bat_seastar|Sao biển|Da gai, tái sinh được cánh bị đứt
+Japanese_sea_cucumber|Hải sâm|Da gai, sống ở đáy biển
+@Động vật có xương sống
+Common_carp|Cá chép|Lớp Cá, thở bằng mang
+shark|Cá mập|Cá có bộ xương bằng sụn
+Amphiprion_ocellaris_adult|Cá hề|Cá sống cộng sinh với hải quỳ
+female_Zebrafish|Cá ngựa vằn|Cá nhỏ dùng nhiều trong nghiên cứu
+fish_skeleton|Bộ xương cá|Có cột sống, là động vật có xương sống
+African_clawed_frog|Ếch có móng châu Phi|Lưỡng cư, da trần ẩm ướt
+lizard_reptile_anole|Thằn lằn Anole|Bò sát, da khô có vảy sừng
+Japanese_striped_snake|Rắn|Bò sát không có chân
+crow|Quạ|Chim, có lông vũ và mỏ sừng
+avocet|Chim cà kheo mỏ cong|Chim lội nước, mỏ cong lên để kiếm ăn
+horse|Ngựa|Động vật có vú, cho sức kéo
+sheep|Cừu|Động vật có vú, cho lông và thịt
+ox|Bò|Động vật có vú nhai lại
+Alpaca|Lạc đà Alpaca|Động vật có vú Nam Mỹ, cho lông
+cat|Mèo|Động vật có vú ăn thịt
+dog_beagle|Chó|Vật nuôi đầu tiên, tập tính học được rất phát triển
+rabbit-brown|Thỏ|Động vật có vú ăn cỏ
+Mouse|Chuột|Động vật gặm nhấm, dùng trong thí nghiệm
+hamster|Chuột hamster|Động vật gặm nhấm, có túi má
+monkey|Tinh tinh|Động vật linh trưởng, họ hàng gần với người
+@Cơ thể người
+brain-1|Não|Trung ương điều khiển mọi hoạt động
+heart-cros-section|Tim cắt ngang|Thành tâm thất trái dày hơn thành tâm thất phải
+heart-chambers-visible|Tim cắt dọc|Có bốn ngăn: hai tâm nhĩ ở trên, hai tâm thất ở dưới
+healthy-lung|Phổi|Cơ quan trao đổi khí
+trachea-bronchi|Khí quản và phế quản|Đường dẫn khí vào hai phổi
+liver|Gan|Tiết mật, khử độc, dự trữ glycogen
+stomach|Dạ dày|Co bóp, tiêu hóa một phần protein
+pancreas|Tụy|Tiết dịch tụy và hormone insulin
+small-intestine|Ruột non|Nơi hấp thụ phần lớn chất dinh dưỡng
+colon|Ruột già|Hấp thụ nước, tạo phân
+intestinal-villi|Lông ruột|Làm tăng diện tích hấp thụ
+kidney-1|Thận|Lọc máu tạo nước tiểu
+nephron_2d|Nephron|Đơn vị chức năng của thận
+bladder|Bóng đái|Chứa nước tiểu
+spleen-1|Lá lách|Cơ quan miễn dịch, lọc máu
+skin-normal|Da cắt ngang|Gồm biểu bì, lớp bì và lớp mỡ dưới da
+eye-crosssection|Mắt cắt dọc|Có giác mạc, thể thủy tinh, võng mạc
+ear|Tai|Gồm tai ngoài, tai giữa, tai trong
+tongue|Lưỡi|Có gai vị giác cảm nhận vị
+tooth|Răng|Có men răng, ngà răng, tủy răng
+muscle-1|Bắp cơ|Gồm nhiều bó sợi cơ, nối xương bằng gân
+view_of_thoracic_skelton|Lồng ngực|Xương sườn, xương ức bảo vệ tim phổi
+Anterior_view_of_knee_joint|Khớp gối|Khớp động lớn nhất cơ thể
+Dorsal_view_of_bones_of_right_foot|Xương bàn chân|Hình vòm giúp giảm chấn động khi đi
+Anterior_view_of_bones_of_right_hand|Xương bàn tay|Nhiều khớp nhỏ giúp cầm nắm khéo léo
+lymphatic-system|Hệ bạch huyết|Tham gia miễn dịch, đưa nước mô về máu
+venous-circulation-body|Hệ tuần hoàn|Mạch máu đi khắp cơ thể
+@Máu và miễn dịch
+erythrocyte|Hồng cầu|Hình đĩa lõm hai mặt, vận chuyển oxygen
+falciform-erythrocyte-2|Hồng cầu hình liềm|Do đột biến gene hemoglobin
+platetelet-1|Tiểu cầu|Giúp đông máu
+neutrophil-granulocyte|Bạch cầu trung tính|Thực bào vi khuẩn
+lymphocytes-1|Bạch cầu lympho|Tạo kháng thể và ghi nhớ miễn dịch
+macrophage|Đại thực bào|Nuốt và tiêu hóa mầm bệnh
+antibody|Kháng thể|Protein hình chữ Y gắn với kháng nguyên
+@Di truyền
+DNA_double_helix|DNA xoắn kép|Hai mạch xoắn, mang thông tin di truyền
+dna-nucleotides-forked|DNA đang tái bản|Hai mạch tách ra làm khuôn
+chromosome|Nhiễm sắc thể kép|Hai chromatid dính nhau ở tâm động
+Karyotype|Bộ nhiễm sắc thể người|23 cặp nhiễm sắc thể
+Mitosis|Nguyên phân|Tạo hai tế bào con giống mẹ
+meiosis|Giảm phân|Tạo bốn tế bào con có số NST giảm một nửa
+plasmid|Plasmid|DNA vòng ở vi khuẩn, dùng làm thể truyền
+CRISPR_Cas9|CRISPR-Cas9|Công cụ cắt và chỉnh sửa gene
+1cell_pn4_zygote|Hợp tử|Tế bào đầu tiên của cơ thể mới
+4c_embryo_style1|Phôi 4 tế bào|Hợp tử đã phân chia hai lần
+late_blastocyst_embryo|Phôi nang|Giai đoạn phôi sắp làm tổ trong tử cung
+fruitfly_drosophila-redeyes|Ruồi giấm mắt đỏ|Đối tượng nghiên cứu của Morgan
+@Dụng cụ thực hành
+microscope|Kính hiển vi|Phóng to ảnh khoảng 40 đến 3000 lần
+microscope-stereo|Kính hiển vi soi nổi|Quan sát mẫu nhỏ còn nguyên, nhìn thấy hình nổi
+glass-slide-flat|Lam kính|Đặt mẫu vật để soi kính hiển vi
+Beakers|Cốc thủy tinh|Đựng và pha dung dịch
+Graduated_Cylinder_tall_form_250ml|Ống đong|Đo thể tích chất lỏng
+erlenmeyer_filled|Bình tam giác|Đựng, lắc dung dịch, nuôi cấy
+tube-rack|Giá ống nghiệm|Giữ ống nghiệm đứng thẳng
+dropper|Ống nhỏ giọt|Lấy lượng nhỏ chất lỏng
+mortar-2|Cối chày sứ|Nghiền nhỏ mẫu vật
+bunsen-burner|Đèn khí|Đun nóng mẫu, khử trùng dụng cụ
+petri-dish-top-red|Đĩa petri|Nuôi cấy vi khuẩn, nấm
+centrifuge|Máy li tâm|Tách các thành phần nặng nhẹ khác nhau
+labcoat|Áo choàng thí nghiệm|Bảo vệ cơ thể khi thực hành

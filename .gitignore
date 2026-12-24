@@ -1,0 +1,7 @@
+node_modules
+dist
+dist-electron
+releases
+content/.tts*.json
+__pycache__
+ban-thu/

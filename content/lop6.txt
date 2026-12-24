@@ -1,0 +1,534 @@
+# s6-01|Kính lúp, kính hiển vi và phòng thực hành|Quan sát vật nhỏ, tính độ phóng đại, giữ an toàn khi thực hành|Tế bào & Cơ thể|25
+> Một giọt nước ao nhìn qua mắt thường thì trong veo, nhưng dưới kính hiển vi lại đầy những sinh vật đang bơi. Muốn học môn Sinh, trước hết ta cần biết cách nhìn những thứ rất nhỏ.
+## Kính lúp|microscope-stereo
+Kính lúp có một tấm kính rìa mỏng hơn phần giữa. Kính lúp cầm tay thường phóng to ảnh khoảng từ 3 đến 20 lần. Ta dùng kính lúp để xem những vật nhỏ mà mắt thường khó thấy rõ như gân lá, nhụy hoa, con kiến.
+Khi dùng, đặt kính gần sát mẫu vật rồi từ từ đưa kính ra xa cho đến khi nhìn thấy rõ.
+## Kính hiển vi quang học|microscope
+Kính hiển vi quang học phóng to ảnh khoảng từ 40 đến 3000 lần, nên quan sát được tế bào. Kính có bốn hệ thống: hệ thống phóng đại gồm thị kính và vật kính; hệ thống giá đỡ gồm chân kính, thân kính, bàn kính và kẹp tiêu bản; hệ thống chiếu sáng gồm đèn, gương và màn chắn sáng; hệ thống điều chỉnh gồm ốc to và ốc nhỏ.
+Độ phóng đại của kính bằng số bội giác ghi trên thị kính nhân với số ghi trên vật kính.
+## Các bước quan sát tiêu bản|glass-slide-flat
+Bước một, chọn vật kính nhỏ nhất, thường là 10x, để dễ tìm mẫu. Bước hai, điều chỉnh ánh sáng. Bước ba, đặt tiêu bản lên bàn kính và kẹp lại. Bước bốn, vặn ốc to để hạ vật kính gần sát tiêu bản, mắt nhìn từ bên ngoài để không làm vỡ kính. Bước năm, nhìn vào thị kính và vặn ốc to từ từ nâng vật kính lên đến khi thấy mẫu, rồi dùng ốc nhỏ để ảnh rõ nét.
+## An toàn trong phòng thực hành|protectivegown
+Luôn mặc áo choàng, đeo kính bảo vệ và găng tay khi cần. Chỉ làm thí nghiệm khi có giáo viên hướng dẫn. Không ăn uống, không nếm hay ngửi trực tiếp hóa chất. Làm xong phải thu dọn, bỏ rác đúng nơi và rửa tay bằng xà phòng.
+* Thị kính = Bộ phận của kính hiển vi mà ta đặt mắt vào để nhìn
+* Vật kính = Bộ phận của kính hiển vi nằm sát tiêu bản, phóng to vật ở lần thứ nhất
+* Tiêu bản = Lam kính có sẵn mẫu vật để quan sát dưới kính hiển vi
+* Ốc nhỏ = Bộ phận dùng để chỉnh cho ảnh rõ nét sau khi đã tìm thấy mẫu
+* Bàn kính = Nơi đặt và kẹp tiêu bản khi quan sát
+! Nên bắt đầu bằng vật kính lớn nhất cho nhìn rõ || Phải bắt đầu bằng vật kính nhỏ nhất vì vùng nhìn rộng, dễ tìm mẫu và ít làm vỡ tiêu bản
+! Độ phóng đại bằng tổng hai số ghi trên thị kính và vật kính || Độ phóng đại bằng tích của hai số đó
+? Tính độ phóng đại || Kính hiển vi có thị kính 10x, vật kính 40x. Một tế bào dài 0,05 mm sẽ cho ảnh dài bao nhiêu?
+- Độ phóng đại là 10 × 40 = 400 lần.
+- Chiều dài ảnh là 0,05 × 400 = 20 mm.
+=> Ảnh dài 20 mm, tức 2 cm
+Q1 m Để quan sát tế bào vảy hành, ta nên dùng dụng cụ nào?
+~ Kính hiển vi quang học|Kính lúp cầm tay|Kính cận|Ống nhòm
+: Tế bào vảy hành rất nhỏ, kính lúp chưa đủ độ phóng đại nên cần kính hiển vi quang học.
+Q1 m Bộ phận nào của kính hiển vi dùng để đặt tiêu bản?
+~ Bàn kính|Thị kính|Vật kính|Chân kính
+: Tiêu bản được đặt trên bàn kính và giữ bằng kẹp.
+Q2 s Kính hiển vi có thị kính 10x và vật kính 10x thì độ phóng đại là bao nhiêu lần?
+= 100
+: Độ phóng đại = 10 × 10 = 100 lần.
+Q2 m Khi đã nhìn thấy mẫu nhưng ảnh còn hơi mờ, ta nên làm gì?
+~ Vặn ốc nhỏ từ từ|Vặn ốc to thật nhanh|Thay ngay vật kính lớn nhất|Lau bàn kính
+: Ốc nhỏ dịch chuyển rất ít nên dùng để chỉnh ảnh cho rõ nét.
+Q3 m Vì sao khi hạ vật kính gần sát tiêu bản phải nhìn từ bên ngoài?
+~ Để vật kính không chạm và làm vỡ tiêu bản|Để mắt đỡ mỏi|Để ánh sáng mạnh hơn|Để mẫu vật không bị khô
+: Nếu nhìn qua thị kính khi hạ, ta không biết vật kính đã chạm tiêu bản hay chưa.
+Q3 s Một tế bào dài 0,1 mm được nhìn dưới kính có thị kính 10x, vật kính 40x. Ảnh dài bao nhiêu mm?
+= 40
+: Độ phóng đại = 10 × 40 = 400. // Ảnh dài 0,1 × 400 = 40 mm.
+Q3 e Bạn An vừa ăn bánh vừa làm thí nghiệm, làm xong đi ra ngoài luôn mà không rửa tay. Hãy chỉ ra các việc làm sai và giải thích vì sao.
++ Nêu được lỗi ăn uống trong phòng thực hành :: ăn
++ Nêu được lỗi không rửa tay hoặc không thu dọn :: rửa tay,thu dọn,dọn dẹp
++ Giải thích được nguy cơ hóa chất hoặc vi sinh vật vào cơ thể :: hóa chất,vi khuẩn,vi sinh vật,ngộ độc,nhiễm
+: Ăn trong phòng thực hành là sai vì hóa chất hoặc vi sinh vật có thể theo thức ăn vào cơ thể. // Không thu dọn và không rửa tay là sai vì chất bẩn còn bám trên tay và trên bàn. // Nên ăn ở ngoài, thu dọn dụng cụ và rửa tay bằng xà phòng sau khi làm.
+Q4 h Vẽ sơ đồ đơn giản của kính hiển vi quang học và ghi chú: thị kính, vật kính, bàn kính, ốc to, ốc nhỏ, đèn.
++ Vẽ đúng thị kính ở trên và vật kính gần bàn kính
++ Ghi chú đủ và đúng sáu bộ phận
++ Hình rõ ràng, đường chú thích không cắt nhau
+: Thị kính ở trên cùng, vật kính ở ngay trên bàn kính, đèn ở dưới bàn kính, ốc to và ốc nhỏ ở thân kính.
+Q4 s Dưới kính hiển vi 400 lần, ảnh một tế bào dài 20 mm. Chiều dài thật của tế bào là bao nhiêu micrômét? (1 mm = 1000 µm)
+= 50
+: Kích thước thật bằng kích thước ảnh chia cho độ phóng đại: 20 : 400 = 0,05 mm. // Đổi đơn vị: 0,05 × 1000 = 50 µm.
+
+# s6-02|Tế bào, đơn vị cơ bản của sự sống|Hình dạng, kích thước, các thành phần chính; tế bào nhân sơ và nhân thực|Tế bào & Cơ thể|35
+> Ngôi nhà được xây từ những viên gạch. Cây cà chua, con cá hay chính em cũng được xây từ những viên gạch rất nhỏ, gọi là tế bào.
+## Tế bào là gì|cell-complete
+Mọi cơ thể sống đều được cấu tạo từ tế bào. Tế bào thực hiện các quá trình sống cơ bản như trao đổi chất, lớn lên, sinh sản, cảm ứng, vì vậy tế bào được gọi là đơn vị cơ bản của sự sống.
+Phần lớn tế bào rất nhỏ, phải dùng kính hiển vi mới thấy. Một số ít tế bào lớn, thấy được bằng mắt thường như tế bào tép bưởi hay tế bào trứng cá.
+## Ba thành phần chính|nucleus-full-3d
+Màng tế bào bao bọc bên ngoài và kiểm soát các chất đi vào, đi ra. Chất tế bào là chất keo lỏng nằm giữa màng và nhân, nơi diễn ra phần lớn hoạt động sống. Nhân hoặc vùng nhân chứa vật chất di truyền và điều khiển mọi hoạt động của tế bào.
+## Nhân sơ và nhân thực|Eukaryota_cells
+Tế bào nhân sơ, ví dụ tế bào vi khuẩn, chưa có nhân hoàn chỉnh: vật chất di truyền nằm trong vùng nhân, không có màng nhân bao bọc. Tế bào nhân thực, ví dụ tế bào thực vật, động vật, nấm, có nhân hoàn chỉnh với màng nhân, và có nhiều bào quan. Tế bào nhân thực thường lớn hơn tế bào nhân sơ nhiều lần.
+## Tế bào thực vật và động vật|Structure_of_Plant_Cell
+Cả hai đều có màng, chất tế bào và nhân. Tế bào thực vật còn có thành tế bào giúp nâng đỡ, lục lạp chứa diệp lục để quang hợp, và thường có một không bào lớn ở giữa. Tế bào động vật không có thành tế bào và không có lục lạp.
+* Màng tế bào = Lớp bao bọc tế bào, kiểm soát các chất đi vào và đi ra
+* Chất tế bào = Chất keo lỏng nằm giữa màng tế bào và nhân, nơi diễn ra phần lớn hoạt động sống
+* Nhân tế bào = Nơi chứa vật chất di truyền, điều khiển mọi hoạt động của tế bào nhân thực
+* Lục lạp = Bào quan chứa diệp lục, thực hiện quang hợp
+* Thành tế bào = Lớp cứng bên ngoài màng ở tế bào thực vật, giúp nâng đỡ và giữ hình dạng
+* Tế bào nhân sơ = Tế bào chưa có màng nhân, chỉ có vùng nhân
+! Vi khuẩn không có vật chất di truyền vì không có nhân || Vi khuẩn vẫn có vật chất di truyền, nhưng nó nằm ở vùng nhân, không có màng bao bọc
+! Mọi tế bào thực vật đều có lục lạp || Chỉ những tế bào ở phần xanh như lá mới có lục lạp, tế bào rễ thường không có
+? Nhận biết tế bào || Quan sát một tế bào thấy có thành tế bào, lục lạp và nhân có màng bao bọc. Đây là tế bào gì?
+- Nhân có màng bao bọc nên đây là tế bào nhân thực.
+- Có thành tế bào và lục lạp là đặc điểm của tế bào thực vật.
+=> Tế bào thực vật, là tế bào nhân thực
+Q1 m Thành phần nào kiểm soát các chất đi vào và đi ra khỏi tế bào?
+~ Màng tế bào|Nhân|Chất tế bào|Lục lạp
+: Màng tế bào bao quanh tế bào và cho các chất đi qua một cách có chọn lọc.
+Q1 m Bào quan nào có ở tế bào lá cây nhưng không có ở tế bào người?
+~ Lục lạp|Ti thể|Nhân|Màng tế bào
+: Lục lạp chứa diệp lục, chỉ có ở tế bào quang hợp như tế bào lá.
+Q2 m Điểm khác nhau cơ bản giữa tế bào nhân sơ và nhân thực là gì?
+~ Tế bào nhân sơ chưa có màng nhân|Tế bào nhân sơ không có màng tế bào|Tế bào nhân sơ không có chất tế bào|Tế bào nhân sơ không có vật chất di truyền
+: Cả hai đều có màng, chất tế bào và vật chất di truyền; khác nhau ở chỗ tế bào nhân sơ không có màng bao quanh vật chất di truyền.
+Q2 s Bào quan nào chứa diệp lục và làm cho lá cây có màu xanh?
+= lục lạp
+: Lục lạp chứa diệp lục, là chất có màu xanh lục.
+Q3 m Vì sao cây không có xương nhưng nhiều cây vẫn đứng vững?
+~ Tế bào thực vật có thành tế bào cứng nâng đỡ|Tế bào thực vật có nhân lớn|Tế bào thực vật có lục lạp|Tế bào thực vật không có màng
+: Thành tế bào cứng, nhiều tế bào liên kết lại tạo thành bộ khung cho cây.
+Q3 m Loại tế bào nào sau đây là tế bào nhân sơ?
+~ Tế bào vi khuẩn|Tế bào hồng cầu ếch|Tế bào vảy hành|Tế bào nấm men
+: Vi khuẩn có tế bào nhân sơ; động vật, thực vật và nấm đều có tế bào nhân thực.
+Q3 e So sánh tế bào thực vật và tế bào động vật: nêu hai điểm giống và hai điểm khác nhau.
++ Nêu điểm giống: đều có màng, chất tế bào, nhân :: màng,nhân,chất tế bào
++ Nêu tế bào thực vật có thành tế bào :: thành tế bào,vách
++ Nêu tế bào thực vật có lục lạp hoặc không bào lớn :: lục lạp,không bào
+: Giống nhau: đều có màng tế bào, chất tế bào và nhân có màng bao bọc. // Khác nhau: tế bào thực vật có thành tế bào, tế bào động vật không có. // Tế bào thực vật có lục lạp và không bào lớn, tế bào động vật không có lục lạp.
+Q4 h Vẽ một tế bào thực vật và ghi chú: thành tế bào, màng tế bào, chất tế bào, nhân, lục lạp, không bào.
++ Vẽ thành tế bào nằm ngoài màng tế bào
++ Có nhân, lục lạp và không bào lớn
++ Ghi chú đúng đủ sáu thành phần
+: Hình đa giác có hai lớp: ngoài là thành, trong là màng. Không bào lớn ở giữa, nhân bị đẩy sang một bên, lục lạp hình bầu dục nằm rải rác trong chất tế bào.
+Q4 m Quan sát một tế bào lạ thấy có thành tế bào, không có nhân hoàn chỉnh, không có lục lạp, dài khoảng 2 µm. Đó nhiều khả năng là tế bào nào?
+~ Tế bào vi khuẩn|Tế bào lá cây|Tế bào cơ người|Tế bào vảy hành
+: Không có nhân hoàn chỉnh nên là tế bào nhân sơ. // Trong bốn loại chỉ vi khuẩn là nhân sơ. Tế bào lá và vảy hành có thành nhưng là nhân thực, tế bào cơ người không có thành.
+
+# s6-03|Sự lớn lên và sinh sản của tế bào|Tế bào lớn lên, phân chia và ý nghĩa với cơ thể|Tế bào & Cơ thể|25
+> Khi mới sinh em chỉ nặng khoảng 3 kg. Từ đó đến nay cơ thể lớn lên nhiều lần. Những tế bào mới từ đâu mà có?
+## Tế bào lớn lên|cell_group
+Tế bào con mới hình thành có kích thước nhỏ. Nhờ trao đổi chất, tế bào nhận thêm chất dinh dưỡng, tạo thêm chất tế bào và lớn dần thành tế bào trưởng thành. Tế bào không lớn lên mãi: khi đạt kích thước nhất định, nó ngừng lớn hoặc bước vào phân chia.
+## Tế bào sinh sản|Mitosis
+Khi trưởng thành, nhiều tế bào phân chia. Đầu tiên nhân nhân đôi và tách thành hai nhân, sau đó chất tế bào phân chia. Ở tế bào thực vật có vách ngăn hình thành giữa hai tế bào con. Từ một tế bào mẹ tạo ra hai tế bào con.
+Sau mỗi lần phân chia, số tế bào tăng gấp đôi: 1, 2, 4, 8, 16. Sau n lần liên tiếp, một tế bào tạo ra 2 mũ n tế bào.
+## Ý nghĩa với cơ thể|wound-healing
+Sự lớn lên và sinh sản của tế bào giúp cơ thể lớn lên. Nó cũng tạo tế bào mới để thay thế những tế bào già, chết hoặc bị tổn thương. Nhờ vậy vết đứt tay liền lại, da bong ra được thay lớp mới, thằn lằn đứt đuôi mọc lại đuôi.
+* Tế bào mẹ = Tế bào bước vào phân chia để tạo ra hai tế bào mới
+* Tế bào con = Tế bào nhỏ, mới được tạo ra sau khi phân chia
+* Sinh sản của tế bào = Quá trình một tế bào phân chia tạo thành hai tế bào mới
+* Mô phân sinh = Nhóm tế bào thực vật còn khả năng phân chia, giúp cây dài ra và to ra
+! Cơ thể lớn lên chỉ vì từng tế bào phình to ra || Cơ thể lớn lên nhờ cả hai: số tế bào tăng lên và mỗi tế bào lớn lên
+! Sau 3 lần phân chia, một tế bào tạo ra 6 tế bào || Mỗi lần số tế bào nhân đôi nên sau 3 lần có 2 × 2 × 2 = 8 tế bào
+? Đếm số tế bào || Một tế bào mô phân sinh ở ngọn cây phân chia liên tiếp 5 lần. Có bao nhiêu tế bào con được tạo thành?
+- Mỗi lần phân chia số tế bào tăng gấp đôi.
+- Sau 5 lần: 2 × 2 × 2 × 2 × 2 = 32.
+=> 32 tế bào con
+Q1 m Từ một tế bào mẹ, sau một lần phân chia tạo ra mấy tế bào con?
+~ 2|1|3|4
+: Mỗi lần phân chia, một tế bào mẹ tách thành hai tế bào con.
+Q1 m Tế bào lớn lên được là nhờ quá trình nào?
+~ Trao đổi chất|Phân chia|Bài tiết|Di chuyển
+: Trao đổi chất cung cấp nguyên liệu và năng lượng để tạo thêm chất tế bào.
+Q2 s Một tế bào phân chia liên tiếp 4 lần thì tạo ra bao nhiêu tế bào?
+= 16
+: 2 × 2 × 2 × 2 = 16 tế bào.
+Q2 m Khi tế bào phân chia, thành phần nào nhân đôi trước?
+~ Nhân|Màng tế bào|Không bào|Thành tế bào
+: Nhân nhân đôi rồi tách ra, sau đó chất tế bào mới phân chia.
+Q3 m Vết xước trên da vài ngày sau liền lại chủ yếu nhờ đâu?
+~ Tế bào da phân chia tạo tế bào mới thay thế|Tế bào chết sống lại|Máu biến thành da|Tế bào xung quanh ngừng hoạt động
+: Các tế bào còn sống quanh vết thương phân chia, tạo tế bào mới lấp vào chỗ tổn thương.
+Q3 s Có 3 tế bào cùng phân chia liên tiếp 3 lần. Tổng số tế bào con là bao nhiêu?
+= 24
+: Mỗi tế bào tạo ra 2 × 2 × 2 = 8 tế bào con. // 3 × 8 = 24 tế bào.
+Q3 e Vì sao thằn lằn đứt đuôi có thể mọc lại đuôi mới? Giải thích bằng kiến thức về tế bào.
++ Nêu tế bào có khả năng phân chia, sinh sản :: phân chia,sinh sản
++ Nêu tạo ra tế bào mới thay thế phần đã mất :: tế bào mới,thay thế,bù
++ Nêu các tế bào mới lớn lên tạo thành đuôi :: lớn lên,phát triển
+: Tế bào ở chỗ đứt phân chia nhiều lần, tạo ra nhiều tế bào mới. // Các tế bào mới lớn lên và thay thế phần đã mất, dần tạo thành đuôi mới.
+Q4 s Một tế bào phân chia một số lần liên tiếp bằng nhau tạo ra 64 tế bào. Tế bào đó đã phân chia mấy lần?
+= 6
+: 64 = 2 × 2 × 2 × 2 × 2 × 2, có 6 thừa số 2. // Vậy tế bào đã phân chia 6 lần.
+Q4 s Có 3 tế bào cùng phân chia 5 lần liên tiếp. Tổng số tế bào tạo ra sau lần phân chia cuối là bao nhiêu?
+= 96
+: Mỗi tế bào sau 5 lần phân chia tạo ra 2 × 2 × 2 × 2 × 2 = 32 tế bào. // Có 3 tế bào ban đầu nên tổng là 3 × 32 = 96 tế bào.
+
+# s6-04|Từ tế bào đến cơ thể|Cơ thể đơn bào, đa bào; các cấp độ tổ chức|Tế bào & Cơ thể|30
+> Trùng giày chỉ có một tế bào mà vẫn ăn, vẫn bơi, vẫn sinh sản. Còn cơ thể em có hàng chục nghìn tỉ tế bào. Chúng phối hợp với nhau ra sao?
+## Cơ thể đơn bào|Slipper_animalcule
+Cơ thể đơn bào được cấu tạo từ một tế bào. Tế bào đó làm tất cả các chức năng sống: lấy thức ăn, thải chất thừa, di chuyển, sinh sản. Ví dụ: trùng giày, trùng roi, vi khuẩn, nấm men.
+## Cơ thể đa bào|gut-like_organ
+Cơ thể đa bào được cấu tạo từ nhiều tế bào. Các tế bào khác nhau làm những nhiệm vụ khác nhau và phối hợp với nhau. Ví dụ: cây lúa, con cá, con người.
+## Mô và cơ quan|epithelium-cell-column
+Mô là tập hợp các tế bào giống nhau cùng thực hiện một chức năng, ví dụ mô cơ giúp cơ thể vận động. Cơ quan gồm nhiều mô cùng thực hiện một hoạt động sống, ví dụ dạ dày gồm mô cơ, mô biểu bì, mô liên kết. Ở thực vật, rễ, thân, lá, hoa là các cơ quan.
+## Hệ cơ quan và cơ thể|digestive-system
+Hệ cơ quan gồm nhiều cơ quan cùng hoạt động để thực hiện một chức năng, ví dụ hệ tiêu hóa gồm miệng, thực quản, dạ dày, ruột, gan. Các hệ cơ quan phối hợp tạo nên cơ thể hoàn chỉnh. Thứ tự từ nhỏ đến lớn là: tế bào, mô, cơ quan, hệ cơ quan, cơ thể.
+Cây xanh có hai hệ cơ quan: hệ chồi gồm thân, lá, hoa, quả và hệ rễ.
+* Mô = Tập hợp các tế bào giống nhau cùng thực hiện một chức năng
+* Cơ quan = Tập hợp nhiều mô cùng thực hiện một hoạt động sống
+* Hệ cơ quan = Tập hợp nhiều cơ quan cùng phối hợp thực hiện một chức năng
+* Cơ thể đơn bào = Cơ thể chỉ được cấu tạo từ một tế bào
+* Cơ thể đa bào = Cơ thể được cấu tạo từ nhiều tế bào
+! Lá cây là một mô vì chỉ là một chiếc lá || Lá là cơ quan vì gồm nhiều mô khác nhau như mô biểu bì, mô giậu, mô dẫn
+! Cơ thể đơn bào không thể sống độc lập || Một tế bào của cơ thể đơn bào làm đủ mọi chức năng sống nên sống độc lập được
+? Sắp xếp cấp độ tổ chức || Sắp xếp từ nhỏ đến lớn: hệ tuần hoàn, tim, tế bào cơ tim, cơ thể người, mô cơ tim.
+- Nhỏ nhất là tế bào cơ tim, nhiều tế bào giống nhau tạo thành mô cơ tim.
+- Tim là cơ quan gồm nhiều mô, tim và mạch máu tạo thành hệ tuần hoàn.
+=> Tế bào cơ tim, mô cơ tim, tim, hệ tuần hoàn, cơ thể người
+Q1 m Sinh vật nào sau đây là cơ thể đơn bào?
+~ Trùng giày|Con kiến|Cây rêu|Con giun đất
+: Trùng giày chỉ có một tế bào; ba sinh vật còn lại đều có nhiều tế bào.
+Q1 m Dạ dày thuộc cấp độ tổ chức nào?
+~ Cơ quan|Mô|Hệ cơ quan|Tế bào
+: Dạ dày gồm nhiều mô cùng làm nhiệm vụ tiêu hóa nên là một cơ quan.
+Q2 m Thứ tự nào đúng, từ nhỏ đến lớn?
+~ Tế bào, mô, cơ quan, hệ cơ quan, cơ thể|Mô, tế bào, cơ quan, hệ cơ quan, cơ thể|Tế bào, cơ quan, mô, hệ cơ quan, cơ thể|Tế bào, mô, hệ cơ quan, cơ quan, cơ thể
+: Tế bào hợp thành mô, mô hợp thành cơ quan, cơ quan hợp thành hệ cơ quan, rồi thành cơ thể.
+Q2 s Tập hợp các tế bào giống nhau cùng thực hiện một chức năng được gọi là gì?
+= mô
+: Đó là định nghĩa của mô.
+Q3 m Cây xanh có hai hệ cơ quan chính là gì?
+~ Hệ chồi và hệ rễ|Hệ lá và hệ hoa|Hệ thân và hệ quả|Hệ rễ và hệ hoa
+: Hệ rễ nằm dưới đất; hệ chồi gồm thân, lá, hoa, quả.
+Q3 m Vì sao bệnh ở tim có thể khiến cả cơ thể mệt mỏi?
+~ Các cơ quan phối hợp với nhau trong một cơ thể thống nhất|Tim là cơ quan duy nhất hoạt động|Tim chứa mọi loại tế bào|Tim nằm gần phổi
+: Tim bơm máu mang chất dinh dưỡng và oxygen đến mọi cơ quan; tim yếu thì các cơ quan khác cũng bị ảnh hưởng.
+Q3 e So sánh cơ thể đơn bào và cơ thể đa bào, mỗi loại cho hai ví dụ.
++ Nêu số lượng tế bào khác nhau :: một tế bào,nhiều tế bào
++ Nêu cách thực hiện chức năng sống :: chức năng,nhiệm vụ,phối hợp
++ Nêu ví dụ đúng cho hai loại :: trùng,vi khuẩn,nấm men,cây,con
+: Cơ thể đơn bào có một tế bào, tế bào đó làm mọi chức năng sống; ví dụ trùng roi, vi khuẩn. // Cơ thể đa bào có nhiều tế bào, các loại tế bào làm nhiệm vụ khác nhau và phối hợp; ví dụ cây lúa, con cá.
+Q4 h Vẽ sơ đồ các cấp độ tổ chức của cơ thể đa bào và lấy ví dụ cho từng cấp ở hệ tiêu hóa.
++ Sơ đồ đủ năm cấp theo đúng thứ tự
++ Ví dụ từng cấp phù hợp với hệ tiêu hóa
++ Trình bày rõ ràng, có mũi tên
+: Tế bào biểu mô ruột → mô biểu bì → ruột non → hệ tiêu hóa → cơ thể người.
+Q4 m Dạ dày co bóp được, tiết ra dịch vị và được lót bằng lớp tế bào bao phủ. Điều này chứng tỏ dạ dày thuộc cấp độ tổ chức nào và vì sao?
+~ Cơ quan, vì gồm nhiều loại mô cùng thực hiện một chức năng|Mô, vì gồm các tế bào giống hệt nhau|Hệ cơ quan, vì tự làm trọn việc tiêu hóa|Tế bào, vì có thể tiết dịch
+: Co bóp là nhờ mô cơ, lót và tiết dịch là nhờ mô biểu bì. // Nhiều mô phối hợp làm một chức năng tạo thành cơ quan. Hệ tiêu hóa còn cần miệng, ruột, gan và các cơ quan khác.
+
+# s6-05|Phân loại thế giới sống|Bậc phân loại, năm giới sinh vật, tên khoa học, khóa lưỡng phân|Đa dạng sinh vật|30
+> Thư viện hàng nghìn cuốn sách vẫn tìm được nhanh vì sách được xếp theo loại. Trái Đất có hàng triệu loài sinh vật, nhà khoa học cũng phải sắp xếp chúng.
+## Vì sao cần phân loại|Tree_Life_Prokarytes
+Phân loại thế giới sống là sắp xếp sinh vật vào các nhóm dựa trên những đặc điểm giống và khác nhau. Nhờ phân loại, ta gọi đúng tên, tìm và nghiên cứu sinh vật dễ dàng hơn, và thấy được mối quan hệ họ hàng giữa chúng.
+## Các bậc phân loại|cat
+Từ nhỏ đến lớn, các bậc phân loại là: loài, chi, họ, bộ, lớp, ngành, giới. Loài là bậc nhỏ nhất. Các loài cùng một chi có nhiều đặc điểm giống nhau hơn các loài chỉ cùng họ.
+## Tên gọi của loài|tiger_mosquito
+Tên khoa học của một loài gồm hai phần viết nghiêng: phần đầu là tên chi, viết hoa chữ cái đầu; phần sau là tên loài, viết thường. Ví dụ người là Homo sapiens. Tên địa phương có thể khác nhau ở mỗi vùng, nhưng tên khoa học thì cả thế giới dùng chung.
+## Năm giới sinh vật|Eukaryota_cells
+Giới Khởi sinh gồm sinh vật nhân sơ như vi khuẩn. Giới Nguyên sinh gồm phần lớn sinh vật đơn bào nhân thực như trùng roi, tảo. Giới Nấm có tế bào nhân thực, sống dị dưỡng. Giới Thực vật có khả năng quang hợp, sống tự dưỡng. Giới Động vật đa bào, dị dưỡng và di chuyển được.
+## Khóa lưỡng phân|beetles
+Khóa lưỡng phân là cách phân loại bằng cách mỗi lần chia một nhóm thành hai nhóm có đặc điểm đối lập nhau, cứ như thế đến khi mỗi nhóm chỉ còn một sinh vật.
+* Loài = Bậc phân loại nhỏ nhất trong thế giới sống
+* Chi = Bậc phân loại ngay trên loài, là phần đầu trong tên khoa học
+* Khóa lưỡng phân = Cách phân loại chia dần một nhóm thành hai nhóm có đặc điểm đối lập
+* Giới Khởi sinh = Giới gồm các sinh vật có tế bào nhân sơ, ví dụ vi khuẩn
+* Giới Nấm = Giới gồm sinh vật nhân thực, dị dưỡng, sinh sản chủ yếu bằng bào tử, không có diệp lục
+! Tên khoa học viết là homo Sapiens || Viết đúng là Homo sapiens: tên chi viết hoa chữ đầu, tên loài viết thường
+! Cá voi thuộc lớp Cá vì sống dưới nước || Cá voi thuộc lớp Động vật có vú vì nuôi con bằng sữa và thở bằng phổi
+? Dùng khóa lưỡng phân || Phân loại bốn con: chim bồ câu, cá chép, mèo, cá voi bằng khóa lưỡng phân.
+- Bước 1: có lông vũ là chim bồ câu; không có lông vũ thì sang bước 2.
+- Bước 2: thở bằng mang là cá chép; thở bằng phổi thì sang bước 3.
+- Bước 3: có bốn chân là mèo; không có chân mà có vây là cá voi.
+=> Ba bước chia tách được cả bốn con vật
+Q1 m Bậc phân loại nhỏ nhất là gì?
+~ Loài|Chi|Họ|Giới
+: Thứ tự từ nhỏ đến lớn: loài, chi, họ, bộ, lớp, ngành, giới.
+Q1 m Vi khuẩn thuộc giới nào?
+~ Khởi sinh|Nguyên sinh|Nấm|Thực vật
+: Vi khuẩn có tế bào nhân sơ nên thuộc giới Khởi sinh.
+Q2 s Trong tên khoa học Oryza sativa của cây lúa, từ nào là tên chi?
+= Oryza
+: Phần đầu, viết hoa chữ cái đầu, là tên chi. // Vậy tên chi là Oryza.
+Q2 m Giới Thực vật khác giới Nấm ở điểm quan trọng nào?
+~ Thực vật tự dưỡng nhờ quang hợp|Thực vật có tế bào nhân thực|Thực vật có tế bào|Thực vật sống trên cạn
+: Cả hai đều nhân thực, nhưng nấm không có diệp lục nên không quang hợp được.
+Q3 m Hai loài cùng chi thì chắc chắn chúng cũng cùng bậc nào?
+~ Cùng họ|Cùng loài|Cùng tên địa phương|Cùng nơi sống
+: Chi nằm trong họ, nên cùng chi thì chắc chắn cùng họ, bộ, lớp, ngành và giới.
+Q3 m Để xây dựng khóa lưỡng phân, ở mỗi bước ta cần chọn đặc điểm như thế nào?
+~ Hai đặc điểm đối lập nhau|Ba đặc điểm bất kì|Đặc điểm giống nhau ở mọi sinh vật|Đặc điểm hay thay đổi theo ngày
+: Lưỡng phân nghĩa là chia hai, nên mỗi bước cần một cặp đặc điểm đối lập.
+Q3 e Vì sao các nhà khoa học cần dùng tên khoa học thay vì chỉ dùng tên địa phương?
++ Nêu tên địa phương khác nhau tùy vùng, tùy nước :: khác nhau,mỗi vùng,vùng miền,mỗi nơi,nhiều tên
++ Nêu tên khoa học thống nhất trên toàn thế giới :: thống nhất,thế giới,chung
++ Nêu lợi ích tránh nhầm lẫn khi trao đổi, nghiên cứu :: nhầm,nghiên cứu,trao đổi
+: Một loài có thể có nhiều tên địa phương, ví dụ quả dứa còn gọi là khóm, thơm. // Tên khoa học được dùng thống nhất trên toàn thế giới. // Nhờ vậy các nhà khoa học trao đổi và nghiên cứu không bị nhầm lẫn.
+Q4 h Vẽ sơ đồ khóa lưỡng phân để phân loại: cây rêu, cây dương xỉ, cây thông, cây lúa.
++ Bước đầu tách được cây rêu nhờ không có mạch dẫn
++ Tách được dương xỉ không có hạt, thông hạt trần, lúa có hoa
++ Mỗi bước chỉ chia thành hai nhánh đối lập
+: Không có mạch dẫn: rêu. Có mạch dẫn thì xét hạt: không có hạt là dương xỉ. Có hạt thì xét hoa: không có hoa là thông, có hoa là lúa.
+Q4 m Loài P và Q cùng chi. Loài R cùng họ với P nhưng khác chi. Nhận xét nào chắc chắn đúng?
+~ Q và R cùng họ|Q và R cùng chi|Q và R khác bộ|P và R cùng loài
+: P và Q cùng chi thì cũng cùng họ. // R cùng họ với P nên R cũng cùng họ với Q. Cùng họ thì cùng bộ, và R khác chi với P nên không thể cùng chi với Q.
+
+# s6-06|Virus và vi khuẩn|Cấu tạo, vai trò, bệnh và cách phòng tránh|Đa dạng sinh vật|30
+> Trong một thìa sữa chua có hàng tỉ vi khuẩn mà lại tốt cho sức khỏe. Còn một hạt virus cúm bé hơn nghìn lần có thể khiến ta nằm liệt giường.
+## Virus|influenza-virus
+Virus chưa có cấu tạo tế bào, chỉ gồm hai phần chính là vỏ protein và lõi là vật chất di truyền; một số virus có thêm lớp vỏ ngoài. Virus rất nhỏ, chỉ thấy được dưới kính hiển vi điện tử. Virus có dạng xoắn, dạng hình khối và dạng hỗn hợp. Virus chỉ nhân lên được khi ở trong tế bào sống của sinh vật khác.
+## Bệnh do virus|Vaccine_bottle
+Virus gây nhiều bệnh như cúm, sởi, thủy đậu, sốt xuất huyết, COVID-19, dại. Cách phòng tốt nhất là tiêm vaccine, rửa tay, đeo khẩu trang, diệt muỗi và loăng quăng. Thuốc kháng sinh không có tác dụng với virus.
+## Vi khuẩn|bacterium-interior
+Vi khuẩn là sinh vật đơn bào nhân sơ, có kích thước rất nhỏ. Vi khuẩn có hình cầu, hình que, hình xoắn, hình dấu phẩy. Chúng sống ở khắp nơi: đất, nước, không khí, trong cơ thể sinh vật.
+## Vai trò của vi khuẩn|petri-dish-with-bacteria-yellow
+Vi khuẩn phân giải xác sinh vật thành chất khoáng cho cây. Con người dùng vi khuẩn lactic để làm sữa chua, muối dưa. Một số vi khuẩn làm hỏng thức ăn hoặc gây bệnh như lao, tiêu chảy, uốn ván. Bệnh do vi khuẩn được chữa bằng kháng sinh theo đơn của bác sĩ.
+* Virus = Dạng sống chưa có cấu tạo tế bào, chỉ nhân lên trong tế bào sống
+* Vi khuẩn = Sinh vật đơn bào có tế bào nhân sơ
+* Vaccine = Chế phẩm giúp cơ thể tạo miễn dịch chủ động để phòng bệnh
+* Kháng sinh = Thuốc dùng để điều trị bệnh do vi khuẩn, không có tác dụng với virus
+* Vi khuẩn lactic = Vi khuẩn dùng để làm sữa chua và muối dưa
+! Bị cúm thì uống kháng sinh cho nhanh khỏi || Cúm do virus gây ra, kháng sinh không diệt được virus và dùng bừa bãi còn làm vi khuẩn kháng thuốc
+! Mọi vi khuẩn đều có hại || Phần lớn vi khuẩn không gây hại, nhiều loài có ích như vi khuẩn lactic
+? Phân biệt virus và vi khuẩn || Bạn Bình nói virus là vi khuẩn cỡ nhỏ. Đúng hay sai?
+- Vi khuẩn có cấu tạo tế bào nhân sơ, tự sống và tự sinh sản được.
+- Virus không có cấu tạo tế bào, chỉ nhân lên trong tế bào sống.
+=> Sai, virus và vi khuẩn là hai dạng khác hẳn nhau
+Q1 m Virus gồm hai thành phần chính nào?
+~ Vỏ protein và lõi vật chất di truyền|Màng tế bào và nhân|Thành tế bào và lục lạp|Chất tế bào và vùng nhân
+: Virus chưa có cấu tạo tế bào, chỉ có vỏ protein bọc lấy vật chất di truyền.
+Q1 m Vi khuẩn nào được dùng làm sữa chua?
+~ Vi khuẩn lactic|Vi khuẩn lao|Vi khuẩn uốn ván|Vi khuẩn tả
+: Vi khuẩn lactic biến đường trong sữa thành acid lactic làm sữa đông và có vị chua.
+Q2 m Bệnh nào sau đây do virus gây ra?
+~ Sởi|Lao phổi|Uốn ván|Tả
+: Sởi do virus; lao, uốn ván và tả đều do vi khuẩn.
+Q2 s Chế phẩm được tiêm để cơ thể tạo miễn dịch, phòng bệnh trước khi mắc gọi là gì?
+= vaccine;vắc xin;vacxin;vắc-xin
+: Đó là vaccine, còn viết là vắc xin.
+Q3 m Vì sao không nên tự ý mua kháng sinh khi bị cảm cúm?
+~ Kháng sinh không diệt được virus và dễ gây kháng thuốc|Kháng sinh làm virus mạnh lên|Kháng sinh chỉ dùng cho động vật|Kháng sinh có vị đắng
+: Cúm do virus. Dùng kháng sinh sai không khỏi bệnh mà còn làm vi khuẩn trong cơ thể quen thuốc.
+Q3 m Vì sao thức ăn để tủ lạnh lâu hỏng hơn để ngoài?
+~ Nhiệt độ thấp làm vi khuẩn sinh sản chậm|Tủ lạnh diệt hết vi khuẩn|Tủ lạnh không có không khí|Vi khuẩn chỉ sống ngoài nắng
+: Vi khuẩn không chết hết trong tủ lạnh, nhưng lạnh làm chúng hoạt động và sinh sản rất chậm.
+Q3 e Hãy nêu ba việc em có thể làm để phòng bệnh sốt xuất huyết và giải thích.
++ Diệt muỗi, loăng quăng hoặc dọn nước đọng :: muỗi,loăng quăng,lăng quăng,bọ gậy,nước đọng
++ Tránh muỗi đốt: ngủ màn, mặc áo dài tay :: ngủ màn,ngủ mùng,áo dài,muỗi đốt,xịt
++ Giải thích được muỗi vằn truyền virus :: truyền,virus,trung gian
+: Đổ bỏ nước đọng, đậy kín lu nước để muỗi không đẻ trứng. // Ngủ màn, mặc áo dài tay để tránh muỗi đốt. // Vì virus gây bệnh truyền từ người này sang người khác qua muỗi vằn, bớt muỗi là cắt đường lây.
+Q4 s Trong điều kiện tốt, một vi khuẩn cứ 20 phút phân đôi một lần. Sau 2 giờ từ 1 vi khuẩn có bao nhiêu vi khuẩn?
+= 64
+: 2 giờ = 120 phút, số lần phân đôi là 120 : 20 = 6. // Số vi khuẩn là 2 mũ 6 = 64.
+Q4 m Bạn An bị cảm cúm do virus và định tự uống thuốc kháng sinh còn thừa. Lời khuyên nào đúng nhất?
+~ Không nên, vì kháng sinh không diệt được virus và dùng bừa bãi làm vi khuẩn dễ kháng thuốc|Nên uống, vì kháng sinh diệt mọi mầm bệnh|Nên uống nửa liều cho an toàn|Không nên, vì kháng sinh chỉ diệt được nấm
+: Kháng sinh tác động lên vi khuẩn, không có tác dụng với virus cúm. // Dùng sai còn tạo điều kiện cho vi khuẩn kháng thuốc. An nên nghỉ ngơi, uống đủ nước và đi khám khi bệnh nặng.
+
+# s6-07|Nguyên sinh vật và nấm|Sự đa dạng, vai trò và tác hại|Đa dạng sinh vật|30
+> Cục mốc xanh trên bánh mì để quên và đĩa nấm rơm xào thơm phức đều thuộc cùng một giới. Còn trùng sốt rét chỉ một tế bào mà mỗi năm làm hàng trăm triệu người mắc bệnh.
+## Nguyên sinh vật|Hexamastix
+Nguyên sinh vật là nhóm sinh vật có tế bào nhân thực, phần lớn là đơn bào, kích thước hiển vi. Chúng sống ở nước, đất ẩm hoặc trong cơ thể sinh vật khác. Đại diện: trùng roi, trùng giày, trùng biến hình, tảo lục, tảo silic.
+Tảo và trùng roi xanh có diệp lục nên quang hợp được, cung cấp oxygen và thức ăn cho động vật dưới nước.
+## Nguyên sinh vật gây bệnh|plasmodium-ring
+Trùng sốt rét kí sinh trong hồng cầu, truyền qua muỗi Anopheles, gây sốt cao, rét run. Trùng kiết lị gây đau bụng, đi ngoài ra máu, lây qua ăn uống. Phòng bệnh bằng cách diệt muỗi, ngủ màn, ăn chín uống sôi, rửa tay sạch.
+## Nấm|Yeast
+Nấm có tế bào nhân thực, có thể đơn bào như nấm men, hoặc đa bào như nấm rơm, nấm mốc. Nấm không có diệp lục nên không tự tạo chất hữu cơ, phải lấy từ môi trường, gọi là dị dưỡng. Nấm sinh sản chủ yếu bằng bào tử.
+Nấm rơm có mũ nấm, phiến nấm mang bào tử, cuống nấm và sợi nấm. Sợi nấm là phần hút chất dinh dưỡng.
+## Vai trò và tác hại của nấm|Mycelium
+Nấm phân giải xác sinh vật làm sạch môi trường, làm thức ăn như nấm hương, nấm rơm; nấm men dùng làm bánh mì, rượu bia; mốc xanh Penicillium dùng sản xuất kháng sinh penicillin. Một số nấm gây hại: nấm gây bệnh lang ben, hắc lào, mốc làm hỏng đồ dùng, nấm độc có thể gây chết người.
+* Nguyên sinh vật = Nhóm sinh vật nhân thực, phần lớn đơn bào, kích thước hiển vi
+* Trùng sốt rét = Nguyên sinh vật kí sinh trong hồng cầu người, truyền qua muỗi Anopheles
+* Nấm men = Nấm đơn bào dùng làm nở bột bánh mì và lên men rượu
+* Bào tử nấm = Tế bào sinh sản của nấm, phát tán và mọc thành nấm mới
+* Dị dưỡng = Kiểu sống phải lấy chất hữu cơ có sẵn từ môi trường
+! Nấm là thực vật vì mọc từ đất || Nấm không có diệp lục, không quang hợp được nên được xếp vào giới riêng là giới Nấm
+! Nấm có màu sắc đẹp thì ăn được || Nhiều nấm sặc sỡ rất độc, chỉ ăn nấm biết rõ nguồn gốc
+? Giải thích hiện tượng || Vì sao thêm men vào bột mì rồi ủ ấm thì bột nở to?
+- Men là nấm men, chúng phân giải đường trong bột để lấy năng lượng.
+- Quá trình này tạo khí carbon dioxide, khí bị giữ lại trong bột làm bột phồng lên.
+=> Bột nở nhờ khí carbon dioxide do nấm men tạo ra
+Q1 m Sinh vật nào sau đây là nguyên sinh vật?
+~ Trùng roi|Nấm rơm|Vi khuẩn lactic|Rêu
+: Trùng roi là sinh vật đơn bào nhân thực, thuộc giới Nguyên sinh.
+Q1 m Bệnh sốt rét lây truyền qua con vật nào?
+~ Muỗi Anopheles|Ruồi nhà|Chuột|Gián
+: Muỗi Anopheles cái mang trùng sốt rét từ người bệnh sang người lành.
+Q2 m Vì sao nấm phải sống dị dưỡng?
+~ Vì không có diệp lục để quang hợp|Vì không có nhân|Vì không có thành tế bào|Vì không cần chất hữu cơ
+: Không có diệp lục nên nấm không tự tổng hợp được chất hữu cơ.
+Q2 s Nấm sinh sản chủ yếu bằng gì?
+= bào tử
+: Phiến nấm chứa rất nhiều bào tử, bào tử rơi vào nơi thuận lợi sẽ mọc thành nấm mới.
+Q3 m Quần áo ẩm để lâu bị mốc. Cách nào ngăn mốc tốt nhất?
+~ Phơi khô, để nơi thoáng|Gấp kín cho vào túi nilon khi còn ẩm|Để nơi tối và ấm|Vẩy thêm nước
+: Nấm mốc phát triển mạnh ở nơi ấm và ẩm, nên giữ khô thoáng là cách ngăn mốc tốt nhất.
+Q3 m Kháng sinh penicillin được chiết từ sinh vật nào?
+~ Nấm mốc xanh Penicillium|Nấm men|Nấm hương|Tảo lục
+: Năm 1928 Alexander Fleming phát hiện mốc xanh Penicillium tiết chất diệt vi khuẩn.
+Q3 e Hãy nêu hai lợi ích và hai tác hại của nấm đối với con người.
++ Nêu lợi ích làm thức ăn, bánh mì, rượu hoặc thuốc :: thức ăn,bánh mì,thuốc,kháng sinh,rượu,phân giải
++ Nêu tác hại gây bệnh ngoài da hoặc ngộ độc :: bệnh,ngộ độc,độc,hắc lào,lang ben
++ Nêu thêm tác hại làm hỏng thức ăn, đồ dùng :: hỏng,mốc
+: Lợi ích: làm thức ăn như nấm rơm, nấm hương; nấm men làm bánh mì, rượu bia; mốc xanh làm thuốc kháng sinh; phân giải xác sinh vật. // Tác hại: gây bệnh hắc lào, lang ben; nấm độc gây ngộ độc; mốc làm hỏng thức ăn, quần áo.
+Q4 h Vẽ cây nấm rơm và ghi chú: mũ nấm, phiến nấm, cuống nấm, sợi nấm.
++ Vẽ đúng phiến nấm nằm dưới mũ nấm
++ Sợi nấm nằm ở gốc
++ Ghi chú đúng đủ bốn phần
+: Mũ nấm ở trên, phiến nấm là các lá mỏng dưới mũ, cuống nâng mũ, sợi nấm tỏa ra ở gốc.
+Q4 m Bốn lát bánh mì giống nhau: lát 1 ẩm, để 28 °C; lát 2 sấy khô, để 28 °C; lát 3 ẩm, để tủ lạnh 4 °C; lát 4 sấy khô, để tủ lạnh 4 °C. Muốn biết độ ẩm có ảnh hưởng đến nấm mốc không, cần so sánh hai lát nào?
+~ Lát 1 và lát 2|Lát 1 và lát 3|Lát 1 và lát 4|Lát 2 và lát 3
+: Muốn xét độ ẩm thì chỉ độ ẩm được khác nhau, nhiệt độ phải giống nhau. // Lát 1 và lát 2 cùng ở 28 °C, chỉ khác độ ẩm nên so sánh được.
+
+# s6-08|Thực vật|Các nhóm thực vật và vai trò với môi trường, đời sống|Đa dạng sinh vật|30
+> Từ lớp rêu mỏng trên tường đến cây chò cao mấy chục mét, tất cả đều là thực vật. Chúng khác nhau ở đâu và vì sao ta không thể sống thiếu chúng?
+## Rêu|earthmoss_adult_gametophore
+Rêu là thực vật không có mạch dẫn, chưa có rễ thật, thân và lá đơn giản, sinh sản bằng bào tử. Vì không có mạch dẫn để vận chuyển nước nên rêu nhỏ bé và chỉ sống nơi ẩm ướt.
+## Dương xỉ|duong-xi
+Dương xỉ đã có rễ, thân, lá thật và có mạch dẫn. Lá non cuộn tròn ở đầu. Dương xỉ không có hoa, sinh sản bằng bào tử nằm trong các túi bào tử ở mặt dưới lá già.
+## Hạt trần|Ginkgo
+Hạt trần như thông, vạn tuế, bạch quả có mạch dẫn phát triển, chưa có hoa và quả. Cơ quan sinh sản là nón, hạt nằm lộ trên lá noãn nên gọi là hạt trần.
+## Hạt kín|flower_of_Dioscorea_tokoro
+Hạt kín là nhóm đa dạng nhất, có hoa, quả và hạt. Hạt được bảo vệ kín trong quả. Rễ, thân, lá biến đổi rất đa dạng, thích nghi với nhiều môi trường. Ví dụ: lúa, cam, đậu, sen.
+## Vai trò của thực vật|cabbage
+Thực vật điều hòa khí hậu, cung cấp oxygen, hấp thụ carbon dioxide, giữ đất, chống xói mòn, là thức ăn và nơi ở của động vật. Với con người, thực vật cho lương thực, gỗ, thuốc. Trồng và bảo vệ rừng là bảo vệ cuộc sống của chính ta.
+* Rêu = Thực vật không có mạch dẫn, sinh sản bằng bào tử, sống nơi ẩm ướt
+* Dương xỉ = Thực vật có mạch dẫn, không có hạt, bào tử nằm ở mặt dưới lá
+* Thực vật hạt trần = Thực vật có mạch dẫn, có hạt nằm lộ trên lá noãn, chưa có hoa
+* Thực vật hạt kín = Thực vật có hoa, hạt được bảo vệ trong quả
+* Mạch dẫn = Hệ thống ống vận chuyển nước và các chất trong cây
+! Quả thông là một loại quả || Đó là nón thông. Thông là cây hạt trần nên không có hoa và quả thật
+! Dương xỉ có hạt ở mặt dưới lá || Các chấm nâu ở mặt dưới lá là túi bào tử, không phải hạt
+? Xếp nhóm thực vật || Một cây có rễ thật, mạch dẫn, không có hoa, mặt dưới lá có nhiều chấm nâu. Cây thuộc nhóm nào?
+- Có mạch dẫn nên không phải rêu.
+- Không có hoa, chấm nâu dưới lá là túi bào tử nên không phải cây có hạt.
+=> Cây thuộc nhóm dương xỉ
+Q1 m Nhóm thực vật nào không có mạch dẫn?
+~ Rêu|Dương xỉ|Hạt trần|Hạt kín
+: Rêu chưa có mạch dẫn nên chỉ sống nơi ẩm và rất nhỏ.
+Q1 m Cây nào sau đây thuộc nhóm hạt kín?
+~ Cây cam|Cây thông|Cây vạn tuế|Cây dương xỉ
+: Cam có hoa, hạt nằm trong quả nên là cây hạt kín.
+Q2 m Cơ quan sinh sản của cây thông là gì?
+~ Nón|Hoa|Quả|Túi bào tử dưới lá
+: Thông thuộc hạt trần, có nón đực và nón cái.
+Q2 s Dương xỉ sinh sản bằng gì?
+= bào tử
+: Bào tử nằm trong túi bào tử ở mặt dưới lá già.
+Q3 m Vì sao rêu không thể mọc cao như cây xoài?
+~ Rêu không có mạch dẫn để đưa nước lên cao|Rêu không quang hợp|Rêu không có tế bào|Rêu chỉ sống một ngày
+: Không có mạch dẫn, nước chỉ thấm từ tế bào này sang tế bào khác nên cây không thể cao.
+Q3 m Trồng cây ven đồi giúp hạn chế lũ lụt và sạt lở chủ yếu nhờ đâu?
+~ Rễ giữ đất, tán lá cản nước mưa|Lá thải nhiều carbon dioxide|Hoa thu hút côn trùng|Quả rụng làm nặng đất
+: Tán lá làm giảm lực nước mưa, rễ giữ đất và giúp nước ngấm xuống.
+Q3 e Vì sao nói trồng nhiều cây xanh làm không khí trong lành hơn?
++ Nêu cây hấp thụ carbon dioxide và thải oxygen khi quang hợp :: carbon dioxide,co2,oxygen,oxi,quang hợp
++ Nêu lá cây cản bụi, diệt vi khuẩn :: bụi,vi khuẩn
++ Nêu cây làm mát, tăng độ ẩm :: mát,độ ẩm,nhiệt độ,hơi nước
+: Khi quang hợp, cây lấy carbon dioxide và thải oxygen. // Lá cây giữ bụi, một số cây tiết chất diệt vi khuẩn. // Cây thoát hơi nước và che bóng nên không khí mát và ẩm hơn.
+Q4 h Vẽ sơ đồ phân loại bốn nhóm thực vật theo ba đặc điểm: mạch dẫn, hạt, hoa. Mỗi nhóm cho một ví dụ.
++ Tách rêu bằng đặc điểm không có mạch dẫn
++ Tách dương xỉ, hạt trần, hạt kín bằng hạt và hoa
++ Ví dụ mỗi nhóm đúng
+: Không mạch dẫn: rêu (rêu tường). Có mạch, không hạt: dương xỉ (cây rau bợ). Có hạt, không hoa: hạt trần (thông). Có hạt, có hoa: hạt kín (lúa).
+Q4 m Một cây có rễ, thân, lá thật, có mạch dẫn, mang hạt nằm lộ trên lá noãn và không có hoa. Cây đó thuộc nhóm nào?
+~ Hạt trần|Hạt kín|Dương xỉ|Rêu
+: Có hạt nên loại rêu và dương xỉ. // Hạt nằm lộ, không có hoa và quả nên là cây hạt trần, ví dụ cây thông.
+
+# s6-09|Động vật|Động vật không xương sống và có xương sống|Đa dạng sinh vật|35
+> Hơn một triệu rưỡi loài động vật đã được đặt tên, và hơn chín phần mười trong số đó không có xương sống.
+## Động vật không xương sống|Moon_jellyfish
+Động vật không xương sống không có xương sống trong cơ thể. Ruột khoang có cơ thể đối xứng tỏa tròn, có tua miệng, như sứa, thủy tức, san hô. Giun có cơ thể dài, mềm, như giun đất, giun đũa, sán lá gan.
+Thân mềm có cơ thể mềm, thường có vỏ đá vôi, như ốc, trai, mực. Chân khớp có bộ xương ngoài bằng chitin, chân phân đốt có khớp, như tôm, nhện, châu chấu; đây là ngành đông loài nhất.
+## Cá và lưỡng cư|Common_carp
+Động vật có xương sống gồm cá, lưỡng cư, bò sát, chim và động vật có vú. Cá sống dưới nước, thở bằng mang, di chuyển bằng vây. Lưỡng cư như ếch có da trần, ẩm ướt, sống cả ở nước và cạn; ấu trùng nòng nọc thở bằng mang, con trưởng thành thở bằng da và phổi.
+## Bò sát và chim|lizard_reptile_anole
+Bò sát như thằn lằn, rắn, rùa có da khô, phủ vảy sừng, thở bằng phổi, đẻ trứng có vỏ. Chim có lông vũ, chi trước biến thành cánh, có mỏ sừng, đẻ trứng có vỏ đá vôi. Phần lớn chim biết bay, trừ một số loài như đà điểu, chim cánh cụt.
+## Động vật có vú|horse
+Động vật có vú có lông mao, có răng, phần lớn đẻ con và nuôi con bằng sữa mẹ. Ví dụ: thỏ, bò, dơi, cá heo, con người.
+## Vai trò của động vật|western_honey_bee
+Động vật cho ta thức ăn, sức kéo, da, lông; thụ phấn cho cây, phát tán hạt, bảo vệ an ninh, làm bạn với con người. Một số gây hại như giun sán kí sinh, muỗi truyền bệnh, ốc bươu vàng phá lúa.
+* Ruột khoang = Nhóm động vật có cơ thể đối xứng tỏa tròn, có tua miệng, ví dụ sứa
+* Chân khớp = Nhóm động vật có xương ngoài bằng chitin, chân phân đốt có khớp
+* Thân mềm = Nhóm động vật cơ thể mềm, thường có vỏ đá vôi bao bọc
+* Lưỡng cư = Nhóm động vật có da trần ẩm ướt, sống cả ở nước và ở cạn
+* Bò sát = Nhóm động vật có da khô phủ vảy sừng, thở bằng phổi
+* Động vật có vú = Nhóm động vật có lông mao, nuôi con bằng sữa mẹ
+! Dơi biết bay nên là chim || Dơi là động vật có vú vì có lông mao, đẻ con và nuôi con bằng sữa
+! Nhện là côn trùng || Côn trùng có 6 chân, nhện có 8 chân; cả hai đều thuộc ngành Chân khớp
+? Xếp nhóm động vật || Xếp các con sau vào đúng nhóm: cá heo, ếch, rắn, tôm, giun đất.
+- Có xương sống: cá heo (có vú), ếch (lưỡng cư), rắn (bò sát).
+- Không xương sống: tôm (chân khớp), giun đất (giun).
+=> Ba con có xương sống, hai con không xương sống
+Q1 m Con vật nào là động vật không xương sống?
+~ Tôm|Cá chép|Ếch|Thằn lằn
+: Tôm thuộc ngành Chân khớp, có vỏ chitin bên ngoài và không có xương sống.
+Q1 m Đặc điểm nào chỉ có ở động vật có vú?
+~ Nuôi con bằng sữa mẹ|Đẻ trứng|Thở bằng phổi|Có xương sống
+: Tuyến sữa là đặc điểm riêng của động vật có vú.
+Q2 m Cá heo thuộc nhóm nào?
+~ Động vật có vú|Cá|Lưỡng cư|Bò sát
+: Cá heo thở bằng phổi, đẻ con và nuôi con bằng sữa.
+Q2 s Côn trùng như châu chấu có bao nhiêu chân?
+= 6;sáu
+: Côn trùng có 3 đôi chân, tức 6 chân.
+Q3 m Vì sao ếch thường sống nơi ẩm ướt?
+~ Ếch thở một phần qua da nên da phải luôn ẩm|Ếch không có phổi|Ếch chỉ ăn cá|Ếch có vảy sừng
+: Da ẩm mới trao đổi khí được. Da khô thì ếch thiếu oxygen và chết.
+Q3 m Biện pháp nào giúp phòng giun đũa kí sinh ở người?
+~ Rửa tay trước khi ăn, ăn chín uống sôi, tẩy giun định kì|Uống nhiều nước ngọt|Ngủ màn|Tiêm vaccine cúm
+: Trứng giun đũa vào cơ thể qua đường ăn uống, nên giữ vệ sinh ăn uống và tẩy giun 6 tháng một lần.
+Q3 e Hãy lập luận để chứng minh chim cánh cụt là chim dù không biết bay.
++ Nêu có lông vũ :: lông vũ
++ Nêu có mỏ, cánh hoặc chi trước biến đổi :: mỏ,cánh,chi trước
++ Nêu đẻ trứng có vỏ cứng :: trứng
+: Chim cánh cụt có lông vũ bao phủ, là đặc điểm riêng của chim. // Nó có mỏ sừng, chi trước là cánh đã biến đổi thành mái chèo để bơi. // Nó đẻ trứng có vỏ đá vôi. Biết bay không phải điều kiện bắt buộc để là chim.
+Q4 h Vẽ sơ đồ tư duy phân loại động vật, có đủ 4 nhóm không xương sống và 5 nhóm có xương sống, mỗi nhóm một ví dụ.
++ Đủ 4 nhóm không xương sống
++ Đủ 5 nhóm có xương sống
++ Ví dụ đúng cho từng nhóm
+: Không xương sống: ruột khoang (sứa), giun (giun đất), thân mềm (ốc), chân khớp (tôm). Có xương sống: cá (cá chép), lưỡng cư (ếch), bò sát (rắn), chim (bồ câu), động vật có vú (thỏ).
+Q4 m Một động vật sống ở biển, có vây, thở bằng phổi, đẻ con và nuôi con bằng sữa. Vì sao xếp nó vào lớp Thú mà không xếp vào nhóm Cá?
+~ Vì nó thở bằng phổi và nuôi con bằng sữa, vây chỉ là đặc điểm thích nghi với bơi lội|Vì nó có kích thước lớn hơn cá|Vì nó sống ở nước mặn|Vì nó có xương sống còn cá thì không
+: Nuôi con bằng sữa là đặc điểm riêng của lớp Thú. // Vây và thân hình thoi giúp bơi, có thể gặp ở nhiều nhóm sống dưới nước. Cá cũng có xương sống nên lí do cuối sai.
+
+# s6-10|Đa dạng sinh học|Sự phong phú của sinh vật và cách bảo vệ|Đa dạng sinh vật|25
+> Việt Nam là một trong những nước giàu loài sinh vật nhất thế giới. Nhưng tê giác một sừng ở nước ta đã tuyệt chủng, con cuối cùng chết năm 2010.
+## Đa dạng sinh học là gì|anemone_with_zooxanthellae
+Đa dạng sinh học là sự phong phú về số lượng loài, số cá thể trong mỗi loài và môi trường sống. Rừng mưa nhiệt đới và rạn san hô có đa dạng sinh học rất cao. Hoang mạc và vùng cực có ít loài vì điều kiện sống khắc nghiệt.
+## Vai trò|honey_bee_hive
+Trong tự nhiên, các loài phụ thuộc lẫn nhau, đa dạng sinh học giữ cho tự nhiên ổn định, bảo vệ đất và nước, điều hòa khí hậu. Với con người, đa dạng sinh học cho lương thực, thuốc, gỗ, cảnh quan du lịch.
+## Nguyên nhân suy giảm|anemone_adult_bleached
+Do con người phá rừng, săn bắt và buôn bán động vật hoang dã, gây ô nhiễm, đưa loài ngoại lai xâm hại vào như ốc bươu vàng, bèo Nhật Bản. Do tự nhiên như cháy rừng, núi lửa, biến đổi khí hậu.
+## Bảo vệ đa dạng sinh học|Teaching_classroom
+Bảo vệ và trồng rừng, lập vườn quốc gia và khu bảo tồn, cấm săn bắt động vật quý hiếm, tuyên truyền cho mọi người, giảm rác thải nhựa. Em có thể không mua sản phẩm từ động vật hoang dã, trồng cây và bỏ rác đúng chỗ.
+* Đa dạng sinh học = Sự phong phú về số lượng loài, số cá thể trong loài và môi trường sống
+* Loài ngoại lai xâm hại = Loài từ nơi khác đến, phát triển mạnh và lấn át loài bản địa
+* Vườn quốc gia = Khu vực được nhà nước bảo vệ để giữ hệ sinh thái và các loài sinh vật
+* Tuyệt chủng = Tình trạng không còn cá thể nào của một loài sống sót
+! Thả con vật lạ ra tự nhiên luôn là việc tốt || Loài ngoại lai như rùa tai đỏ có thể lấn át loài bản địa và gây hại
+! Mất một loài thì không ảnh hưởng gì || Các loài liên hệ với nhau qua thức ăn, mất một loài có thể làm nhiều loài khác suy giảm
+? Phân tích hậu quả || Nếu ong biến mất khỏi một vùng trồng cây ăn quả thì điều gì xảy ra?
+- Ong thụ phấn cho hoa, không có ong nhiều hoa không đậu quả.
+- Ít quả thì động vật ăn quả thiếu thức ăn và con người mất mùa.
+=> Sản lượng quả giảm và nhiều loài khác bị ảnh hưởng theo
+Q1 m Nơi nào có đa dạng sinh học cao nhất?
+~ Rừng mưa nhiệt đới|Hoang mạc|Bắc Cực|Đồng ruộng trồng một loại lúa
+: Rừng mưa nhiệt đới ấm, ẩm quanh năm nên có rất nhiều loài.
+Q1 m Hành động nào góp phần bảo vệ đa dạng sinh học?
+~ Trồng rừng|Săn bắt thú quý|Xả rác xuống biển|Đốt rừng làm rẫy
+: Trồng rừng tạo thêm nơi sống cho sinh vật.
+Q2 m Ốc bươu vàng gây hại ở Việt Nam là ví dụ của điều gì?
+~ Loài ngoại lai xâm hại|Loài quý hiếm|Loài bản địa có ích|Loài đã tuyệt chủng
+: Ốc bươu vàng được nhập từ Nam Mỹ, sinh sản nhanh và phá lúa.
+Q2 m Vì sao hoang mạc có ít loài sinh vật?
+~ Khí hậu khô nóng, khắc nghiệt|Có quá nhiều con người|Có quá nhiều cây|Có nhiều mưa
+: Thiếu nước và nhiệt độ thay đổi lớn nên ít loài sống được.
+Q3 m Vì sao phá rừng đầu nguồn làm giảm đa dạng sinh học cả ở sông suối phía dưới?
+~ Đất bị xói mòn làm đục nước, sinh vật dưới nước bị ảnh hưởng|Cá trên rừng bơi xuống|Nước sông bốc hơi hết ngay|Rừng không liên quan đến sông
+: Không còn rễ giữ đất, mưa cuốn bùn xuống sông làm nước đục, cây thủy sinh và cá suy giảm.
+Q3 s Theo dõi một hồ, năm đầu có 50 loài cá, năm sau chỉ còn 40 loài. Số loài giảm bao nhiêu phần trăm?
+= 20
+: Số loài giảm: 50 - 40 = 10. // Tỉ lệ giảm: 10 : 50 = 0,2 = 20%.
+Q3 e Em hãy đề xuất ba việc học sinh lớp 6 làm được để bảo vệ đa dạng sinh học ở địa phương.
++ Nêu việc trồng hoặc chăm sóc cây, không phá cây :: trồng cây,chăm sóc,cây xanh
++ Nêu việc không săn bắt, mua bán động vật hoang dã :: săn bắt,hoang dã,động vật,chim
++ Nêu việc giảm rác, giữ môi trường hoặc tuyên truyền :: rác,môi trường,tuyên truyền,nhựa
+: Trồng và chăm sóc cây ở trường, ở nhà. // Không bắt chim, không mua bán hay ăn thịt động vật hoang dã. // Bỏ rác đúng chỗ, giảm đồ nhựa và nhắc người thân cùng làm.
+Q4 m Hai khu rừng cùng có 100 cây. Rừng A gồm 5 loài, mỗi loài 20 cây. Rừng B gồm 5 loài, trong đó một loài có 96 cây, bốn loài còn lại mỗi loài 1 cây. Nhận xét nào hợp lí?
+~ Rừng A đa dạng hơn vì số cây phân bố đều giữa các loài|Hai rừng đa dạng như nhau vì cùng 5 loài|Rừng B đa dạng hơn vì có loài chiếm ưu thế|Không so sánh được vì cùng số cây
+: Hai rừng bằng nhau về số loài và tổng số cây. // Ở rừng B gần như chỉ gặp một loài, bốn loài kia rất dễ biến mất. Vì vậy rừng A được coi là đa dạng hơn.
+

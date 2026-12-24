@@ -6,11 +6,16 @@ Dùng đúng thang của bộ Toán: mỗi mục chỉ có 0, 5, 10 hoặc 15 đ
 | 1 | Đáp án đúng | 15 | Đọc lại 357 câu; 41 mẫu tính toán được tính lại độc lập, 200 đề mỗi mẫu. Chưa có giáo viên soát |
 | 2 | Phủ chương trình | 15 | 40 bài lớp 6 đến 9, kiểm thử tự động các ý hay bị sót |
 | 3 | Độ khó | 15 | Bài nào cũng đủ 4 mức |
-| 4 | Chấm bài | 10 | Trắc nghiệm, số, chữ chấm đúng; chép lại đề không được điểm. Tự luận vẫn dựa vào từ khóa, học sinh tự đối chiếu thêm |
-| 5 | Phản hồi, gợi ý | 10 | Gợi ý 3 tầng, trích đúng đoạn bài, chỉ lỗi giữa chừng, sai đơn vị, lẫn khái niệm. Chưa phải phương án sai nào cũng có lời giải thích riêng |
+| 4 | Chấm bài | 10 | Trắc nghiệm, số, chữ chấm đúng. Tự luận: chép lại đề, nói ngược ý hoặc chỉ ghi từ khóa rời đều không được điểm. Vẫn dựa vào từ khóa nên có thể bỏ sót cách diễn đạt lạ hoặc bị câu lập luận sai đánh lừa |
+| 5 | Phản hồi, gợi ý | 15 | Gợi ý 3 tầng cho mọi câu; mọi phương án sai (soạn tay và tự sinh) có lời giải thích riêng, có kiểm thử; câu điền sai được chỉ lỗi đơn vị, dừng giữa chừng, chính tả, lẫn khái niệm. Lỗi số không thuộc dạng quen thì chỉ báo lớn hay nhỏ hơn và bước cần làm lại |
 | 6 | Thích ứng, ôn tập | 15 | Kiểm tra đầu vào, ôn ngắt quãng, có kiểm thử |
 | 7 | An toàn dữ liệu | 15 | Sao lưu, tự khôi phục khi tệp hỏng, giữ dữ liệu khi lên bản mới trên Windows |
 | 8 | Số liệu | 15 | Tổng bằng chi tiết theo bài, mức, lớp, ngày |
 | 9 | Giao diện | 15 | Mọi màn hình không tràn ở cửa sổ nhỏ nhất, đạt kiểm tra trợ năng WCAG A và AA |
 | 10 | Đóng gói, cập nhật | 10 | Cài, mở, tự lên bản mới trên Windows đạt; chưa thử với bản phát hành thật trên kho, chưa có chữ ký số |
-| | **Tổng** | **135** | Chưa đạt mốc trên 145 |
+| | **Tổng** | **140** | Chưa đạt mốc trên 145 |
+
+## Mức cao nhất tự làm được
+- 145/150, khi đã phát hành thật và kiểm tra việc cập nhật từ bản phát hành đó (mục 10 lên 15).
+- Mục 4 dừng ở 10: cần giáo viên soát tiêu chí và chấm thử bài thật của học sinh, hoặc một bộ chấm hiểu được câu văn. Vì vậy mốc trên 145 chưa đạt được nếu chỉ làm trong phần mềm.
+- Chữ ký số cần mua chứng thư, hiện chưa có.

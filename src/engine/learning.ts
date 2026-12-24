@@ -2,7 +2,7 @@ import type { AnswerInput, Attempt, Database, Difficulty, Grade, GradeResult, Le
 import { GRADES, LESSONS, curated, getLesson, getQuestion, lessonsOf } from "./content";
 import { addDays, dayKey, diffDays, weekStart } from "./date";
 import { generate } from "./generator";
-import { gradeQuestion, readNumbers } from "./grader";
+import { cleanText, gradeQuestion, matchShort, readNumbers } from "./grader";
 import { makeRng, newSeed, type Rng } from "./rng";
 
 /* ---------- Gợi ý 3 tầng và điểm kinh nghiệm ---------- */
@@ -18,27 +18,55 @@ export function passage(q: Question): { section: string; text: string } {
   const best = all.map((s) => ({ s, n: point(s) })).sort((x, y) => y.n - x.n)[0].s;
   const next = all[all.indexOf(best) + 1]; return { section: best.section, text: next?.section === best.section && best.text.length < 140 ? `${best.text} ${next.text}` : best.text };
 }
+/** Câu tự sinh: tính ra vì sao phương án đó sai từ chính số liệu của đề. */
+function whyGenerated(q: Question, o: string): string | undefined {
+  const kind = q.id.split(":")[1], p = q.prompt;
+  if (kind === "camung") return ({ "ánh sáng": "Ánh sáng làm ngọn cây mọc cong về phía có sáng", "va chạm cơ học": "Va chạm làm lá cây trinh nữ cụp lại", "nguồn nước": "Nguồn nước làm rễ mọc lan về phía đất ẩm", "tiếp xúc với giá thể": "Tiếp xúc với giá thể làm tua cuốn quấn quanh giàn", "trọng lực": "Trọng lực làm rễ mọc cắm xuống đất" } as Record<string, string>)[o]?.concat(", không phải hiện tượng trong đề.");
+  if (kind === "nhommau") return o.startsWith("Không") ? "Hồng cầu nhóm O không có kháng nguyên A, B nên vẫn truyền được." : `Hồng cầu nhóm ${o.slice(5)} có kháng nguyên ${/nhóm máu A /.test(p) ? "B" : "A"}, gặp kháng thể của người nhận sẽ kết dính.`;
+  if (kind === "nhomnhan") {
+    const mine = o.split(", "), right = q.finalAnswer.split(", "), extra = mine.filter((x) => !right.includes(x)), miss = right.filter((x) => !mine.includes(x));
+    return [extra.length ? `Người nhóm ${extra.join(", ")} có kháng thể làm hồng cầu này kết dính nên không nhận được.` : "", miss.length ? `Em còn bỏ sót nhóm ${miss.join(", ")}.` : ""].filter(Boolean).join(" ");
+  }
+  if (kind === "chuoithucan") { const c = p.slice(p.indexOf(": ") + 2, p.indexOf(", ")).split(" → "), i = o === "Sinh vật sản xuất" ? 0 : +o.slice(-1); return `Trong chuỗi này, ${o.toLowerCase()} là ${c[i].toLowerCase()}, mắt xích thứ ${i + 1}.`; }
+  if (kind === "kieugene") return `${o} là kết quả của phép lai ${({ "100% AA": "AA × AA", "100% Aa": "AA × aa", "1 AA : 2 Aa : 1 aa": "Aa × Aa", "1 Aa : 1 aa": "Aa × aa", "1 AA : 1 Aa": "AA × Aa" } as Record<string, string>)[o]}.`;
+  if (kind === "dangdotbien") {
+    const gc = /cặp G-C$/.test(o), say = (n: number) => (n > 0 ? `tăng ${n}` : n < 0 ? `giảm ${-n}` : "không đổi");
+    const [n, h] = o.startsWith("Thay") ? [0, gc ? 1 : -1] : o.startsWith("Mất") ? [-2, gc ? -3 : -2] : [2, gc ? 3 : 2];
+    return `${o} thì số nucleotide ${say(n)}, số liên kết hydrogen ${say(h)}, không khớp với số liệu của đề.`;
+  }
+  return undefined;
+}
+/** Hai từ chỉ lệch nhau một chữ cái (thừa, thiếu hoặc thay). */
+const oneSlip = (x: string, y: string) => { if (x === y || x.length < 4 || Math.abs(x.length - y.length) > 1) return false; let i = 0; while (i < x.length && x[i] === y[i]) i++; return x.slice(i + (x.length >= y.length ? 1 : 0)) === y.slice(i + (y.length >= x.length ? 1 : 0)); };
 /** Chỉ ra chỗ sai cụ thể khi nhận ra được: lẫn khái niệm, hiểu nhầm hay gặp, dừng giữa chừng, sai đơn vị. */
 export function whyWrong(q: Question, a: AnswerInput): string | undefined {
   if (q.type === "mcq") {
     const o = a.option === undefined ? "" : q.options![a.option], k = o.toLowerCase();
     if (!o || a.option === q.correct) return undefined;
+    if (q.why?.[a.option!]) return `“${o}” chưa đúng: ${q.why[a.option!]}`;
     for (const l of LESSONS) {
       const t = l.terms.find((x) => x.term.toLowerCase() === k); if (t) return `“${t.term}” là: ${t.def}.`;
       const d = l.terms.find((x) => x.def === o); if (d) return `Điều em chọn là nói về “${d.term}”.`;
       const m = l.mistakes.find((x) => x.wrong === o); if (m) return `Đây là chỗ hay nhầm. Đúng ra: ${m.right}.`;
     }
-    return undefined;
+    return whyGenerated(q, o);
   }
   if (q.type !== "short_answer") return undefined;
-  const right = readNumbers(q.finalAnswer)[0], mine = readNumbers(a.text ?? "")[0];
-  if (!right || !mine || Math.abs(right - mine) < 1e-9) return undefined;
-  const near = (x: number, y: number) => Math.abs(x / y - 1) < 1e-6;
+  const right = readNumbers(q.finalAnswer)[0], mine = readNumbers(a.text ?? "")[0], said = cleanText(a.text ?? "");
+  if (!said || matchShort(q.accepted ?? [], a.text!)) return undefined;
+  if (right !== undefined && mine === undefined) return "Câu này cần trả lời bằng một con số.";
+  if (right === undefined) {
+    if (q.accepted?.some((x) => oneSlip(cleanText(x), said))) return `Em viết gần đúng rồi, chỉ sai chính tả. Viết đúng là “${q.finalAnswer}”.`;
+    for (const l of LESSONS) { const t = l.terms.find((x) => x.term.toLowerCase() === said); if (t) return `“${t.term}” là: ${t.def}. Câu này hỏi về thứ khác.`; }
+    return `“${a.text!.trim()}” chưa khớp với điều đề hỏi. Dấu hiệu cần bám vào: ${q.solutionSteps[0]}`;
+  }
+  if (right === undefined || mine === undefined) return undefined;
+  const near = (x: number, y: number) => x !== 0 && y !== 0 && Math.abs(x / y - 1) < 1e-6;
   for (const f of [10, 100, 1000]) if (near(mine, right * f) || near(mine * f, right)) return `Kết quả lệch đúng ${f} lần. Em xem lại chỗ đặt dấu phẩy hoặc đổi đơn vị.`;
   const mid = q.solutionSteps.slice(0, -1).findIndex((s) => (s.match(/\d[\d.,]*/g) ?? []).some((x) => readNumbers(x.replace(/[.,]$/, "")).some((y) => y && near(y, mine))) && !q.prompt.includes((a.text ?? "").trim()));
   if (mid >= 0) return `Số ${a.text!.trim()} mới là kết quả giữa chừng. Còn bước: ${q.solutionSteps[mid + 1]}`;
   if (near(mine, right * 2) || near(mine * 2, right)) return "Kết quả lệch đúng 2 lần. Em xem lại đã nhân đôi hoặc chia đôi đúng chưa.";
-  return undefined;
+  return `Em ra ${a.text!.trim()}, ${mine > right ? "lớn" : "nhỏ"} hơn kết quả đúng. Em so lại từ bước đầu: ${q.solutionSteps[0]}`;
 }
 export function hints(q: Question): { title: string; text: string }[] {
   const l = getLesson(q.lessonId)!, best = passage(q);

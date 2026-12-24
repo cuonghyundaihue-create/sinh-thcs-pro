@@ -6,7 +6,7 @@ export type Mode = "practice" | "daily" | "review" | "exam" | "placement";
 export interface Criterion { id: string; label: string; points: number; keywords?: string[] }
 export interface Question {
   id: string; grade: Grade; lessonId: string; difficulty: Difficulty; type: QuestionType; prompt: string;
-  options?: string[]; correct?: number; accepted?: string[]; solutionSteps: string[]; finalAnswer: string;
+  options?: string[]; correct?: number; why?: string[]; accepted?: string[]; solutionSteps: string[]; finalAnswer: string;
   rubric?: Criterion[]; maxPoints: number; image?: string;
 }
 export interface Lesson {

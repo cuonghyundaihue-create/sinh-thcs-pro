@@ -5,11 +5,11 @@ import { EXAMS, PLACEMENT_LENGTH, STEPS, attemptsOf, buildExam, dailyPlan, evalu
 import { LESSONS, QUESTIONS, getQuestion, lessonsOf } from "../src/engine/content";
 import { addDays, dayKey, diffDays, weekStart } from "../src/engine/date";
 import { makeRng } from "../src/engine/rng";
-import { rebuildGenerated } from "../src/engine/generator";
+import { generate, rebuildGenerated } from "../src/engine/generator";
 import { codon, ecosystem, photosynthesis, punnett, selectGeneration, transcribe, translate } from "../src/engine/labs";
 import { createUser, emptyDb, mergeBackup, migrate, verifyPassword } from "../src/services/db";
 import { readDb, writeDb } from "../electron/storage";
-import type { Attempt, Grade, Submission } from "../src/types";
+import type { Attempt, Grade, Question, Submission } from "../src/types";
 
 const mcq = QUESTIONS.find((q) => q.type === "mcq")!, essay = QUESTIONS.find((q) => q.type === "essay")!, hand = QUESTIONS.find((q) => q.type === "handwriting")!;
 const at = (q: typeof mcq, ok: boolean, day: string, hist: Attempt[] = []) => makeAttempt(q, { option: ok ? q.correct : (q.correct! + 1) % 4 }, "practice", 0, hist, undefined, new Date(`${day}T08:00:00`));
@@ -77,5 +77,20 @@ describe("chỉ ra chỗ sai", () => {
     const q = getQuestion("s6-01-q09")!; expect(whyWrong(q, { text: "0,05" })).toContain("1000 lần"); expect(whyWrong(q, { text: "50" })).toBeUndefined();
     const k = getQuestion("s9-03-q09")!; expect(whyWrong(k, { text: "1200" })).toContain("giữa chừng");
     for (const l of LESSONS) for (let i = 0; i < 20; i++) { const g = rebuildGenerated(`sinh:${["thuatngu", "dinhnghia", "haynham"][i % 3]}:${l.id}:${i}`)!; g.options!.forEach((_, o) => (o === g.correct ? expect(whyWrong(g, { option: o })).toBeUndefined() : expect(whyWrong(g, { option: o })).toBeTruthy())); }
+  });
+  it("mọi phương án sai của mọi câu trắc nghiệm, soạn tay và tự sinh, đều có lời giải thích riêng", () => {
+    const miss: string[] = []; const check = (q: Question) => { if (q.type !== "mcq") return; const w = q.options!.map((_, i) => whyWrong(q, { option: i })); if (w[q.correct!] !== undefined) miss.push(q.id + " đúng mà báo sai"); const bad = w.filter((_, i) => i !== q.correct); if (bad.some((x) => !x || x.length < 20 || /undefined|NaN/.test(x))) miss.push(q.id); };
+    QUESTIONS.forEach(check); for (const l of LESSONS) for (const d of [1, 2, 3, 4] as const) for (let i = 1; i < 60; i++) { const g = generate(l.id, d, i * 97); if (g) check(g); }
+    expect(miss).toEqual([]);
+  });
+  it("câu điền sai luôn được chỉ chỗ xem lại, sai chính tả được báo riêng", () => {
+    for (const q of QUESTIONS.filter((q) => q.type === "short_answer")) { expect(whyWrong(q, { text: q.finalAnswer }), q.id).toBeUndefined(); for (const t of ["7,77", "con voi"]) expect(whyWrong(q, { text: t }), q.id).toBeTruthy(); }
+    const w = QUESTIONS.find((q) => q.type === "short_answer" && /^\p{L}{6,}$/u.test(q.finalAnswer) && q.accepted!.length === 1)!; expect(whyWrong(w, { text: w.finalAnswer + "p" })).toContain("chính tả");
+  });
+  it("tự luận: nói ngược hoặc chỉ ném từ khóa rời thì không có điểm", () => {
+    const q: Question = { ...essay, prompt: "Vì sao máu có màu đỏ?", solutionSteps: ["Máu chứa nhiều hồng cầu, hồng cầu có hemoglobin màu đỏ."], maxPoints: 2, rubric: [{ id: "c1", label: "Có hồng cầu", points: 1, keywords: ["hồng cầu"] }, { id: "c2", label: "Có hemoglobin", points: 1, keywords: ["hemoglobin"] }] };
+    const s = (text: string) => gradeQuestion(q, { text }).score;
+    expect(s("Vì máu có nhiều hồng cầu chứa hemoglobin.")).toBe(2); expect(s("Vì máu không có hồng cầu.")).toBe(0); expect(s("mau khong co hong cau")).toBe(0);
+    expect(s("hồng cầu, hemoglobin")).toBe(0); expect(s("Không chỉ có hồng cầu mà bên trong còn chứa hemoglobin")).toBe(2); expect(s("Nếu không có hồng cầu thì máu mất màu đỏ")).toBe(1);
   });
 });

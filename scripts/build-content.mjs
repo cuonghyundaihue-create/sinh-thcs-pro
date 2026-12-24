@@ -35,6 +35,14 @@ for (const g of [6, 7, 8, 9]) {
     else err.push(`${at} không hiểu: ${l.slice(0, 60)}`);
   });
 }
+// Lời giải thích riêng cho phương án sai: khớp theo chữ của phương án, không theo vị trí.
+{ let q; fs.readFileSync(path.join(R, "content/giai-thich.txt"), "utf8").normalize("NFC").split("\n").forEach((raw, i) => {
+  const l = raw.trim(), at = `giai-thich:${i + 1}`; if (!l) return;
+  if (!l.startsWith("- ")) { q = questions.find((x) => x.id === l); if (!q?.options) err.push(`${at} không có câu ${l}`); return; }
+  const k = l.indexOf(" => "), o = fold(l.slice(2, k)), n = q?.options?.indexOf(o) ?? -1;
+  if (k < 0 || n < 0 || n === q.correct) return err.push(`${at} không khớp phương án sai: ${o}`);
+  (q.why ??= q.options.map(() => ""))[n] = fold(l.slice(k + 4)) + ".";
+}); }
 const atlas = []; let cat = "";
 for (const l of fs.readFileSync(path.join(R, "content/atlas.txt"), "utf8").normalize("NFC").split("\n")) {
   if (l.startsWith("@")) cat = l.slice(1).trim(); else if (l.trim()) { const [key, name, desc] = l.trim().split("|"); if (!desc) err.push("atlas " + key); atlas.push({ key, name, desc, category: cat }); }

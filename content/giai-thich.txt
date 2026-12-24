@@ -1,0 +1,824 @@
+s6-01-q01
+- Kính cận => Kính cận giúp người cận thị nhìn xa, không phóng to vật nhỏ
+- Kính lúp cầm tay => Kính lúp chỉ phóng to vài đến hai mươi lần, chưa thấy rõ tế bào
+- Ống nhòm => Ống nhòm dùng để nhìn vật ở xa
+s6-01-q02
+- Chân kính => Chân kính giữ cho kính đứng vững
+s6-01-q04
+- Thay ngay vật kính lớn nhất => Đổi vật kính lớn khi ảnh chưa rõ sẽ dễ mất mẫu
+- Lau bàn kính => Bàn kính sạch hay bẩn không làm ảnh nét hơn
+- Vặn ốc to thật nhanh => Ốc to dịch chuyển nhiều, vặn nhanh dễ mất ảnh và vỡ tiêu bản
+s6-01-q05
+- Để ánh sáng mạnh hơn => Độ sáng do đèn hoặc gương chỉnh, không phụ thuộc chỗ mắt nhìn
+- Để mắt đỡ mỏi => Việc này để giữ an toàn cho tiêu bản, không phải để nghỉ mắt
+- Để mẫu vật không bị khô => Mẫu khô hay không là do giọt nước và lá kính
+s6-01-q10
+- Nguy hiểm sinh học => Nguy hiểm sinh học có kí hiệu ba vòng cung giao nhau
+- Chất ăn mòn => Chất ăn mòn có hình giọt chất lỏng chảy xuống bàn tay
+- Chất dễ cháy => Chất dễ cháy có hình ngọn lửa
+s6-02-q01
+- Nhân => Nhân điều khiển hoạt động sống, không trực tiếp kiểm soát chất ra vào
+s6-02-q02
+- Nhân => Tế bào người cũng có nhân
+s6-02-q03
+- Tế bào nhân sơ không có màng tế bào => Mọi tế bào đều có màng tế bào
+- Tế bào nhân sơ không có chất tế bào => Tế bào nhân sơ vẫn có chất tế bào
+- Tế bào nhân sơ không có vật chất di truyền => Tế bào nhân sơ có vật chất di truyền, chỉ là nằm ở vùng nhân
+s6-02-q05
+- Tế bào thực vật có nhân lớn => Nhân điều khiển tế bào, không nâng đỡ
+- Tế bào thực vật có lục lạp => Lục lạp làm nhiệm vụ quang hợp
+- Tế bào thực vật không có màng => Tế bào thực vật vẫn có màng, nằm bên trong thành
+s6-02-q06
+- Tế bào vảy hành => Vảy hành là thực vật nên có tế bào nhân thực
+- Tế bào hồng cầu ếch => Ếch là động vật nên có tế bào nhân thực
+- Tế bào nấm men => Nấm men là đơn bào nhưng thuộc nhóm nhân thực
+s6-02-q09
+- Tế bào cơ người => Tế bào cơ người có nhân hoàn chỉnh và không có thành
+- Tế bào vảy hành => Tế bào vảy hành có nhân hoàn chỉnh
+- Tế bào lá cây => Tế bào lá có nhân hoàn chỉnh và có lục lạp
+s6-03-q01
+- 4 => 4 tế bào là kết quả sau hai lần phân chia
+- 3 => Mỗi lần phân chia tách đôi nên không thể ra 3
+- 1 => 1 là số tế bào lúc chưa phân chia
+s6-03-q02
+- Di chuyển => Di chuyển không làm tăng chất sống của tế bào
+- Phân chia => Phân chia làm tăng số lượng, không làm từng tế bào lớn lên
+- Bài tiết => Bài tiết là thải chất, không tạo chất sống mới
+s6-03-q04
+- Không bào => Không bào chứa dịch, không quyết định việc phân chia
+s6-03-q05
+- Máu biến thành da => Máu đông che vết thương chứ không biến thành da
+- Tế bào chết sống lại => Tế bào đã chết không sống lại
+- Tế bào xung quanh ngừng hoạt động => Ngược lại, tế bào xung quanh phải phân chia mạnh
+s6-04-q01
+- Cây rêu => Rêu có rễ giả, thân, lá gồm nhiều tế bào
+- Con giun đất => Giun đất có nhiều mô, nhiều cơ quan
+- Con kiến => Kiến là động vật đa bào
+s6-04-q02
+- Tế bào => Một tế bào rất nhỏ, còn dạ dày gồm rất nhiều tế bào
+s6-04-q03
+- Tế bào, mô, hệ cơ quan, cơ quan, cơ thể => Hệ cơ quan gồm nhiều cơ quan nên phải đứng sau cơ quan
+- Mô, tế bào, cơ quan, hệ cơ quan, cơ thể => Mô gồm nhiều tế bào nên tế bào phải đứng trước
+- Tế bào, cơ quan, mô, hệ cơ quan, cơ thể => Cơ quan gồm nhiều mô nên mô phải đứng trước
+s6-04-q05
+- Hệ lá và hệ hoa => Lá và hoa đều là cơ quan thuộc hệ chồi
+- Hệ thân và hệ quả => Thân và quả đều thuộc hệ chồi
+- Hệ rễ và hệ hoa => Hoa chỉ là một cơ quan thuộc hệ chồi
+s6-04-q06
+- Tim nằm gần phổi => Vị trí gần phổi không giải thích được cả cơ thể mệt
+- Tim chứa mọi loại tế bào => Tim không chứa mọi loại tế bào
+- Tim là cơ quan duy nhất hoạt động => Các cơ quan khác cũng hoạt động
+s6-04-q09
+- Mô, vì gồm các tế bào giống hệt nhau => Dạ dày có nhiều loại tế bào khác nhau, không giống hệt nhau
+- Hệ cơ quan, vì tự làm trọn việc tiêu hóa => Dạ dày chỉ làm một phần, tiêu hóa còn cần miệng, ruột, gan
+- Tế bào, vì có thể tiết dịch => Dạ dày gồm rất nhiều tế bào
+s6-05-q01
+- Giới => Giới là một trong những bậc lớn nhất
+- Họ => Họ lớn hơn chi và loài
+s6-05-q02
+- Nguyên sinh => Giới Nguyên sinh gồm sinh vật nhân thực đơn giản, vi khuẩn là nhân sơ
+- Nấm => Nấm là sinh vật nhân thực
+- Thực vật => Thực vật là sinh vật nhân thực, đa bào
+s6-05-q04
+- Thực vật có tế bào nhân thực => Nấm cũng có tế bào nhân thực
+- Thực vật có tế bào => Nấm cũng cấu tạo từ tế bào
+- Thực vật sống trên cạn => Nấm cũng sống trên cạn, còn có thực vật sống dưới nước
+s6-05-q05
+- Cùng loài => Cùng chi vẫn có thể là hai loài khác nhau
+- Cùng nơi sống => Hai loài cùng chi có thể sống ở nơi rất xa nhau
+- Cùng tên địa phương => Tên địa phương do người dân đặt, không theo bậc phân loại
+s6-05-q06
+- Đặc điểm giống nhau ở mọi sinh vật => Đặc điểm ai cũng có thì không tách được thành hai nhóm
+- Đặc điểm hay thay đổi theo ngày => Đặc điểm hay thay đổi làm kết quả phân loại sai
+- Ba đặc điểm bất kì => Mỗi bước chỉ tách làm hai nhánh
+s6-05-q09
+- P và R cùng loài => R khác chi với P nên không thể cùng loài
+- Q và R khác bộ => Cùng họ thì chắc chắn cùng bộ
+- Q và R cùng chi => Q cùng chi với P, mà R khác chi với P
+s6-06-q01
+- Màng tế bào và nhân => Virus không có cấu tạo tế bào nên không có màng tế bào và nhân
+- Thành tế bào và lục lạp => Đây là thành phần của tế bào thực vật
+- Chất tế bào và vùng nhân => Đây là thành phần của vi khuẩn
+s6-06-q02
+- Vi khuẩn lao => Vi khuẩn lao gây bệnh lao
+- Vi khuẩn tả => Vi khuẩn tả gây tiêu chảy cấp
+- Vi khuẩn uốn ván => Vi khuẩn uốn ván gây co cứng cơ
+s6-06-q03
+- Tả => Bệnh tả do vi khuẩn
+- Lao phổi => Lao phổi do vi khuẩn lao
+- Uốn ván => Uốn ván do vi khuẩn
+s6-06-q05
+- Kháng sinh chỉ dùng cho động vật => Kháng sinh dùng cho cả người khi nhiễm khuẩn
+- Kháng sinh có vị đắng => Vị đắng không phải lí do
+- Kháng sinh làm virus mạnh lên => Kháng sinh không tác động lên virus, cũng không làm nó mạnh lên
+s6-06-q06
+- Tủ lạnh diệt hết vi khuẩn => Lạnh chỉ làm vi khuẩn sinh sản chậm, không diệt hết
+- Vi khuẩn chỉ sống ngoài nắng => Vi khuẩn sống được ở rất nhiều nơi
+- Tủ lạnh không có không khí => Trong tủ lạnh vẫn có không khí
+s6-06-q09
+- Nên uống nửa liều cho an toàn => Nửa liều vẫn không diệt được virus và càng dễ gây kháng thuốc
+- Không nên, vì kháng sinh chỉ diệt được nấm => Kháng sinh dùng để diệt vi khuẩn, lí do nêu ra sai
+- Nên uống, vì kháng sinh diệt mọi mầm bệnh => Kháng sinh không diệt được virus
+s6-07-q01
+- Nấm rơm => Nấm rơm thuộc giới Nấm
+s6-07-q02
+- Chuột => Chuột truyền bệnh dịch hạch, không truyền sốt rét
+- Gián => Gián làm bẩn thức ăn, không truyền sốt rét
+- Ruồi nhà => Ruồi mang mầm bệnh đường ruột
+s6-07-q03
+- Vì không cần chất hữu cơ => Mọi sinh vật đều cần chất hữu cơ
+- Vì không có thành tế bào => Tế bào nấm có thành tế bào
+- Vì không có nhân => Nấm là sinh vật nhân thực, có nhân
+s6-07-q05
+- Vẩy thêm nước => Ẩm hơn thì nấm mốc mọc nhanh hơn
+- Để nơi tối và ấm => Tối và ấm là điều kiện nấm mốc ưa thích
+- Gấp kín cho vào túi nilon khi còn ẩm => Túi kín giữ hơi ẩm lại nên càng dễ mốc
+s6-07-q06
+- Tảo lục => Tảo lục quang hợp, không tạo penicillin
+- Nấm hương => Nấm hương dùng làm thức ăn
+s6-07-q09
+- Lát 2 và lát 3 => Hai lát này khác cả độ ẩm lẫn nhiệt độ
+- Lát 1 và lát 4 => Hai lát này khác cả độ ẩm lẫn nhiệt độ
+- Lát 1 và lát 3 => Hai lát này cùng ẩm, chỉ khác nhiệt độ nên cho biết ảnh hưởng của nhiệt độ
+s6-08-q01
+- Hạt trần => Hạt trần có mạch dẫn
+- Hạt kín => Hạt kín có mạch dẫn hoàn thiện
+s6-08-q02
+- Cây thông => Cây thông là hạt trần, hạt nằm trên nón
+- Cây dương xỉ => Dương xỉ sinh sản bằng bào tử, không có hạt
+- Cây vạn tuế => Vạn tuế là hạt trần
+s6-08-q03
+- Túi bào tử dưới lá => Túi bào tử dưới lá là của dương xỉ
+- Hoa => Hoa chỉ có ở cây hạt kín
+- Quả => Quả chỉ có ở cây hạt kín
+s6-08-q05
+- Rêu chỉ sống một ngày => Rêu sống lâu hơn một ngày rất nhiều
+- Rêu không quang hợp => Rêu có diệp lục và quang hợp được
+- Rêu không có tế bào => Rêu là cơ thể sống nên cấu tạo từ tế bào
+s6-08-q06
+- Lá thải nhiều carbon dioxide => Khí do lá thải ra không giữ được đất
+- Quả rụng làm nặng đất => Quả rụng không đáng kể và không giữ đất
+- Hoa thu hút côn trùng => Côn trùng không liên quan đến sạt lở
+s6-08-q09
+- Hạt kín => Hạt kín có hoa và hạt được bọc trong quả
+s6-09-q01
+- Cá chép => Cá chép có bộ xương với cột sống
+- Thằn lằn => Thằn lằn là bò sát, có cột sống
+- Ếch => Ếch là lưỡng cư, có cột sống
+s6-09-q02
+- Thở bằng phổi => Chim, bò sát cũng thở bằng phổi
+- Có xương sống => Cá, chim, bò sát cũng có xương sống
+- Đẻ trứng => Chim, cá, bò sát đẻ trứng
+s6-09-q03
+- Cá => Cá heo thở bằng phổi và cho con bú, tên gọi dễ làm nhầm
+s6-09-q05
+- Ếch không có phổi => Ếch trưởng thành có phổi, chỉ là phổi đơn giản
+- Ếch có vảy sừng => Vảy sừng là của bò sát, da ếch trần
+- Ếch chỉ ăn cá => Ếch ăn chủ yếu sâu bọ
+s6-09-q06
+- Uống nhiều nước ngọt => Nước ngọt không diệt trứng giun
+- Ngủ màn => Ngủ màn phòng bệnh do muỗi truyền
+- Tiêm vaccine cúm => Vaccine cúm chỉ phòng bệnh cúm
+s6-09-q09
+- Vì nó sống ở nước mặn => Cá cũng sống ở nước mặn nên không phân biệt được
+- Vì nó có kích thước lớn hơn cá => Có loài cá to hơn nhiều loài thú
+- Vì nó có xương sống còn cá thì không => Cá cũng có xương sống
+s6-10-q01
+- Đồng ruộng trồng một loại lúa => Ruộng một loại lúa có rất ít loài
+- Bắc Cực => Bắc Cực quá lạnh nên ít loài
+- Hoang mạc => Hoang mạc khô nóng nên ít loài
+s6-10-q02
+- Săn bắt thú quý => Săn bắt làm loài quý hiếm cạn kiệt
+- Xả rác xuống biển => Rác làm chết sinh vật biển
+- Đốt rừng làm rẫy => Đốt rừng phá nơi ở của sinh vật
+s6-10-q03
+- Loài quý hiếm => Ốc bươu vàng rất nhiều, không hiếm
+- Loài đã tuyệt chủng => Loài này đang phát triển mạnh, chưa tuyệt chủng
+- Loài bản địa có ích => Ốc bươu vàng được đưa từ nước ngoài vào và phá lúa
+s6-10-q04
+- Có quá nhiều con người => Hoang mạc rất ít người ở
+- Có quá nhiều cây => Hoang mạc có rất ít cây
+- Có nhiều mưa => Hoang mạc gần như không có mưa
+s6-10-q05
+- Cá trên rừng bơi xuống => Cá không sống trên rừng
+- Rừng không liên quan đến sông => Rừng giữ đất, giữ nước cho sông suối
+- Nước sông bốc hơi hết ngay => Nước sông không thể bốc hơi hết ngay
+s6-10-q08
+- Rừng B đa dạng hơn vì có loài chiếm ưu thế => Một loài chiếm gần hết làm rừng kém đa dạng
+- Không so sánh được vì cùng số cây => Vẫn so được bằng số loài và độ đồng đều
+- Hai rừng đa dạng như nhau vì cùng 5 loài => Số loài bằng nhau nhưng rừng B gần như chỉ có một loài
+s7-01-q01
+- Mồ hôi => Mồ hôi là chất thải ra
+- Carbon dioxide => Carbon dioxide là chất thải ra
+- Nitrogen => Nitrogen có trong không khí nhưng cơ thể không dùng để hô hấp
+s7-01-q02
+- Tiêu hóa thức ăn => Tiêu hóa là phân giải thức ăn thành chất đơn giản
+- Phân giải protein thành amino acid => Đây là phân giải chất lớn thành chất nhỏ
+- Phân giải glucose tạo năng lượng => Đây là phân giải để lấy năng lượng
+s7-01-q03
+- Nhiệt năng thành cơ năng => Lá không biến nhiệt thành chuyển động
+- Cơ năng thành điện năng => Quang hợp không tạo ra điện
+- Hóa năng thành quang năng => Ngược chiều: quang hợp cất ánh sáng vào chất hữu cơ
+s7-01-q04
+- Cơ thể ngừng trao đổi chất => Khi vận động trao đổi chất tăng mạnh
+- Máu ngừng chảy => Khi vận động máu chảy nhanh hơn
+- Da hấp thụ nhiều ánh sáng => Nóng lên do năng lượng tỏa ra từ bên trong cơ thể
+s7-01-q05
+- Có ít tế bào hơn => Số tế bào không phải lí do
+- Không cần nước => Người lao động nặng còn cần nhiều nước hơn
+- Không tiêu hóa được thức ăn => Họ tiêu hóa bình thường, chỉ dùng nhiều năng lượng hơn
+s7-01-q08
+- Quang năng chuyển thành động năng của cơ => Cơ không dùng trực tiếp ánh sáng
+- Động năng chuyển thành hóa năng trong thức ăn => Thức ăn cung cấp năng lượng chứ không nhận năng lượng từ chạy
+- Nhiệt năng chuyển thành hóa năng trong cơ => Cơ không biến nhiệt thành hóa năng được
+s7-02-q01
+- Glucose và oxygen => Đây là hai sản phẩm của quang hợp
+- Glucose và carbon dioxide => Glucose là sản phẩm
+- Nước và oxygen => Oxygen là sản phẩm
+s7-02-q03
+- Hấp thụ ánh sáng => Diệp lục trong lục lạp mới hấp thụ ánh sáng
+- Chứa tinh bột => Tinh bột nằm trong lục lạp
+- Vận chuyển chất khoáng từ rễ => Mạch gỗ vận chuyển nước và chất khoáng
+s7-02-q04
+- Rễ không cần nước => Cây nào cũng cần rễ hút nước
+- Lá có quá nhiều diệp lục => Lá thiếu sáng chứ không thừa diệp lục
+- Cây có quá nhiều oxygen => Oxygen do cây tạo ra không phải nguyên nhân giảm năng suất
+s7-02-q05
+- Giảm nhiệt độ => Đèn không làm mát
+- Diệt cỏ dại => Đèn không diệt được cỏ
+- Giảm lượng nước cần dùng => Cây quang hợp thêm thì càng cần nước
+s7-02-q06
+- Xanh tím vì nhiều tinh bột => Phần trắng không quang hợp nên không có tinh bột
+- Đỏ vì có oxygen => Iodine không tạo màu đỏ với oxygen
+- Đen vì cháy nắng => Lá không bị cháy trong thí nghiệm này
+s7-02-q09
+- Cả lá chuyển màu xanh tím => Phần bị bịt thiếu sáng nên không tạo tinh bột
+- Chỉ phần bị bịt chuyển màu xanh tím => Phần bị bịt chính là phần không quang hợp
+- Cả lá không đổi màu xanh tím => Phần được chiếu sáng đã tạo tinh bột
+s7-03-q01
+- Không bào => Không bào chứa nước và chất tan
+s7-03-q02
+- Tinh bột và oxygen => Tinh bột và oxygen liên quan đến quang hợp
+- Glucose và oxygen => Glucose và oxygen là nguyên liệu của hô hấp
+- Chỉ có nước => Ngoài nước còn có carbon dioxide và năng lượng
+s7-03-q03
+- Để hạt nảy mầm ngay => Hạt khô thì chưa nảy mầm
+- Để hạt chết hẳn => Phơi đúng cách hạt vẫn sống, chỉ hô hấp rất yếu
+- Để hạt quang hợp mạnh => Hạt cất trong kho không quang hợp
+s7-03-q05
+- Hạt thóc không hô hấp => Thóc ẩm hô hấp rất mạnh
+- Quang hợp tỏa nhiệt => Trong đống thóc tối không có quang hợp
+- Hạt thóc hút nhiệt từ đất => Nhiệt sinh ra từ chính hạt thóc
+s7-03-q06
+- Làm hạt ngừng hô hấp => Ngâm nước ấm làm hạt hô hấp mạnh lên
+- Để hạt quang hợp => Hạt chưa có lá xanh để quang hợp
+- Rửa hết tinh bột trong hạt => Tinh bột là chất dự trữ, hạt cần giữ lại
+s7-03-q08
+- Hạt luộc chín thải nhiều carbon dioxide hơn => Hạt luộc đã chết nên không thải khí
+- Hạt luộc chín hô hấp mạnh hơn => Hạt luộc đã chết nên không hô hấp
+- Hạt nảy mầm quang hợp tạo ra oxygen => Nếu tạo thêm oxygen thì lửa phải cháy lâu hơn
+s7-04-q01
+- Da => Da là nơi trao đổi khí của giun đất, ếch
+- Phổi => Phổi là cơ quan của chim, thú, bò sát
+s7-04-q02
+- Hoa => Hoa làm nhiệm vụ sinh sản
+s7-04-q04
+- Rụng đi => Khí khổng là khe trên lá, không rụng riêng
+- Biến thành gân lá => Gân lá là mạch dẫn, khác hẳn khí khổng
+- Mở rộng => Mở rộng sẽ làm cây mất thêm nước
+s7-04-q05
+- Cá sợ ánh sáng => Ánh sáng không làm cá chết
+- Trên cạn không có oxygen => Trên cạn có rất nhiều oxygen nhưng cá không lấy được
+- Cá không có máu => Cá có máu
+s7-04-q06
+- Dày, khô, diện tích nhỏ => Dày, khô và hẹp làm khí khó khuếch tán
+- Cứng và nhẵn => Cứng và nhẵn không giúp khí đi qua
+- Có màu xanh => Màu sắc không quyết định trao đổi khí
+s7-04-q09
+- Quang hợp tăng, thoát hơi nước giảm => Thiếu carbon dioxide thì quang hợp không thể tăng
+- Cả hai không thay đổi => Bịt khí khổng chắc chắn ảnh hưởng cả hai
+- Quang hợp giảm, thoát hơi nước tăng => Hơi nước cũng thoát qua khí khổng nên phải giảm
+s7-05-q01
+- Vỏ thân => Vỏ thân bảo vệ, không hút nước
+- Chóp rễ => Chóp rễ che chở đầu rễ
+s7-05-q03
+- Mái tôn cách nhiệt tốt hơn => Mái tôn dẫn nhiệt tốt nên rất nóng
+- Lá cây tỏa ra khí lạnh => Lá không tỏa khí lạnh, mát là do nước bay hơi
+- Lá cây không quang hợp => Lá cây có quang hợp
+s7-05-q05
+- Cho cây bớt nặng => Khối lượng không phải lí do chính
+- Cho cây quang hợp nhiều hơn => Bớt lá thì quang hợp giảm
+- Để rễ không mọc thêm => Người ta mong rễ nhanh mọc lại
+s7-05-q09
+- Không có mùi => Mùi không liên quan đến khả năng hòa tan
+- Dễ bay hơi khi đun => Bay hơi giúp làm mát, không giúp hòa tan
+- Không có màu => Màu không liên quan đến khả năng hòa tan
+s7-06-q01
+- Thực quản => Thực quản chỉ đẩy thức ăn xuống
+- Miệng => Miệng nghiền thức ăn là chính
+- Ruột già => Ruột già chủ yếu hấp thụ lại nước
+s7-06-q02
+- Hệ hô hấp => Hệ hô hấp trao đổi khí
+- Hệ vận động => Hệ vận động giúp cơ thể di chuyển
+- Hệ bài tiết => Hệ bài tiết lọc và thải chất độc
+s7-06-q04
+- Miệng, dạ dày, thực quản, ruột non, ruột già => Thực quản nối miệng với dạ dày nên đứng trước dạ dày
+- Miệng, thực quản, ruột non, dạ dày, ruột già => Thức ăn qua dạ dày rồi mới tới ruột non
+- Miệng, thực quản, dạ dày, ruột già, ruột non => Ruột non đứng trước ruột già
+s7-06-q05
+- Diệt vi khuẩn trong ruột => Oresol không phải thuốc diệt khuẩn
+- Cung cấp protein => Oresol chứa muối và đường, không có protein
+- Làm ngừng nhu động ruột => Oresol không làm ruột ngừng co bóp
+s7-06-q06
+- Không có hồng cầu => Máu luôn có hồng cầu
+- Không có nước => Huyết tương chứa phần lớn là nước
+- Giàu carbon dioxide => Máu giàu carbon dioxide là máu đi tới phổi
+s7-07-q01
+- Tính hướng nước => Hướng nước thể hiện ở rễ mọc về phía ẩm
+- Tính hướng đất => Hướng đất làm rễ mọc xuống
+s7-07-q02
+- Chó làm xiếc => Chó phải được dạy mới làm xiếc
+- Vẹt nói tiếng người => Vẹt học bằng cách bắt chước
+- Người đọc sách => Đọc sách phải học
+s7-07-q03
+- Để cây không cần nước => Cây leo vẫn cần nước
+- Để rễ mọc lên cao => Rễ vẫn mọc trong đất
+- Để cây ngừng ra hoa => Làm giàn để cây ra nhiều hoa quả hơn
+s7-07-q05
+- Kiếm ăn ban ngày => Chúng bay đến đèn vào ban đêm
+- Sống theo đàn => Sống theo đàn không giải thích việc bay vào đèn
+- Sợ ánh sáng => Nếu sợ sáng thì chúng đã bay đi
+s7-07-q06
+- Tập thật nặng một lần => Một lần không tạo được thói quen, lại dễ chấn thương
+- Chỉ tập cuối tuần => Quá thưa nên khó thành thói quen
+- Chờ khi có hứng => Hứng thú thất thường làm việc lặp lại bị ngắt
+s7-07-q08
+- Hướng nước => Hai phía đều ẩm như nhau nên không phải hướng nước
+- Hướng tiếp xúc => Cây không chạm vào giá thể
+- Hướng sáng => Thí nghiệm làm trong tối nên loại ánh sáng
+s7-08-q01
+- Đậu quả => Quả hình thành từ hoa
+- Rụng lá => Mô phân sinh không làm rụng lá
+- To ra => To ra là nhờ mô phân sinh bên
+s7-08-q02
+- Chồi => Chồi là ở thực vật hoặc thủy tức
+- Nòng nọc => Nòng nọc là ấu trùng của ếch
+- Bào thai => Bào thai có ở thú
+s7-08-q03
+- Cây cao thêm 5 cm => Tăng chiều cao là sinh trưởng
+- Lá to thêm => Lá to thêm là sinh trưởng
+- Lợn tăng 10 kg => Tăng khối lượng là sinh trưởng
+s7-08-q05
+- Để lá rụng bớt => Bấm ngọn không nhằm làm rụng lá
+- Để rễ ngừng hút nước => Rễ vẫn hút nước bình thường
+- Để cây cao hơn => Mất ngọn thì cây ngừng cao, dồn sức cho cành bên
+s7-08-q06
+- Chỉ con đực => Muỗi cái mới đốt và đẻ trứng
+- Chỉ ban ngày => Ban ngày hay đêm không phải một giai đoạn sống
+- Muỗi trưởng thành đang bay => Muỗi bay tản mát nên khó diệt hết
+s7-08-q09
+- Chỉ ngủ màn vào ban đêm => Ngủ màn chỉ tránh bị đốt, muỗi vẫn sinh sản
+- Bật đèn sáng suốt đêm => Đèn không làm hỏng trứng và bọ gậy
+- Quét sạch lá khô trên mái nhà nhưng giữ các chum nước hở => Chum nước hở chính là nơi muỗi đẻ
+s7-09-q01
+- Gà đẻ trứng => Gà đẻ trứng cần thụ tinh, là hữu tính
+- Mèo đẻ con => Mèo đẻ con sau thụ tinh, là hữu tính
+- Lúa tạo hạt sau thụ tinh => Có thụ tinh là hữu tính
+s7-09-q02
+- Đài hoa => Đài hoa bảo vệ nụ
+- Cánh hoa => Cánh hoa thu hút côn trùng rồi rụng
+- Nhị hoa => Nhị tạo hạt phấn
+s7-09-q04
+- Không có nhị => Không có nhị thì không có hạt phấn để côn trùng mang đi
+- Nhỏ, không màu, không mùi => Đó là đặc điểm hoa thụ phấn nhờ gió
+- Chỉ nở dưới nước => Nơi nở không phải đặc điểm chung
+s7-09-q05
+- Không cần thụ tinh => Đẻ con vẫn cần thụ tinh
+- Con sinh ra nhiều hơn => Đẻ con thường sinh ít con hơn
+- Mẹ không cần ăn nhiều => Mẹ mang thai cần ăn nhiều hơn
+s7-09-q09
+- Thụ phấn cho cây đó bằng phấn cây bưởi khác rồi gieo hạt => Lai với cây khác làm cây con mang đặc điểm của cả hai
+- Chờ hạt tự rụng và mọc thành cây => Cây mọc từ hạt có thể khác cây mẹ và lâu ra quả
+- Gieo hạt lấy từ quả của cây đó => Cây mọc từ hạt có thể khác cây mẹ và lâu ra quả
+s7-10-q01
+- Độ ẩm không khí => Độ ẩm là yếu tố bên ngoài
+- Ánh sáng => Ánh sáng là yếu tố bên ngoài
+- Nhiệt độ môi trường => Nhiệt độ môi trường là yếu tố bên ngoài
+s7-10-q02
+- Sinh sản => Sinh sản tiêu tốn năng lượng chứ không cung cấp
+s7-10-q03
+- Để gà ngủ ngon => Thắp đèn làm gà thức lâu hơn
+- Để diệt vi khuẩn => Ánh đèn không diệt vi khuẩn
+- Để gà ăn ít hơn => Gà thức lâu thường ăn nhiều hơn
+s7-10-q04
+- Chỉ hệ hô hấp => Chạy còn cần cơ, tim, thần kinh
+- Chỉ hệ vận động => Cơ cần máu mang oxygen và cần thần kinh điều khiển
+- Chỉ hệ tiêu hóa => Khi chạy hệ tiêu hóa hoạt động ít đi
+s7-10-q05
+- Không cần trao đổi chất => Sinh vật sống luôn trao đổi chất
+- Không cảm nhận được nhiệt độ => Vật nuôi cảm nhận được lạnh nên mới run, co ro
+- Sinh sản nhiều hơn => Rét thường làm sinh sản giảm
+s7-10-q08
+- Đèn làm đất ấm nên rễ hút nước mạnh => Đèn không nhằm làm ấm đất
+- Đèn xua sâu bọ nên cây không cần ra hoa => Cây vẫn cần ra hoa, đèn chỉ làm hoa nở chậm
+- Cúc chỉ ra hoa khi có ánh sáng suốt đêm => Ngược lại, cúc cần đêm dài mới ra hoa
+s8-01-q01
+- 600 => 600 gần với số cơ của cơ thể, không phải số xương
+- 306 => Số này thừa 100 xương
+- 106 => Số này thiếu 100 xương
+s8-01-q02
+- Khớp giữa các xương mặt => Các xương mặt nối bằng khớp bất động
+- Khớp giữa các xương hộp sọ => Xương hộp sọ nối bằng khớp bất động
+- Khớp giữa các đốt sống thắt lưng => Khớp giữa các đốt sống là khớp bán động
+s8-01-q03
+- Chất hữu cơ => Chất hữu cơ làm xương dẻo dai
+- Mỡ => Mỡ nằm trong tủy vàng, không làm xương cứng
+- Nước => Nước không làm xương cứng
+s8-01-q05
+- Cả hai cùng dãn => Cả hai dãn thì tay buông lỏng
+- Cơ nhị đầu dãn, cơ tam đầu co => Đây là lúc duỗi cẳng tay
+- Cả hai cùng co => Hai cơ đối nhau cùng co thì tay bị giữ cứng, không gập
+s8-01-q06
+- Kéo thẳng chân thật mạnh => Kéo mạnh làm đầu xương gãy đâm vào mạch máu, dây thần kinh
+- Bảo nạn nhân đứng dậy đi thử => Đi lại làm xương gãy lệch thêm
+- Xoa dầu nóng và bóp mạnh => Bóp mạnh làm tổn thương nặng hơn
+s8-02-q01
+- Dạ dày => Dạ dày chủ yếu tiêu hóa protein, hấp thụ rất ít
+- Ruột già => Ruột già chủ yếu hấp thụ nước
+- Thực quản => Thực quản chỉ đẩy thức ăn
+s8-02-q02
+- Dạ dày => Dạ dày tiết dịch vị
+- Tụy => Tụy tiết dịch tụy
+- Túi mật => Túi mật chỉ dự trữ dịch mật do gan tiết ra
+s8-02-q03
+- Protein biến thành đường => Protein phân giải thành amino acid, không thành đường
+- Lưỡi tiết ra đường => Lưỡi cảm nhận vị, không tiết đường
+- Cơm có sẵn nhiều đường => Cơm chứa tinh bột là chính, mới ăn chưa thấy ngọt
+s8-02-q05
+- Răng dễ bị sâu => Sâu răng do vi khuẩn và đường bám trên răng
+- Dạ dày ngừng co bóp => Dạ dày vẫn co bóp
+- Thức ăn không có vị => Vị thức ăn không đổi
+s8-03-q01
+- Tế bào lympho => Lympho bảo vệ cơ thể, tạo kháng thể
+s8-03-q02
+- 1 => Tim có vách ngăn chia thành 4 ngăn
+- 2 => Tim cá mới có 2 ngăn
+- 3 => Tim ếch mới có 3 ngăn
+s8-03-q03
+- AB => Máu AB có cả kháng nguyên A và B, gây kết dính
+- A => Người nhóm O có kháng thể chống A
+- Mọi nhóm => Nhóm O cho được nhiều nhóm nhưng chỉ nhận được O
+s8-03-q05
+- Nhận máu từ tĩnh mạch chủ => Máu từ tĩnh mạch chủ về tâm nhĩ phải
+- Nằm gần phổi => Vị trí gần phổi không làm thành dày lên
+- Chứa nhiều máu nhất => Hai tâm thất chứa lượng máu gần như nhau
+s8-03-q06
+- Máu không còn hồng cầu => Vaccine không làm mất hồng cầu
+- Vaccine là thuốc kháng sinh => Vaccine tập cho cơ thể nhận ra mầm bệnh, không phải kháng sinh
+- Vaccine giết hết virus ngoài môi trường => Vaccine tác động trong cơ thể người được tiêm
+s8-04-q01
+- Phế quản => Phế quản chỉ dẫn khí
+- Thanh quản => Thanh quản dẫn khí và phát âm
+s8-04-q02
+- Cơ dạ dày => Cơ dạ dày nhào trộn thức ăn
+- Cơ tim => Cơ tim bơm máu
+- Cơ nhị đầu => Cơ nhị đầu gập cẳng tay
+s8-04-q04
+- Miệng không dẫn khí => Miệng vẫn dẫn khí được nhưng không lọc bụi
+- Mũi có nhiều oxygen hơn => Không khí vào mũi hay miệng có oxygen như nhau
+- Mũi gần tim hơn => Khoảng cách tới tim không quan trọng
+s8-04-q05
+- Khói làm tim ngừng ngay => Nguy hiểm chính là CO làm máu không chở được oxygen
+- Than làm phòng quá lạnh => Than cháy làm phòng nóng lên
+- Than thải ra oxygen => Than cháy tiêu thụ oxygen
+s8-04-q06
+- Tăng số lượng lá phổi => Mỗi người vẫn có hai lá phổi
+- Làm phổi ngừng hoạt động khi nghỉ => Phổi hoạt động suốt đời
+- Làm giảm nhu cầu oxygen của tế bào => Tế bào vẫn cần oxygen như thường, vận động còn cần nhiều hơn
+s8-05-q02
+- Thận => Thận thải urea, muối thừa qua nước tiểu
+- Da => Da thải mồ hôi
+- Bóng đái => Bóng đái chứa nước tiểu
+s8-05-q03
+- Nước => Nước tiểu chính thức vẫn có nhiều nước
+- Muối => Muối thừa vẫn được thải ra
+- Urea => Urea là chất thải chính của nước tiểu
+s8-05-q05
+- Làm tim ngừng đập => Nhịn tiểu không làm tim ngừng đập
+- Làm thận to ra gấp đôi => Thận không to gấp đôi vì nhịn tiểu
+- Làm mất hết nước trong máu => Lượng nước trong máu vẫn được điều hòa
+s8-05-q06
+- Sâu răng => Sâu răng không làm nước tiểu có glucose
+- Cảm cúm => Cảm cúm không làm nước tiểu có nhiều glucose
+s8-05-q08
+- Bể thận, nơi chứa nước tiểu => Bể thận chỉ chứa nước tiểu đã lọc xong
+- Ống dẫn nước tiểu => Ống dẫn chỉ đưa nước tiểu xuống
+- Bóng đái => Bóng đái chỉ chứa nước tiểu, không lọc máu
+s8-05-q09
+- Calcium => Calcium giúp xương chắc, không gây gout
+- Oxygen => Oxygen không gây bệnh gout
+s8-06-q01
+- Não và dây thần kinh => Dây thần kinh thuộc phần ngoại biên
+- Tủy sống và cơ => Cơ không thuộc hệ thần kinh
+- Dây thần kinh và hạch thần kinh => Cả hai đều thuộc phần ngoại biên
+s8-06-q02
+- Thể thủy tinh => Thể thủy tinh hội tụ ánh sáng
+- Đồng tử => Đồng tử là lỗ cho ánh sáng đi qua
+- Giác mạc => Giác mạc trong suốt, cho ánh sáng đi vào
+s8-06-q03
+- Kính lúp => Kính lúp dùng để phóng to vật nhỏ
+- Kính râm => Kính râm chỉ giảm ánh sáng
+- Kính hội tụ => Kính hội tụ dùng cho viễn thị
+s8-06-q05
+- Màng nhĩ nằm ở họng => Màng nhĩ nằm ở tai, ngăn tai ngoài với tai giữa
+- Họng nằm trong tai => Họng nằm ngoài tai
+- Máu từ họng chảy vào tai => Vi khuẩn đi theo vòi tai, không phải theo máu chảy
+s8-06-q06
+- Thể thủy tinh mất đi => Thể thủy tinh vẫn còn
+- Não ngừng hoạt động => Não vẫn hoạt động
+- Võng mạc bị hỏng => Mắt sẽ nhìn rõ dần nên võng mạc không hỏng
+s8-06-q10
+- Viễn thị => Viễn thị là ảnh hội tụ sau võng mạc, nhìn gần bị mờ
+- Mù màu => Mù màu là không phân biệt được một số màu
+s8-07-q01
+- Glucagon => Glucagon làm tăng đường máu
+- Hormone tăng trưởng => Hormone tăng trưởng giúp cơ thể lớn lên
+s8-07-q03
+- Làm mát cơ thể => Trời lạnh thì cơ thể cần ấm lên
+- Giảm nhịp tim => Run không nhằm giảm nhịp tim
+- Tiết mồ hôi => Tiết mồ hôi là khi trời nóng
+s8-07-q05
+- Họ ăn quá mặn => Khát là do mất nước theo nước tiểu có đường
+- Da không tiết mồ hôi => Da vẫn tiết mồ hôi
+- Tuyến giáp ngừng hoạt động => Bệnh liên quan đến insulin của tuyến tụy
+s8-07-q06
+- Phủ chăn cho ra mồ hôi => Phủ chăn làm thân nhiệt tăng thêm
+- Cho ngồi giữa nắng => Nắng làm tình trạng nặng hơn
+- Cho uống rượu ấm => Rượu làm mất nước thêm
+s8-07-q08
+- Đường huyết tăng ít hơn người khỏe mạnh => Thiếu insulin nên đường huyết tăng nhiều hơn
+- Đường huyết giảm ngay dưới mức bình thường => Muốn hạ đường huyết phải có đủ insulin
+- Đường huyết không thay đổi sau bữa ăn => Ăn cơm luôn làm đường huyết tăng
+s8-08-q01
+- Tinh hoàn => Tinh hoàn tạo tinh trùng
+- Ống dẫn trứng => Ống dẫn trứng đón và đưa trứng đi
+s8-08-q02
+- Buồng trứng => Buồng trứng tạo trứng
+- Dạ dày => Dạ dày tiêu hóa thức ăn, thai không nằm ở đó
+s8-08-q03
+- Âm đạo => Âm đạo là nơi tinh trùng đi vào
+- Buồng trứng => Buồng trứng là nơi tạo và phóng trứng
+s8-08-q05
+- Từ mẹ sang con khi mang thai => HIV lây được từ mẹ sang con
+- Dùng chung kim tiêm => Kim tiêm dính máu làm lây HIV
+- Quan hệ tình dục không an toàn => HIV lây qua quan hệ tình dục không an toàn
+s8-08-q06
+- Vì thai không cần oxygen => Thai luôn cần oxygen từ mẹ
+- Vì mẹ không cần ăn uống => Mẹ mang thai cần ăn đủ chất hơn
+- Vì thai lớn nhanh gấp đôi => Tốc độ lớn của thai không tăng gấp đôi
+s8-08-q08
+- Testosterone => Testosterone là hormone sinh dục nam
+- Insulin => Insulin điều hòa đường máu
+s8-08-q09
+- Uống vitamin => Vitamin không tránh được thai
+- Thuốc uống tránh thai => Thuốc tránh thai không ngăn mầm bệnh
+- Dụng cụ tử cung => Dụng cụ tử cung không ngăn mầm bệnh
+s8-09-q01
+- Cỏ => Cỏ là sinh vật nên là nhân tố hữu sinh
+- Con người => Con người là nhân tố hữu sinh
+- Sâu ăn lá => Sâu là sinh vật nên là nhân tố hữu sinh
+s8-09-q02
+- Gà, vịt trong một chuồng => Gà và vịt là hai loài khác nhau
+- Hoa trong một lọ => Hoa trong lọ không còn sống tự nhiên, không sinh sản
+- Các con cá khác loài trong ao => Quần thể chỉ gồm cá thể cùng loài
+s8-09-q04
+- Đang suy giảm => Suy giảm khi nhóm trước sinh sản ít
+- Ổn định => Ổn định khi hai nhóm xấp xỉ nhau
+- Sắp tuyệt chủng => Nhiều cá thể non thì số lượng sẽ tăng
+s8-09-q05
+- Tháo cạn nước ao => Nước nông lạnh nhanh hơn
+- Không làm gì vì cá chịu lạnh tốt => Cá rô phi chịu lạnh kém
+- Cho cá lên cạn => Cá không thở được trên cạn
+s8-09-q06
+- Loài A chịu lạnh tốt hơn loài B => B chịu được tới 2 độ, thấp hơn A
+- Loài B chịu nóng tốt hơn => A chịu được tới 42 độ, cao hơn B
+- Hai loài như nhau => Khoảng của A rộng 37 độ, của B rộng 26 độ
+s8-10-q01
+- Ếch => Ếch ăn sâu bọ, là sinh vật tiêu thụ
+- Châu chấu => Châu chấu ăn cỏ, là sinh vật tiêu thụ
+- Nấm rơm => Nấm rơm là sinh vật phân giải
+s8-10-q02
+- Sinh vật tiêu thụ => Sinh vật tiêu thụ ăn sinh vật khác, không phân giải xác thành chất vô cơ
+s8-10-q03
+- Cáo → thỏ → cỏ => Mũi tên phải chỉ từ con bị ăn sang con ăn
+- Thỏ → cỏ → cáo => Chuỗi phải bắt đầu từ cỏ
+- Cỏ → cáo → thỏ => Cáo không ăn cỏ, thỏ không ăn cáo
+s8-10-q05
+- Chuột tuyệt chủng => Mất kẻ thù thì chuột tăng lên
+- Đại bàng tăng => Đại bàng mất thức ăn nên khó tăng
+- Lúa tăng mạnh => Chuột nhiều hơn sẽ ăn nhiều lúa hơn
+s8-10-q10
+- Vì năng lượng tăng dần qua từng bậc => Năng lượng giảm dần qua từng bậc
+- Vì sinh vật sản xuất không hô hấp => Cây xanh cũng hô hấp
+- Vì sinh vật ở đỉnh luôn nhỏ bé => Sinh vật ở đỉnh có thể rất to như hổ, đại bàng
+s8-10-q11
+- Trồng thêm rừng => Trồng rừng hấp thụ carbon dioxide nên là giảm phát thải
+- Đi xe đạp thay xe máy => Đi xe đạp bớt khí thải nên là giảm phát thải
+- Tiết kiệm điện => Tiết kiệm điện làm giảm khí thải
+s9-01-q01
+- aa => aa có hai allele giống nhau, là đồng hợp
+- BB => BB có hai allele giống nhau, là đồng hợp
+- AA => AA có hai allele giống nhau, là đồng hợp
+s9-01-q02
+- Cây ngô => Ngô được các nhà khoa học khác dùng nhiều sau này
+- Ruồi giấm => Ruồi giấm là đối tượng của Morgan
+- Chuột => Mendel nổi tiếng nhờ thí nghiệm trên đậu
+s9-01-q03
+- Toàn lặn => Aa truyền A cho một nửa số con nên có con trội
+- 3 trội : 1 lặn => 3 : 1 là kết quả của Aa × Aa
+- Toàn trội => aa và Aa đều truyền a nên có con aa
+s9-01-q05
+- Không xác định được => Tỉ lệ gần 1 : 1 đã đủ để kết luận
+- AA => AA thì đời con toàn tím
+- aa => aa thì cây đó đã có hoa trắng
+s9-01-q09
+- AA => AA thì đời con toàn tím
+- aa => aa thì cây đó đã có hoa trắng
+- AA hoặc Aa đều phù hợp => AA không thể cho cây trắng nên bị loại
+s9-02-q01
+- 1 => Chỉ kiểu gene đồng hợp mới cho 1 loại
+- 2 => 2 loại là khi có một cặp dị hợp
+- 8 => 8 loại là khi có ba cặp dị hợp
+s9-02-q02
+- AABb => Còn cặp Bb dị hợp
+- AaBb => Cả hai cặp đều dị hợp
+- AaBB => Còn cặp Aa dị hợp
+s9-02-q03
+- 1 : 2 : 1 => 1 : 2 : 1 là tỉ lệ kiểu gene của Aa × Aa
+- 1 : 1 : 1 : 1 => Đây là kết quả của AaBb × aabb
+- 3 : 1 => 3 : 1 là khi chỉ xét một cặp gene
+s9-02-q05
+- 3 : 1 => 3 : 1 là kết quả của Aa × Aa
+- 9 : 3 : 3 : 1 => Đây là kết quả của AaBb × AaBb
+- 1 : 1 => 1 : 1 là khi chỉ xét một cặp Aa × aa
+s9-03-q01
+- Amino acid => Amino acid là đơn phân của protein
+- Acid béo => Acid béo là thành phần của lipid
+s9-03-q02
+- T => T chỉ có ở DNA
+- G => G có ở cả DNA và RNA
+- A => A có ở cả DNA và RNA
+s9-03-q04
+- T-A-G-C-T => Ở vị trí 3, G phải ghép với C, còn C ghép với G
+- U-A-C-G-U => U chỉ có ở RNA
+- A-T-G-C-A => Đây là chép lại mạch 1, chưa bổ sung
+s9-03-q06
+- 20% => 20% là tỉ lệ của A và T, G thì khác
+- 40% => 40% là tổng của A và T
+- 60% => 60% là tổng của G và C, còn phải chia đôi
+s9-04-q01
+- Nhân => Nhân là nơi phiên mã
+- Không bào => Không bào không tổng hợp protein
+s9-04-q02
+- UAA => UAA là mã kết thúc
+- UAG => UAG là mã kết thúc
+- UGA => UGA là mã kết thúc
+s9-04-q04
+- TAC GGT => RNA dùng U thay cho T
+- AUG CCA => Đây mới là thay T bằng U, chưa ghép bổ sung
+- UAG GGU => Vị trí 3: G trên khuôn phải ghép với C
+s9-04-q06
+- DNA không liên quan đến protein => DNA mang thông tin quy định protein
+- Ribosome sửa lại trình tự => Ribosome chỉ đọc mã, không sửa
+- mRNA có hai mạch => mRNA chỉ có một mạch
+s9-05-q01
+- Thêm một cặp nucleotide => Thêm một cặp là đột biến gene
+- Thay thế một cặp nucleotide => Thay thế một cặp là đột biến gene
+- Mất một cặp nucleotide => Mất một cặp là đột biến gene
+s9-05-q02
+- Nước sạch => Nước sạch không làm hỏng DNA
+- Tiếng nhạc => Âm thanh thông thường không làm biến đổi DNA
+- Ánh trăng => Ánh trăng quá yếu, không gây đột biến
+s9-05-q04
+- Giảm 1 => Giảm 1 là khi thay G-C bằng A-T
+- Tăng 2 => Chênh lệch giữa 3 và 2 liên kết chỉ là 1
+- Không đổi => Cặp A-T có 2, cặp G-C có 3 liên kết nên phải đổi
+s9-05-q05
+- Thêm một cặp ở ngay cuối gene => Ở cuối gene thì chỉ rất ít bộ ba bị ảnh hưởng
+- Thay thế một cặp ở cuối gene => Thay thế chỉ ảnh hưởng một bộ ba
+- Thay thế không đổi amino acid => Amino acid không đổi thì protein không đổi
+s9-05-q06
+- Nắng làm da mất hết gene => Nắng có thể làm hỏng một phần DNA, không làm mất hết gene
+- Kem giúp da quang hợp => Da người không quang hợp
+- Nắng gây bệnh do virus => Nắng không phải virus
+s9-05-q08
+- Vì gene bị mất hoàn toàn => Gene chỉ mất một cặp, phần còn lại vẫn còn
+- Vì số nhiễm sắc thể thay đổi => Đột biến gene không đổi số nhiễm sắc thể
+- Vì chỉ một amino acid thay đổi => Đó là hậu quả thường gặp của thay thế một cặp
+s9-06-q01
+- 48 => 48 là số của tinh tinh
+- 23 => 23 là bộ đơn bội trong giao tử
+- 44 => Người có 23 cặp, tức 46 chiếc
+s9-06-q02
+- Hai tế bào con 2n => Hai tế bào 2n là kết quả của nguyên phân
+- Bốn tế bào con 2n => Giảm phân làm bộ nhiễm sắc thể còn một nửa
+- Hai tế bào con n => Đây mới là sau lần phân chia thứ nhất, chưa xong giảm phân
+s9-06-q04
+- Kì đầu => Kì đầu nhiễm sắc thể mới co xoắn
+- Kì sau => Kì sau hai chromatid tách về hai cực
+- Kì cuối => Kì cuối nhiễm sắc thể dãn ra, nhân hình thành
+s9-07-q01
+- YY => Ai cũng phải có ít nhất một X
+- XO => XO là hội chứng Turner ở nữ
+- XX => XX là nữ giới
+s9-07-q02
+- 23 => Cặp số 23 là cặp giới tính
+- 18 => Thừa số 18 gây hội chứng Edwards
+- 5 => Mất một đoạn số 5 gây hội chứng mèo kêu
+s9-07-q04
+- Trứng chọn tinh trùng => Thụ tinh diễn ra ngẫu nhiên
+- Mỗi nhà luôn sinh đều => Từng gia đình có thể toàn trai hoặc toàn gái
+- Mẹ tạo hai loại trứng => Mẹ XX chỉ tạo một loại trứng mang X
+s9-07-q05
+- Không được tưới nước => Tưới nước không quyết định có hạt hay không
+- Không quang hợp được => Dưa hấu 3n vẫn quang hợp
+- Không có nhụy hoa => Hoa dưa hấu 3n vẫn có nhụy
+s9-07-q09
+- Vì nhiệt độ cơ thể mẹ quyết định giới tính => Ở người, nhiệt độ không quyết định giới tính
+- Vì mẹ tạo hai loại trứng X và Y bằng nhau => Mẹ XX chỉ tạo trứng mang X
+- Vì mọi hợp tử đều mang XY => Hợp tử có thể là XX hoặc XY
+s9-08-q01
+- Gene trội trên NST X => Bố mẹ bình thường vẫn sinh con bạch tạng nên không phải gene trội
+- Gene trên NST Y => Nữ cũng mắc bạch tạng nên không nằm trên Y
+- Thừa NST 21 => Thừa NST 21 là hội chứng Down
+s9-08-q02
+- Mù màu => Mù màu do đột biến gene trên X
+s9-08-q03
+- Nữ không có gene này => Nữ có hai X nên vẫn có gene này
+- Gene bệnh nằm trên NST Y => Gene mù màu nằm trên X
+- Nam có hai NST X => Nam chỉ có một X và một Y
+s9-08-q05
+- Con không thể có giới tính => Giới tính con vẫn bình thường
+- Con chắc chắn mắc bệnh => Chỉ tăng khả năng, không phải chắc chắn
+- Con sẽ có nhiều NST hơn => Số nhiễm sắc thể không tăng
+s9-08-q06
+- 75% => 75% là xác suất con không bệnh
+- 0% => Mẹ mang gene nên có thể sinh con bệnh
+- 50% => 50% chỉ đúng khi đã biết đó là con trai
+s9-08-q09
+- 1/2 => 1/2 chỉ đúng khi đã biết đó là con trai
+- 0 => Mẹ mang gene từ ông ngoại nên có thể sinh con bệnh
+- 3/4 => 3/4 là xác suất con không bệnh
+s9-08-q10
+- Turner => Turner chỉ có một X
+- Down => Down thừa một nhiễm sắc thể số 21
+s9-09-q01
+- Ribosome => Ribosome là nơi tổng hợp protein
+s9-09-q02
+- Hoa có màu mới => Hoa màu mới thuộc trồng trọt, làm cảnh
+- Vi khuẩn phân hủy dầu => Phân hủy dầu thuộc xử lí môi trường
+- Ngô kháng sâu => Ngô kháng sâu thuộc nông nghiệp
+s9-09-q03
+- Cây không cần nước => Lúa vàng vẫn cần nước
+- Hạt không có tinh bột => Hạt vẫn chứa tinh bột
+- Hạt có màu đẹp để trang trí => Màu vàng do tiền vitamin A, mục đích là bổ sung dinh dưỡng
+s9-09-q05
+- Insulin có sẵn trong nước nuôi => Insulin do vi khuẩn tổng hợp ra, không có sẵn
+- Vi khuẩn có tuyến tụy => Vi khuẩn là đơn bào, không có tuyến
+- Vi khuẩn là tế bào người => Vi khuẩn là tế bào nhân sơ
+s9-09-q06
+- Cây sẽ biết đi => Gene kháng thuốc không làm cây di chuyển
+- Cây không còn quang hợp => Cây vẫn quang hợp bình thường
+- Người ăn sẽ có thêm NST => Gene trong thức ăn bị tiêu hóa, không thêm vào bộ NST người
+s9-09-q08
+- Nuôi vi khuẩn trong môi trường nhiều glucose => Glucose chỉ là thức ăn, không mang thông tin tạo insulin
+- Lai vi khuẩn với tế bào tuyến tụy người => Vi khuẩn không lai được với tế bào người
+- Tiêm insulin vào vi khuẩn rồi nuôi => Insulin tiêm vào sẽ hết, vi khuẩn không tự tạo được
+s9-10-q01
+- Mã di truyền => Mã di truyền là bằng chứng sinh học phân tử
+s9-10-q02
+- Gregor Mendel => Mendel tìm ra quy luật di truyền
+- Robert Hooke => Hooke là người quan sát và đặt tên tế bào
+- Louis Pasteur => Pasteur nghiên cứu vi sinh vật, vaccine
+s9-10-q03
+- Cơ quan thoái hóa => Cơ quan thoái hóa là cơ quan đã tiêu giảm như ruột thừa
+- Cơ quan sinh sản => Tay và cánh không phải cơ quan sinh sản
+- Cơ quan tương tự => Cơ quan tương tự khác nguồn gốc, như cánh dơi và cánh bướm
+s9-10-q04
+- Đột biến do phóng xạ => Các giống này do người trồng chọn qua nhiều đời
+s9-10-q05
+- Vì thuốc rẻ => Giá thuốc không phải lí do
+- Để tăng số lượng bạch cầu => Kháng sinh không làm tăng bạch cầu
+- Để thuốc hết nhanh => Uống đủ là để diệt hết vi khuẩn
+s9-10-q09
+- Thuốc tạo ra đúng biến dị kháng thuốc mà sâu cần => Biến dị có sẵn từ trước, thuốc chỉ chọn lọc
+- Sâu thay đổi gene theo ý muốn để thích nghi => Sinh vật không đổi gene theo ý muốn
+- Từng con sâu tập quen dần với thuốc rồi truyền cho con => Quen dần trong đời không di truyền cho con
+s9-10-q10
+- Đột biến tạo ra allele mới => Đây là kiến thức của di truyền học hiện đại
+- Cá thể mang biến dị có lợi sống sót nhiều hơn => Đây là quan điểm của Darwin
+- Các loài có chung nguồn gốc => Đây là quan điểm được khoa học ngày nay công nhận
+s9-10-q11
+- Sự nhỏ dần của cơ thể sinh vật => Tiến hóa không phải là cơ thể nhỏ đi
+- Sự hình thành các chi, họ, bộ mới => Đó là tiến hóa lớn
+- Sự thay đổi của một cá thể trong đời => Tiến hóa xảy ra ở quần thể, không ở một cá thể

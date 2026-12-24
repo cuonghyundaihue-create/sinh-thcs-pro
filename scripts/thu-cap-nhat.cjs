@@ -3,7 +3,7 @@
 const { _electron } = require("playwright"); const http = require("http"), fs = require("fs"), path = require("path"), asar = require("@electron/asar"), { execSync } = require("child_process");
 const exe = process.env.APP_EXE, dir = path.dirname(exe), next = path.resolve(process.env.NEXT), want = process.env.NEXT_VERSION;
 const say = (s) => console.log(new Date().toISOString().slice(11, 19), s); const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-const version = () => JSON.parse(asar.extractFile(path.join(dir, "resources", "app.asar"), "package.json").toString()).version;
+const version = () => { asar.uncacheAll(); return JSON.parse(asar.extractFile(path.join(dir, "resources", "app.asar"), "package.json").toString()).version; };
 let hong = true, tai = 0;
 const srv = http.createServer((q, r) => {
   const f = path.join(next, path.basename(decodeURIComponent(q.url.split("?")[0]))); if (!fs.existsSync(f)) { r.writeHead(404); return r.end(); }
@@ -23,7 +23,7 @@ const cho = async (p, st, giay) => { for (let i = 0; i < giay; i++) { const s = 
   const f = path.join(db, "sinh-thcs-db.json"); const truoc = fs.readFileSync(f, "utf8"); if (!truoc.includes("hocsinh")) throw new Error("Chưa thấy dữ liệu học"); fs.writeFileSync(f, JSON.stringify({ ...JSON.parse(truoc), dauThu: "giu-nguyen" }));
   hong = false; ({ app, p } = await open()); await cho(p, ["downloaded"], 180); say("Tự thấy và tải xong bản mới, số lượt tải " + tai);
   await p.getByRole("button", { name: "Cài và mở lại ngay" }).click().catch(() => {});
-  for (let i = 0; i < 120; i++) { await sleep(1000); let v = ""; try { v = version(); } catch {} if (v === want) break; if (i === 119) throw new Error("Vẫn là v" + v); }
+  for (let i = 0; i < 120; i++) { await sleep(1000); let v = ""; try { v = version(); } catch (x) { v = " không đọc được: " + x.message; } if (v === want) break; if (i === 119) console.log(execSync(`dir "${dir}" "${dir}\\resources" & tasklist | findstr /i "sinh nsis"`, { shell: "cmd.exe" }).toString()); if (i === 119) throw new Error("Vẫn là v" + v); }
   say("Đã lên v" + want); await sleep(8000); const chay = execSync('tasklist /FI "IMAGENAME eq Sinh THCS Pro.exe"').toString(); if (!chay.includes("Sinh THCS Pro")) throw new Error("Bản mới không tự mở lại"); say("Bản mới tự mở lại");
   execSync('taskkill /F /IM "Sinh THCS Pro.exe"'); const sau = JSON.parse(fs.readFileSync(f, "utf8")); if (sau.dauThu !== "giu-nguyen" || !JSON.stringify(sau).includes("hocsinh")) throw new Error("Mất dữ liệu học"); say("Dữ liệu học còn nguyên"); process.exit(0);
 })().catch((e) => { console.error(e); process.exit(1); });

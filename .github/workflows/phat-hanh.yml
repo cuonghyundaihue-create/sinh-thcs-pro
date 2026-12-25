@@ -50,4 +50,7 @@ jobs:
         run: |
           V="${GITHUB_REF_NAME#v}"
           test "$V" = "$(node -p "require('./package.json').version")"
-          gh release create "$GITHUB_REF_NAME" "releases/v$V/Sinh-THCS-Pro-Setup-$V.exe" "releases/v$V/Sinh-THCS-Pro-Setup-$V.exe.blockmap" "releases/v$V/latest.yml" --title "Sinh THCS Pro v$V" --notes "Bản phát hành v$V. Tải tệp .exe về và bấm đúp để cài."
+          # Bản phát hành có thể đã được tạo sẵn trên trang GitHub, khi đó chỉ gắn thêm tệp. latest.yml gắn sau cùng để máy người dùng không thấy bản mới khi tệp cài chưa có.
+          gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1 || gh release create "$GITHUB_REF_NAME" --verify-tag --title "Sinh THCS Pro v$V" --notes "Bản phát hành v$V. Tải tệp .exe về và bấm đúp để cài."
+          gh release upload "$GITHUB_REF_NAME" --clobber "releases/v$V/Sinh-THCS-Pro-Setup-$V.exe" "releases/v$V/Sinh-THCS-Pro-Setup-$V.exe.blockmap"
+          gh release upload "$GITHUB_REF_NAME" --clobber "releases/v$V/latest.yml"
